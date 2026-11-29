@@ -1,5 +1,106 @@
 [
   {
+    "date": "2026-11-29",
+    "slice": "Locks may fall; Air Force's did. AI ends a 40-year wait. Europe stalls, stays, reads Marx. Crows rate moods.",
+    "artifact": "https://claude.ai/artifact/2UEebNxbA2stx2jc51wvFh",
+    "readingMinutes": 8,
+    "image": "/figs/2026-11-29-1.jpg",
+    "cover": "/figs/2026-11-29-cover.jpg",
+    "coverAlt": "Locks may fall; Air Force's did. AI ends a 40-year wait. Europe stalls, stays, reads Marx. Crows rate moods.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "AI labs may hold encryption breakthroughs, Scott Aaronson warns",
+        "category": "AI and security",
+        "tag": "",
+        "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+        "src": "The Guardian",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Banking"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Hackers breach US Air Force's Cloud One computing platform",
+        "category": "Cyber security",
+        "tag": "",
+        "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
+        "src": "Reuters",
+        "pay": false,
+        "themes": [
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "The mathematicians living through AI's proof rush",
+        "category": "AI and maths",
+        "tag": "",
+        "url": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Housing costs fuel Europe's 'freedom to stay' push",
+        "category": "Europe housing",
+        "tag": "",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-25/housing-costs-are-fueling-the-freedom-to-stay-movement",
+        "src": "Bloomberg",
+        "pay": true,
+        "themes": [
+          "Personal finance",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "The US and Europe have opposite economic problems",
+        "category": "Incomes",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/047e1a9d-0448-4ccd-aaec-c5c06125d111?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Personal finance"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Why Karl Marx's ideas are making a comeback in Europe",
+        "category": "Europe politics",
+        "tag": "",
+        "url": "https://www.wsj.com/world/europe/why-karl-marxs-ideas-are-making-a-comeback-in-europe-79c4330b",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Geopolitics",
+          "Personal finance"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Japan's lab that reads your mood from your eyes and a game",
+        "category": "Mental health tech",
+        "tag": "",
+        "url": "https://www.bbc.com/future/article/20261126-the-tech-that-reads-the-state-of-our-mind-from-the-way-we-play-a-video-game",
+        "src": "BBC",
+        "pay": false,
+        "themes": [
+          "Health & science",
+          "AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "slice": "Bots bargain. Gold sheds 30%. Benefits blink, WhatsApp shows 5 holes. Labs eye the codes. Patch or sink!",
     "artifact": "https://claude.ai/artifact/SrMSGDoxNDtaZMcXsQVftB",

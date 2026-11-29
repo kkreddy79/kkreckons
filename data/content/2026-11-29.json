@@ -1,0 +1,536 @@
+{
+  "date": "2026-11-29",
+  "slice": "Locks may fall; Air Force's did. AI ends a 40-year wait. Europe stalls, stays, reads Marx. Crows rate moods.",
+  "artifact": "https://claude.ai/artifact/2UEebNxbA2stx2jc51wvFh",
+  "readingMinutes": 8,
+  "callouts": [
+    {
+      "num": "200+",
+      "text": "Air Force sites whose bomb and missile tracking runs on the hacked Cloud One.",
+      "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/"
+    },
+    {
+      "num": "−0.1%",
+      "text": "UK top tenth's yearly income change in the 2020s, the worst decile run on record.",
+      "url": "https://www.ft.com/content/047e1a9d-0448-4ccd-aaec-c5c06125d111?syn-25a6b1a6=1"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "AI and security",
+          "tag": "",
+          "title": "AI labs may hold encryption breakthroughs, Scott Aaronson warns",
+          "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+          "url2": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
+          "points": [
+            "Computer scientist Scott Aaronson told the Guardian there are well-attested rumours that frontier AI models have made progress on the decades-old maths behind encryption. No AI company has announced anything, and the Bank of England's Andrew Bailey has urged labs to be cautious about releasing new models.",
+            "A find could cut either way: a new shortcut that breaks encryption, or proof that no shortcut exists, which would make secrets safer than thought.",
+            "A Guardian explainer ties the worry to recent AI-assisted proofs, including Anthropic and OpenAI's VP≠VNP result on which problems are truly hard."
+          ],
+          "numbers": [
+            [
+              "2032",
+              "Old target for quantum-safe upgrades"
+            ],
+            [
+              "1970s",
+              "When the VP vs VNP question was posed"
+            ]
+          ],
+          "why": "Banks and governments planned for code-breaking quantum computers that are years away. If AI shrinks that to months, upgrades that were already slipping become urgent, and old intercepted messages could suddenly be readable.",
+          "other": "This rests on rumours, not announcements, and the proofs still need human checking. Surrey's Alan Woodward says a breakthrough need not mean chaos tomorrow; a decryption method could be hard to use, and newer systems may resist it.",
+          "also": [],
+          "image": "/figs/2026-11-29-1.jpg",
+          "imageAlt": "Two sides: Has AI cracked the locks? If AI found a shortcut, bank transfers, diplomatic cables and old intercepts could be read. If AI proved none exists, secrets are safer than thought. Old quantum-safe target: 2032.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Guardian",
+          "pay": false,
+          "themes": [
+            "AI",
+            "Banking"
+          ],
+          "emailHead": "Has AI cracked the locks?",
+          "emailTeaser": "Experts suspect labs hold cryptography news, maybe within months.",
+          "cite": "On 28 November 2026 Scott Aaronson told the Guardian there were well-attested rumours that AI models had broken ground on maths underpinning encryption.",
+          "imageW": 1280,
+          "imageH": 1803
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Cyber security",
+          "tag": "",
+          "title": "Hackers breach US Air Force's Cloud One computing platform",
+          "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/",
+          "url2": "",
+          "points": [
+            "Hackers broke into Cloud One, the Air Force's flagship cloud platform, three people told Reuters. It was found in the past month or so during an upgrade; who did it, how far it reached and whether data was taken are unknown.",
+            "Launched in 2017, Cloud One pools Microsoft, Amazon, Oracle and Alphabet capacity for apps covering personnel, pay, logistics and munitions tracked at more than 200 locations. One source says intruders used a software flaw to reach the control plane.",
+            "Cyber Command was called in; migrations are paused and updates blocked."
+          ],
+          "numbers": [
+            [
+              "200+",
+              "Air Force locations whose munitions it tracks"
+            ],
+            [
+              "2017",
+              "Year Cloud One began"
+            ]
+          ],
+          "why": "A cloud platform puts many systems behind one set of controls. That makes defence cheaper, and a breach far costlier once that control layer is reached, as one source says happened here.",
+          "other": "Reuters could not confirm the hackers, the scope or any data theft, and the sources are anonymous. Finding it during an upgrade may show checks working, though blocking updates while new flaws emerge carries its own risk.",
+          "also": [],
+          "image": "/figs/2026-11-29-2.jpg",
+          "imageAlt": "Diagram: hackers used a software flaw, one source says, to reach Cloud One's control plane, which sits over a platform run on Microsoft, Amazon, Oracle and Alphabet that hosts personnel, pay, logistics, air-defence radar and munitions apps. Munitions tracked at 200+ locations.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Reuters",
+          "pay": false,
+          "themes": [
+            "Geopolitics"
+          ],
+          "emailHead": "Hackers inside the Air Force cloud",
+          "emailTeaser": "A breach hits the platform tracking munitions at 200+ sites.",
+          "cite": "Hackers have breached the US Air Force's Cloud One cloud platform, three people familiar with the matter told Reuters on 27 November 2026.",
+          "imageW": 1280,
+          "imageH": 2003
+        },
+        {
+          "category": "AI and maths",
+          "tag": "",
+          "title": "The mathematicians living through AI's proof rush",
+          "url": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Imperial College's Ana Caraiani and her postdoc Dongryul Kim are working through a wave of AI-assisted proofs. One claimed OpenAI proof simplified Kim's own research, yet he doubts anyone truly understands it.",
+            "Anthropic mathematician Levent Alpöge has published a claimed AI-enabled proof of the 167-year-old Riemann hypothesis in Lean, a proof-checking language; it is still being assessed. Marcus du Sautoy says AI helped him settle a conjecture he had chased for 40 years.",
+            "Caraiani calls the Riemann work a victory for human mathematics, but warns capture by AI companies could widen inequality."
+          ],
+          "numbers": [
+            [
+              "167",
+              "Years the Riemann hypothesis stood open"
+            ]
+          ],
+          "why": "Maths has always been about knowing why, not just what. If answers outrun explanations, training, credit and peer review all need rethinking, and so does the question of who owns the tools.",
+          "other": "Does a proof need to be understood to be useful? Checkers like Lean can confirm a result is right even when no one follows every step, and du Sautoy sees a tool that extends human reach, not a rival.",
+          "also": [],
+          "image": "/figs/2026-11-29-3.jpg",
+          "imageAlt": "One big line: Caraiani's argument, paraphrased, that the Riemann proof is a victory for human mathematics but people must keep control and understanding. Riemann hypothesis open 167 years; Kim says nobody may fully understand one AI proof.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Jobs & careers"
+          ],
+          "emailHead": "Proofs nobody can explain",
+          "emailTeaser": "AI settles old problems; mathematicians ask what is left for them.",
+          "imageW": 1280,
+          "imageH": 1937
+        },
+        {
+          "category": "Europe housing",
+          "tag": "",
+          "title": "Housing costs fuel Europe's 'freedom to stay' push",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-25/housing-costs-are-fueling-the-freedom-to-stay-movement",
+          "url2": "",
+          "points": [
+            "As housing costs bite, an idea is spreading in Europe: staying where you live should count as much as the freedom to move. Von Redecker's book set it out broadly; former Italian prime minister Enrico Letta's report narrowed it to keeping places alive under the single market.",
+            "The European Commission plans a Right to Stay strategy early next year, with an index scoring regions on housing affordability and access to services.",
+            "Letta calls it the good answer to inequality, as against populism. Portugal's housing protesters carry cardboard houses."
+          ],
+          "numbers": [],
+          "why": "Europe long let workers move to the jobs and left emptying regions behind. Scoring regions on whether people can afford to stay shifts the burden onto housing, transport and services where people already live.",
+          "other": "Movement is one of the single market's four freedoms, and staying can trap people where jobs are scarce. Commission plans are often diluted, and Letta himself warns the idea fails if it stays abstract.",
+          "also": [],
+          "image": "/figs/2026-11-29-4.jpg",
+          "imageAlt": "Scene: houses on a hillside under a dusk sky, headline Europe's new right: staying put. The EU plans a Right to Stay strategy and an index scoring regions on housing affordability and services; movement is one of the single market's four freedoms.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Bloomberg",
+          "pay": true,
+          "themes": [
+            "Personal finance",
+            "Geopolitics"
+          ],
+          "emailHead": "Europe's new right: staying put",
+          "emailTeaser": "An EU index will score whether regions are affordable to stay in.",
+          "imageW": 1280,
+          "imageH": 1591
+        },
+        {
+          "category": "Incomes",
+          "tag": "Opinion",
+          "title": "The US and Europe have opposite economic problems",
+          "url": "https://www.ft.com/content/047e1a9d-0448-4ccd-aaec-c5c06125d111?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "John Burn-Murdoch argues Britain's living-standards slump is not the rich grabbing the gains. Average UK disposable household income is forecast to grow about 0.1% a year this decade, and the top tenth's post-tax income has fallen, the worst run for any decile since records began in the 1960s.",
+            "The US fits the K-shaped story: income growth strongest at the top, weakest at the bottom. Most other rich countries, from Spain and France to Canada and Australia, show the reverse since 2010.",
+            "His fix: America must share its growth; Britain and Europe must grow."
+          ],
+          "numbers": [
+            [
+              "0.1%",
+              "Yearly UK household income growth this decade (forecast)"
+            ]
+          ],
+          "why": "Wrong diagnosis, wrong cure. If British and European voters blame the rich for stagnation, taxing the top harder will not lift middle incomes; only faster growth will.",
+          "other": "Post-tax income is one lens; wealth, housing costs and pre-tax pay may tell a different story about who is ahead. And growth-first plans can stall if voters doubt the gains will ever reach them.",
+          "also": [],
+          "image": "/figs/2026-11-29-5.jpg",
+          "imageAlt": "Two sides: US problem, gains go to the top tenth in a K-shaped economy; UK and Europe problem, little growth for anyone and the gap narrowing. UK household income growth forecast at about 0.1% a year this decade.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "Personal finance"
+          ],
+          "emailHead": "Same gloom, different causes",
+          "emailTeaser": "America's top races ahead; Europe barely grows at all.",
+          "imageW": 1280,
+          "imageH": 1761
+        },
+        {
+          "category": "Europe politics",
+          "tag": "",
+          "title": "Why Karl Marx's ideas are making a comeback in Europe",
+          "url": "https://www.wsj.com/world/europe/why-karl-marxs-ideas-are-making-a-comeback-in-europe-79c4330b",
+          "url2": "",
+          "points": [
+            "Price controls, nationalisation and steep inheritance taxes are back on Europe's left, as parties chase voters worried about living costs and a rising far right. France Unbowed, Germany's The Left and Britain's Greens have gained on radical plans.",
+            "Jean-Luc Mélenchon would set food and energy prices and create state drug firms; The Left, winner in Berlin in September, would expropriate big property funds. Spain's Pedro Sánchez has floated a tax on assets above €100 million.",
+            "Economist Isabella Weber ties energy prices to far-right support; Tomaso Duso says price caps ignore weak competition."
+          ],
+          "numbers": [
+            [
+              "1 in 3+",
+              "Voters in an Ipsos poll naming inflation their top worry"
+            ]
+          ],
+          "why": "Affordability is now Europe's political battleground. If centre parties borrow these ideas to win back young voters, owners of European property, energy and retail firms face a very different rulebook.",
+          "other": "The far right still leads across most of Europe and the far left is fragmented. Price caps soothe bills but, Duso argues, can bring shortages and black markets; the real test is whether any of this survives power.",
+          "also": [],
+          "image": "/figs/2026-11-29-6.jpg",
+          "imageAlt": "Picture tiles: four places where the left's economic ideas are spreading, France (set food and energy prices), Berlin (expropriate big property funds), Spain (tax on assets above 100 million euros), UK Greens (wealth tax, rent control). More than a third of voters named inflation their top worry.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Geopolitics",
+            "Personal finance"
+          ],
+          "emailHead": "Marx is back on the ballot",
+          "emailTeaser": "Europe's left bets on price caps and inheritance grabs.",
+          "imageW": 1280,
+          "imageH": 1959
+        },
+        {
+          "category": "Mental health tech",
+          "tag": "",
+          "title": "Japan's lab that reads your mood from your eyes and a game",
+          "url": "https://www.bbc.com/future/article/20261126-the-tech-that-reads-the-state-of-our-mind-from-the-way-we-play-a-video-game",
+          "url2": "",
+          "points": [
+            "Researchers at Japan's National Institutes for Quantum Science and Technology are testing ways to gauge wellbeing from body signals rather than questionnaires. The project is called Maemuki: facing forward, especially when life is hard.",
+            "Tests include an MRI scan read by machine learning, cameras tracking your pupils, and a virtual forest walk where birdsong plays when you seem positive and a crow caws when your mood dips. A prototype, Body2Positive, is still being tested for accuracy.",
+            "Outside experts call it ambitious and early: results are probabilities, not diagnoses."
+          ],
+          "numbers": [
+            [
+              "4",
+              "Signals in the forest test: movement, eyes, EEG, heart rate"
+            ]
+          ],
+          "why": "In the UK, the NHS says there is no physical test for depression; GPs mostly ask questions. A quick, objective signal could save time and let support be tailored to each person.",
+          "other": "The AI is still trained on what people say about themselves, so it may only predict the same answers. And a machine that reads emotions invites uses that have nothing to do with care.",
+          "also": [],
+          "image": "/figs/2026-11-29-7.jpg",
+          "imageAlt": "Timeline of the Maemuki tests: MRI scan read by machine learning, pupil and gaze tracking, a virtual forest walk with birdsong or a cawing crow, then the Body2Positive prototype still being tested. Four signals combined; results are probabilities, not diagnoses.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "BBC",
+          "pay": false,
+          "themes": [
+            "Health & science",
+            "AI"
+          ],
+          "emailHead": "Your eyes give your mood away",
+          "emailTeaser": "A Japanese lab scores wellbeing from scans, pupils and a game.",
+          "imageW": 1280,
+          "imageH": 2091
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Answers arrive fast.",
+    "b": "Understanding arrives late.",
+    "line": "Machines are finding answers faster than people can check them, while Europe's voters ask a slower question: can I afford the life I already have?"
+  },
+  "cover": "/figs/2026-11-29-cover.jpg",
+  "coverAlt": "Locks may fall; Air Force's did. AI ends a 40-year wait. Europe stalls, stays, reads Marx. Crows rate moods.",
+  "stressIndex": {
+    "score": 50,
+    "band": "Severe",
+    "asOf": "2026-11-27"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25607.1992,
+        "asOf": "2026-11-27",
+        "prev": 25884.5,
+        "week": 25800.5996,
+        "spark": [
+          22622.6992,
+          22997.3496,
+          23146.1504,
+          22888.9492,
+          22811.3496,
+          22687.6504,
+          22600,
+          22753.1992,
+          22749.75,
+          22698.8496,
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7297.4902,
+        "asOf": "2026-11-27",
+        "prev": 7182.7798,
+        "week": 6910.3901,
+        "spark": [
+          7659.4399,
+          7690.73,
+          7712.5698,
+          7757.1699,
+          7663.4302,
+          7623.6802,
+          7676.77,
+          7722.6001,
+          7743.98,
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.936,
+        "asOf": "2026-11-27",
+        "prev": 4.848,
+        "week": 4.912,
+        "spark": [
+          5.098,
+          5.136,
+          5.117,
+          5.146,
+          4.953,
+          4.988,
+          4.986,
+          4.993,
+          5.045,
+          4.989,
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 95.44,
+        "asOf": "2026-11-27",
+        "prev": 91.26,
+        "week": 92.57,
+        "spark": [
+          109.55,
+          108.79,
+          108.82,
+          113.17,
+          116.72,
+          115.81,
+          113.88,
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3639.6001,
+        "asOf": "2026-11-27",
+        "prev": 3596.8999,
+        "week": 3515.3999,
+        "spark": [
+          4160.1001,
+          4142.6001,
+          4150,
+          4060.3999,
+          4007.8999,
+          4038.3999,
+          4074.6001,
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.99,
+        "asOf": "2026-11-28",
+        "prev": 92.4499,
+        "week": 92.67,
+        "spark": [
+          94.7113,
+          94.938,
+          95.187,
+          95.1778,
+          95.2095,
+          95.1524,
+          94.95,
+          94.905,
+          94.7254,
+          94.7484,
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99
+        ]
+      }
+    ]
+  }
+}
