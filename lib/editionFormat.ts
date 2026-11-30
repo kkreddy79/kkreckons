@@ -68,6 +68,8 @@ const PUBLISHERS: Record<string, string> = {
   "economictimes.indiatimes.com": "The Economic Times",
   "economictimes.com": "The Economic Times",
   "wsj.com": "The Wall Street Journal",
+  "marginalrevolution.com": "Marginal Revolution",
+  "cirg.org": "CIRG",
   "finance.yahoo.com": "Yahoo Finance",
   "understandingai.org": "Understanding AI",
   "gizmodo.com": "Gizmodo",

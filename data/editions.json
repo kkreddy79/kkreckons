@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-11-30",
+    "slice": "India's poverty hits 2.6%. Chiefs get caps, codes get guards. AI drugs: $50bn, untried. Climate talks run dry.",
+    "artifact": "https://claude.ai/artifact/5oZY416CGyGYpbPCT7fCC6",
+    "readingMinutes": 7,
+    "image": "/figs/2026-11-30-1.jpg",
+    "cover": "/figs/2026-11-30-cover.jpg",
+    "coverAlt": "India's poverty hits 2.6%. Chiefs get caps, codes get guards. AI drugs: $50bn, untried. Climate talks run dry.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "India's income per head hits $10,039 as extreme poverty falls to 2.6%",
+        "category": "Economy",
+        "tag": "Opinion",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/11/india-is-on-the-move.html",
+        "src": "Marginal Revolution",
+        "pay": false,
+        "themes": [
+          "India",
+          "Markets"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Sebi plans age, term and tenure caps for stock exchange leaders",
+        "category": "Regulation",
+        "tag": "",
+        "url": "https://m.economictimes.com/prime/money-and-markets/how-sebi-plans-to-overhaul-governance-architecture-of-exchanges-clearing-houses/primearticleshow/136271731.cms",
+        "src": "The Economic Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "India"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "21 cryptographers form a review group as AI code-breaking rumours grow",
+        "category": "AI and security",
+        "tag": "",
+        "url": "https://x.com/vinod_mit/status/2127039884200468856?a=xuHkaUHBcZ9Oxgiy5jw&s=48",
+        "src": "Vinod Vaikuntanathan on X, CIRG and Andrew Curran on X",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Biology is outsmarting investors betting billions on AI drugs",
+        "category": "AI and health",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Health & science"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "How Cop31 broke down over fossil fuels and rich-country hypocrisy",
+        "category": "Climate",
+        "tag": "Explainer",
+        "url": "https://www.theguardian.com/news/2026/nov/29/how-did-cop31-go-wrong-fossil-fuels-global-north-hypocrisy",
+        "src": "The Guardian",
+        "pay": false,
+        "themes": [
+          "Geopolitics"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "slice": "Locks may fall; Air Force's did. AI ends a 40-year wait. Europe stalls, stays, reads Marx. Crows rate moods.",
     "artifact": "https://claude.ai/artifact/2UEebNxbA2stx2jc51wvFh",
