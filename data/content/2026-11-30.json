@@ -1,0 +1,481 @@
+{
+  "date": "2026-11-30",
+  "slice": "India's poverty hits 2.6%. Chiefs get caps, codes get guards. AI drugs: $50bn, untried. Climate talks run dry.",
+  "artifact": "https://claude.ai/artifact/5oZY416CGyGYpbPCT7fCC6",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "2.6%",
+      "text": "India's extreme poverty rate in 2023, down from 47.5% in 1993 on the $3-a-day line.",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/india-is-on-the-move.html"
+    },
+    {
+      "num": "$50bn",
+      "text": "Isomorphic Labs' reported valuation, though it has yet to test a medicine in humans.",
+      "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Economy",
+          "tag": "Opinion",
+          "title": "India's income per head hits $10,039 as extreme poverty falls to 2.6%",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/11/india-is-on-the-move.html",
+          "url2": "",
+          "points": [
+            "Economist Alex Tabarrok puts India's 2025 income per person at $10,039 (PPP, 2021 dollars), nearly five times its 1990 level and roughly where China stood in late 2009. He traces the 15-year lag to the gap between China's 1978 opening and India's 1991 reforms, and notes India now grows faster.",
+            "On the World Bank's $3-a-day line, extreme poverty fell from 47.5% in 1993 to 2.6% in 2023. By 2024 electricity reached 99.9% of Indians and open defecation fell from 73.2% to 6.7%.",
+            "None of the world's nine largest countries is now low-income, which he reads as the end of being big and poor."
+          ],
+          "numbers": [
+            [
+              "$10,039",
+              "income per head, 2025 (PPP)"
+            ],
+            [
+              "2.6%",
+              "in extreme poverty, 2023"
+            ],
+            [
+              "72.2",
+              "life expectancy, years"
+            ]
+          ],
+          "why": "The China comparison is less about rivalry than arithmetic: at 6% growth per head, incomes double every 12 years, which would put India near today's Brazil or Mexico in about 15 more. That kind of steady compounding, not a single big reform, is what changes jobs, spending and savings for a generation.",
+          "other": "Reaching China's 2009 income is not the same as repeating China's next decade. Tabarrok's own to-do list is long: freer labour and land markets, cleaner air, faster courts and more state capacity. Six percent a year for 15 years is an assumption, and a $3-a-day line says little about how many people sit just above it.",
+          "also": [],
+          "image": "/figs/2026-11-30-1.jpg",
+          "imageAlt": "Chart: India is on the move, and fast. Extreme poverty fell from 47.5% in 1993 to 27.1% in 2011 and 2.6% in 2023. Income per person $10,039 in 2025 (PPP), electricity access 99.9% in 2024, life expectancy 72.2 years.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Marginal Revolution",
+          "pay": false,
+          "themes": [
+            "India",
+            "Markets"
+          ],
+          "emailHead": "India's poverty almost vanishes",
+          "emailTeaser": "Poverty down from 47.5% to 2.6%, and growing faster than China",
+          "cite": "Alex Tabarrok wrote on 27 November 2026 that India's extreme poverty rate fell from 47.5% in 1993 to 2.6% in 2023.",
+          "imageW": 1280,
+          "imageH": 1835
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Regulation",
+          "tag": "",
+          "title": "Sebi plans age, term and tenure caps for stock exchange leaders",
+          "url": "https://m.economictimes.com/prime/money-and-markets/how-sebi-plans-to-overhaul-governance-architecture-of-exchanges-clearing-houses/primearticleshow/136271731.cms",
+          "url2": "",
+          "points": [
+            "Sebi has floated a broad governance overhaul for market infrastructure institutions, meaning stock exchanges, clearing corporations and depositories, in a consultation paper dated 20 November.",
+            "Public interest directors would face a lower age limit, 70 instead of 75, and fewer terms; managing directors would get an overall cap of 12 years across these institutions to curb key-man risk. Bans on related directorships would extend to associates, and committee loads would shrink.",
+            "AMFI's chief executive could join the board of the mutual funds' repo clearing house, but must step aside from risk, default and participant decisions."
+          ],
+          "numbers": [],
+          "why": "Exchanges and depositories police brokers and listed companies, so who sits on their boards, and for how long, shapes how firmly rules get enforced. Rotating leadership is a cheap safeguard against capture, whether by the regulated or by one powerful executive.",
+          "other": "Shorter tenures shrink an already small pool of people who understand market plumbing, and cut institutional memory as cyber and technology risks grow. A fund-industry chief on a clearing house board also invites the conflicts the recusal rules try to fence off. What to watch: public comments close on 11 December.",
+          "also": [],
+          "image": "/figs/2026-11-30-2.jpg",
+          "imageAlt": "Picture tiles: Sebi puts a clock on exchange boardrooms. Public interest directors' top age falls to 70 from 75 with fewer terms; managing directors get a 12-year overall cap; directorship bans widen to associates; AMFI's chief could join the repo clearing house board. Proposals open for comment until 11 December.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "India"
+          ],
+          "emailHead": "Sebi shows exchange bosses the clock",
+          "emailTeaser": "Age cap for public interest directors falls from 75 to 70",
+          "imageW": 1280,
+          "imageH": 2011
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "AI and security",
+          "tag": "",
+          "title": "21 cryptographers form a review group as AI code-breaking rumours grow",
+          "url": "https://x.com/vinod_mit/status/2127039884200468856?a=xuHkaUHBcZ9Oxgiy5jw&s=48",
+          "url2": "https://cirg.org/",
+          "points": [
+            "A new Cryptography Incident Review Group of 21 cryptographers, from MIT, Stanford, EPFL, IBM Research and elsewhere, has gone live to advise on disclosing cryptographic breaks and planning resilience; its first statement is marked forthcoming.",
+            "Member Vinod Vaikuntanathan of MIT says much social media talk of AI labs breaking cryptography is overblown or flat out wrong, yet argues AI should now attack today's assumptions and help build new schemes, with backup plans ready.",
+            "Commentator Andrew Curran claims Anthropic has a lattice cryptanalysis advance short of a practical attack, and expects an announcement soon. This is unconfirmed."
+          ],
+          "numbers": [
+            [
+              "21",
+              "cryptographers in the new review group"
+            ]
+          ],
+          "why": "Banking, payments and software updates rest on certain maths problems staying hard. When leading cryptographers set up a body to handle breaks, it signals they see one as plausible, and that the time to swap today's encryption may be shorter than planned.",
+          "other": "No break has been shown publicly. The alarm rests on social posts and inference, and Vaikuntanathan himself calls some claims flat out wrong; even Curran thinks deployed systems are safe for now. A review group may be sensible preparation, not proof that anything has been cracked.",
+          "also": [
+            {
+              "title": "Andrew Curran on X: speculation about an Anthropic cryptanalysis result",
+              "url": "https://x.com/andrewcurran_/status/2127127873802911864?a=iOTLyXN1Xaug0owCOAw&s=46"
+            }
+          ],
+          "image": "/figs/2026-11-30-3.jpg",
+          "imageAlt": "One big line: AI is knocking on encryption's door. Quote from MIT's Vinod Vaikuntanathan: the future of cryptography cannot depend solely on the hope that existing assumptions survive AI. Known: 21 cryptographers form a review group, first statement forthcoming. Claimed: Andrew Curran says Anthropic has a lattice cryptanalysis advance; unconfirmed.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Vinod Vaikuntanathan on X, CIRG and Andrew Curran on X",
+          "pay": false,
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "Cryptographers brace for AI codebreakers",
+          "emailTeaser": "21 experts form a review group as rumours swirl",
+          "imageW": 1280,
+          "imageH": 2093
+        },
+        {
+          "category": "AI and health",
+          "tag": "Opinion",
+          "title": "Biology is outsmarting investors betting billions on AI drugs",
+          "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
+          "url2": "",
+          "points": [
+            "Investors have put $5 billion into Isomorphic Labs, the Alphabet spinoff run by Nobel laureate Demis Hassabis, at a reported $50 billion valuation, though it has yet to test a medicine in people.",
+            "David Wainer argues the bottleneck is not designing molecules but picking the right biological target: most drugs that fail in trials bind their targets fine, just the wrong ones.",
+            "Pharma leaders offer humbler hopes, faster development and better approval odds, and the value tends to go to whoever runs trials and sells drugs. Isomorphic's first human trials, once expected by the end of 2026, are still in preparation."
+          ],
+          "numbers": [],
+          "why": "Elsewhere in AI, valuations rest on tools that already work in the market. Here the price is a bet on experiments not yet run, and the gap between a clever model and an approved medicine is measured in years of patient trials, not computing power.",
+          "other": "Hassabis has pulled off the improbable before, and Merck, Eli Lilly, Novartis and Johnson & Johnson have all signed deals with Isomorphic. Even booms that lose investors money, like genomics in the early 2000s, can leave science better equipped. The question is who pays for the wait.",
+          "also": [],
+          "image": "/figs/2026-11-30-4.jpg",
+          "imageAlt": "Two sides: Biology is outsmarting the AI drug money. The bet: $5 billion into Isomorphic Labs, a Nobel-winning founder, deals with big drugmakers. The biology: failed drugs hit the wrong targets, trials take years, value goes to trial runners. Reported valuation $50 billion before any human trial.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Health & science"
+          ],
+          "emailHead": "Biology humbles the AI drug boom",
+          "emailTeaser": "A $50 billion valuation, and not one human trial yet",
+          "imageW": 1280,
+          "imageH": 1659
+        },
+        {
+          "category": "Climate",
+          "tag": "Explainer",
+          "title": "How Cop31 broke down over fossil fuels and rich-country hypocrisy",
+          "url": "https://www.theguardian.com/news/2026/nov/29/how-did-cop31-go-wrong-fossil-fuels-global-north-hypocrisy",
+          "url2": "",
+          "points": [
+            "The UN climate summit in Antalya ended without its planned pact after Saudi Arabia, Russia and a few others had every mention of fossil fuels removed from the draft. A coalition of about 130 countries, with the EU leading in the room, refused to back it, and close to 40 said so in the final plenary.",
+            "Developing countries called the EU hypocritical: firm on fossil fuels while approving oil and gas at home and offering no new money for adaptation or loss and damage. Nepal got $22m from that fund after a glacier collapse killed over 1,500 people.",
+            "A split Turkish-Australian presidency added confusion. Ethiopia hosts Cop32 next year."
+          ],
+          "numbers": [
+            [
+              "130",
+              "countries in the coalition"
+            ],
+            [
+              "$22m",
+              "Nepal's loss and damage payout"
+            ],
+            [
+              "~40",
+              "countries rejected the text"
+            ]
+          ],
+          "why": "India sits on both sides of this fight: it objected to a late, binding target of 35% of energy from electricity by 2035, and Indian think tanks blame the global north for blocking finance. With a strong El Niño threatening 50 million people with acute hunger, a stalled process costs poorer countries most.",
+          "other": "Some veterans call the breakdown a win: Climate Analytics' Bill Hare said it defended the process against a coordinated attack by a few countries. And ditching consensus for majority voting could leave the most vulnerable with less say, as the least developed countries' negotiator warns. A weak deal may have been worse than none.",
+          "also": [],
+          "image": "/figs/2026-11-30-5.jpg",
+          "imageAlt": "Timeline: Cop31 broke over two words, fossil fuels. Thursday, a draft drops every mention of fossil fuels; Saturday evening, about 30 ministers backed by at least 130 countries confront the hosts; talks break down; close to 40 countries reject the text; next year Ethiopia hosts Cop32. Figures: 130 countries in the coalition; $22m paid to Nepal after a glacier collapse killed over 1,500.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Guardian",
+          "pay": false,
+          "themes": [
+            "Geopolitics"
+          ],
+          "emailHead": "Cop31 breaks over two words",
+          "emailTeaser": "130 countries walk rather than drop fossil fuels",
+          "cite": "The Guardian reported on 29 November 2026 that Nepal received $22m from the loss and damage fund after a glacier collapse killed more than 1,500 people.",
+          "imageW": 1280,
+          "imageH": 2151
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Messy reforms.",
+    "b": "Relentless compounding.",
+    "line": "India's gains came from steady compounding, while AI's leaps and the world's climate deals still have to survive slower real-world tests."
+  },
+  "cover": "/figs/2026-11-30-cover.jpg",
+  "coverAlt": "India's poverty hits 2.6%. Chiefs get caps, codes get guards. AI drugs: $50bn, untried. Climate talks run dry.",
+  "stressIndex": {
+    "score": 50,
+    "band": "Severe",
+    "asOf": "2026-11-27"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25607.1992,
+        "asOf": "2026-11-27",
+        "prev": 25884.5,
+        "week": 25800.5996,
+        "spark": [
+          22622.6992,
+          22997.3496,
+          23146.1504,
+          22888.9492,
+          22811.3496,
+          22687.6504,
+          22600,
+          22753.1992,
+          22749.75,
+          22698.8496,
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7297.4902,
+        "asOf": "2026-11-27",
+        "prev": 7182.7798,
+        "week": 6910.3901,
+        "spark": [
+          7659.4399,
+          7690.73,
+          7712.5698,
+          7757.1699,
+          7663.4302,
+          7623.6802,
+          7676.77,
+          7722.6001,
+          7743.98,
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.936,
+        "asOf": "2026-11-27",
+        "prev": 4.848,
+        "week": 4.912,
+        "spark": [
+          5.098,
+          5.136,
+          5.117,
+          5.146,
+          4.953,
+          4.988,
+          4.986,
+          4.993,
+          5.045,
+          4.989,
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 95.44,
+        "asOf": "2026-11-27",
+        "prev": 91.26,
+        "week": 92.57,
+        "spark": [
+          109.55,
+          108.79,
+          108.82,
+          113.17,
+          116.72,
+          115.81,
+          113.88,
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3639.6001,
+        "asOf": "2026-11-27",
+        "prev": 3596.8999,
+        "week": 3515.3999,
+        "spark": [
+          4160.1001,
+          4142.6001,
+          4150,
+          4060.3999,
+          4007.8999,
+          4038.3999,
+          4074.6001,
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.99,
+        "asOf": "2026-11-28",
+        "prev": 92.4499,
+        "week": 92.67,
+        "spark": [
+          94.7113,
+          94.938,
+          95.187,
+          95.1778,
+          95.2095,
+          95.1524,
+          94.95,
+          94.905,
+          94.7254,
+          94.7484,
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99
+        ]
+      }
+    ]
+  }
+}
