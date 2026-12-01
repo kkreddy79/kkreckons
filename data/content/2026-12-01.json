@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-01",
+  "slice": "Quantum locks leak. Java exploit: 4 days. Down 67%, still bullish. Rules sought, moats lag. Ideas, outsourced.",
+  "artifact": "https://claude.ai/artifact/F6fMhxDZVHTafoBYW2cHR5",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "1 hour",
+      "text": "Time Calif needed to find a Java flaw with AI, for under $200 in tokens",
+      "url": "https://www.moneycontrol.com/artificial-intelligence/how-a-security-engineer-from-gujarat-used-ai-to-exploit-java-in-days-not-weeks-article-14090637.html"
+    },
+    {
+      "num": "$500tn",
+      "text": "Global wealth one AI fund manager says AI could erase, from stocks to gold and property",
+      "url": "https://www.livemint.com/economy/from-nvidia-to-gold-why-this-25-year-old-investor-sees-a-500-trillion-wealth-wipeout-coming-11795948178292.html"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Cybersecurity",
+          "tag": "",
+          "title": "Anthropic AI finds weakness in NIST post-quantum encryption standards",
+          "url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e",
+          "url2": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+          "points": [
+            "Anthropic appears to have built an algorithm that breaks ML-KEM and ML-DSA, two lattice-based standards promoted by the US standards body NIST to keep data safe from future quantum computers, a Guardian explainer says.",
+            "The Wall Street Journal reports the work was shown at an invitation-only meeting of cryptographers at MIT this month and written up in an academic paper. Anthropic declined to comment.",
+            "Both stress there is no immediate risk to today's encryption: the attack would need machines that don't exist and may never be built."
+          ],
+          "numbers": [
+            [
+              "2",
+              "post-quantum standards said to fall"
+            ],
+            [
+              "None",
+              "immediate risk to today's encryption"
+            ]
+          ],
+          "why": "Banks, messaging apps, VPN providers and governments were only starting to move to these standards to future-proof their data. If the lattice maths is weaker than believed, that migration plan needs rethinking, and AI becomes a tool for stress-testing codes before they are trusted.",
+          "other": "The claim rests on a paper few have seen and on computers no one can build, so it can't be checked by simply running it. Until other cryptographers review the work, this is a warning about future systems, not proof that today's locks are broken.",
+          "also": [
+            {
+              "title": "Anthropic says it has cracked form of advanced data protection encryption (The Guardian)",
+              "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+            }
+          ],
+          "image": "/figs/2026-12-01-1.jpg",
+          "imageAlt": "Timeline: AI finds a crack in quantum-proof locks. Starts with RSA, which ordinary computers would need millions of years to break; then the quantum threat; NIST's 2024 lattice-based standards; this month Anthropic's research appears to break ML-KEM and ML-DSA; next step unsettled, with no immediate risk.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal and The Guardian",
+          "pay": true,
+          "freeUrl": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
+          "freeSrc": "The Guardian",
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "AI dents the quantum-proof locks",
+          "emailTeaser": "Two encryption standards may fall, but not today",
+          "imageW": 1280,
+          "imageH": 2265
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Cybersecurity",
+          "tag": "",
+          "title": "Gujarat engineer uses AI to build a Java exploit in days",
+          "url": "https://www.moneycontrol.com/artificial-intelligence/how-a-security-engineer-from-gujarat-used-ai-to-exploit-java-in-days-not-weeks-article-14090637.html",
+          "url2": "",
+          "points": [
+            "Jenish Rakholiya, 31, an IIT Roorkee graduate at Sunnyvale startup Calif, turned a Java flaw that colleague Quang Luong found with OpenAI models, in an hour and for under $200 of tokens, into a reliable working exploit.",
+            "New to the Java Virtual Machine's internals, he leaned on OpenAI and Anthropic models to learn fast and debug failed attempts: three to four days, he says, against weeks to a month alone.",
+            "Calif calls it the 'centaur hacker', part human, part AI. A Forescout study found 99 flaws in 90 hours for $935."
+          ],
+          "numbers": [
+            [
+              "1 hr",
+              "to find the Java flaw"
+            ],
+            [
+              "3-4 days",
+              "to build the exploit"
+            ],
+            [
+              "$2.58",
+              "AI cost per flaw, Forescout"
+            ]
+          ],
+          "why": "AI is collapsing the time and cost of turning a bug into an attack. Java runs core systems at banks, airlines and telecom firms, and those defenders now face exploits built in days while patching still takes weeks.",
+          "other": "Rakholiya's own point is that AI multiplies skill rather than replacing it: an experienced exploit writer got the boost. The same speed is open to defenders hunting their own bugs, so the advantage may go to whichever side adopts faster, not to attackers by default.",
+          "also": [],
+          "image": "/figs/2026-12-01-2.jpg",
+          "imageAlt": "Picture tiles: AI builds a Java exploit in days. 1 hour to find the flaw for under $200 in tokens; 3 to 4 days to build the exploit versus weeks to a month without AI; Forescout found 99 bugs in 90 hours at $2.58 each; Google's Big Sleep found an SQLite flaw in November 2024.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Moneycontrol",
+          "pay": false,
+          "themes": [
+            "AI",
+            "India"
+          ],
+          "emailHead": "The centaur hacker arrives",
+          "emailTeaser": "A Java flaw found in an hour, weaponised in four days",
+          "imageW": 1280,
+          "imageH": 1915
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Markets",
+          "tag": "",
+          "title": "Fund manager who lost 67% sees a $500tn AI wealth wipeout",
+          "url": "https://www.livemint.com/economy/from-nvidia-to-gold-why-this-25-year-old-investor-sees-a-500-trillion-wealth-wipeout-coming-11795948178292.html",
+          "url2": "",
+          "points": [
+            "Leopold Aschenbrenner's fund, Situational Awareness, fell 67% from its June peak in July. In a 167-page investor letter the 25-year-old takes the blame and says the drop should have been nearer half.",
+            "He still bets on fast AI: Claude automating 95% of Anthropic's research by November 2027, and Anthropic and OpenAI earning over $1 trillion combined that year.",
+            "His darker call: about $500 trillion of wealth erased, 400-plus S&P 500 firms near worthless, gold undercut by asteroid mining. Unique assets like the Mona Lisa win."
+          ],
+          "numbers": [
+            [
+              "$500tn",
+              "wealth he says AI could erase"
+            ],
+            [
+              "67%",
+              "fund's July fall from June peak"
+            ]
+          ],
+          "why": "It is the boldest version of the AI-disruption trade from someone with real money on it, tying stocks, gold and property to one bet on AI's speed. It also comes with a checkable test: the $1 trillion revenue call by the end of 2027.",
+          "other": "His fund just lost two-thirds of its value in a month on a version of this view, and critics say he misreads pricing power and how slowly supply chains move. A forecast in which almost every asset collapses is hard to invest in and easy to be early on.",
+          "also": [],
+          "image": "/figs/2026-12-01-3.jpg",
+          "imageAlt": "Two sides: a 67% loss and a $500 trillion warning. The forecast: Claude automates 95% of Anthropic's research by November 2027, Anthropic and OpenAI top $1 trillion revenue in 2027, 400-plus S&P 500 firms near worthless. The pushback: Majmudar on pricing power, Baker on labs keeping their lead, Yan on supply chains.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": false,
+          "themes": [
+            "Markets",
+            "AI"
+          ],
+          "emailHead": "Down two-thirds, still all in",
+          "emailTeaser": "Aschenbrenner's 167-page letter bets on AI, not gold",
+          "imageW": 1280,
+          "imageH": 1713
+        },
+        {
+          "category": "Regulation",
+          "tag": "Opinion",
+          "title": "Paulson: US financial rules need rewiring for the AI age",
+          "url": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+          "url2": "",
+          "points": [
+            "Former Treasury secretary Hank Paulson argues AI is outrunning government and that America's financial rules need updating, with the executive branch and AI firms leading, not Congress.",
+            "His list: early reporting of breaches and rogue model behaviour, an approval process for new model releases, shared cyber defences for smaller banks, hospitals and utilities, and a hard look at opaque circular AI investments.",
+            "He also warns costly US chips could leave firms behind China's cheaper open-source models."
+          ],
+          "numbers": [],
+          "why": "When a former Treasury chief invokes the Silicon Valley Bank collapse in a column about AI, the AI boom's financing, not just its technology, is being framed as a systemic risk. Disclosure rules and model approvals would reach every AI-exposed investor.",
+          "other": "Pre-approval of models by regulators who are still building technical skill could slow US firms while rivals ship freely, the very competitiveness risk Paulson flags. Sidelining Congress also puts sweeping rules in executive hands that can change with each administration.",
+          "also": [],
+          "image": "/figs/2026-12-01-4.jpg",
+          "imageAlt": "One big line, Hank Paulson's argument paraphrased: AI is moving faster than government can grasp it, so update the rules now. What he wants: early breach and rogue-model reporting, model approvals, shared cyber defences. Where he looks: circular AI investments, risky AI financing, costly US chips.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Banking",
+            "AI"
+          ],
+          "emailHead": "A former Treasury chief sounds the alarm",
+          "emailTeaser": "Paulson wants AI model approvals and breach reporting",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 1831
+        },
+        {
+          "category": "Investing",
+          "tag": "Opinion",
+          "title": "Wide moats are investing's holy grail, yet the moat index lags",
+          "url": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3",
+          "url2": "",
+          "points": [
+            "WSJ's Spencer Jakab revisits Warren Buffett's 'moat': a business that keeps high profits and fends off rivals for years, as with Geico, Coca-Cola and Apple.",
+            "Morningstar's index of wide-moat stocks has trailed the S&P 500 since 2002, partly because strong businesses are popular and so pricey; a version that also weighed value did better.",
+            "Once 'unbeatable' names like Nokia, Myspace, Yahoo and Kodak show moats drain. His suggestion for most investors: rules-based quality and value screens."
+          ],
+          "numbers": [],
+          "why": "With AI threatening to drain moats faster than ever, as other stories in this edition argue, paying up for 'quality' carries more risk. The lesson holds for any investor: a great business is not a great stock at any price.",
+          "other": "Quality and value screens are crowded trades too, and one index lagging one benchmark over one stretch doesn't prove moats don't matter. Buffett's record suggests they do, when bought at a sensible price.",
+          "also": [],
+          "image": "/figs/2026-12-01-5.jpg",
+          "imageAlt": "Scene: a castle with a moat at dusk, headline The moat premium. Since 2002, Morningstar's wide-moat index has trailed the S&P 500. Why moats matter: defended profits, Buffett's Geico, Coca-Cola, Apple. Why the index lagged: popular firms are pricey, and once-unbeatable Nokia, Myspace, Yahoo and Kodak faded.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "Personal finance"
+          ],
+          "emailHead": "Castles, moats and overpaying",
+          "emailTeaser": "Why the wide-moat index trailed the S&P 500",
+          "imageW": 1280,
+          "imageH": 1551
+        },
+        {
+          "category": "Science",
+          "tag": "",
+          "title": "OpenAI study of 580,000 messages shows how scientists use ChatGPT",
+          "url": "https://www.nature.com/articles/d41586-026-03898-z",
+          "url2": "",
+          "points": [
+            "OpenAI analysed over 580,000 messages from 1,819 scientists on its free ChatGPT for Academic Researchers plan. The report, out on 6 November, has not been peer reviewed.",
+            "More than two-thirds used it to generate and refine ideas, and over half of a typical scientist's messages were about reading and writing.",
+            "Surveyed scientists said tasks went almost twice as fast, and coding took nearly three times as long without AI. About 45% had to check or fix its answers."
+          ],
+          "numbers": [
+            [
+              "580k+",
+              "messages analysed"
+            ],
+            [
+              "2/3+",
+              "used it for ideas"
+            ],
+            [
+              "45%",
+              "had to check or fix answers"
+            ]
+          ],
+          "why": "AI is moving from writing aid to idea partner in labs, which shapes what gets researched in the first place. Few authors declare AI use, so readers of papers may not know how much of the work was machine-assisted.",
+          "other": "The data comes from OpenAI about its own product, and the speed-ups are self-reported, which critics say people judge badly. More ideas may also mean more of the same popular ideas, a risk the authors themselves note.",
+          "also": [],
+          "image": "/figs/2026-12-01-6.jpg",
+          "imageAlt": "Chart: scientists hand ideas to ChatGPT. Self-reported time without AI: all research tasks almost 2 times as long, ideation 2 times, research coding nearly 3 times. Stats: 580,000-plus messages from 1,819 scientists, over two-thirds used it for ideas, 45% had to check or fix answers.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Nature",
+          "pay": false,
+          "themes": [
+            "Health & science",
+            "AI"
+          ],
+          "emailHead": "Labs outsource the brainstorm",
+          "emailTeaser": "Two-thirds of scientists used ChatGPT for ideas",
+          "imageW": 1280,
+          "imageH": 1791
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Breaking things got cheap.",
+    "b": "Fixing them did not.",
+    "line": "From encryption to Java to portfolios, AI is cutting the cost of finding weak spots, while repairing systems, rules and beliefs stays slow, human work."
+  },
+  "cover": "/figs/2026-12-01-cover.jpg",
+  "coverAlt": "Quantum locks leak. Java exploit: 4 days. Down 67%, still bullish. Rules sought, moats lag. Ideas, outsourced.",
+  "stressIndex": {
+    "score": 47,
+    "band": "Elevated",
+    "asOf": "2026-11-30"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25607.1992,
+        "asOf": "2026-11-27",
+        "prev": 25884.5,
+        "week": 25800.5996,
+        "spark": [
+          22622.6992,
+          22997.3496,
+          23146.1504,
+          22888.9492,
+          22811.3496,
+          22687.6504,
+          22600,
+          22753.1992,
+          22749.75,
+          22698.8496,
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7344.73,
+        "asOf": "2026-11-30",
+        "prev": 7297.4902,
+        "week": 7237.1699,
+        "spark": [
+          7690.73,
+          7712.5698,
+          7757.1699,
+          7663.4302,
+          7623.6802,
+          7676.77,
+          7722.6001,
+          7743.98,
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.923,
+        "asOf": "2026-11-30",
+        "prev": 4.936,
+        "week": 4.918,
+        "spark": [
+          5.136,
+          5.117,
+          5.146,
+          4.953,
+          4.988,
+          4.986,
+          4.993,
+          5.045,
+          4.989,
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 95.44,
+        "asOf": "2026-11-27",
+        "prev": 91.26,
+        "week": 92.57,
+        "spark": [
+          109.55,
+          108.79,
+          108.82,
+          113.17,
+          116.72,
+          115.81,
+          113.88,
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3639.6001,
+        "asOf": "2026-11-27",
+        "prev": 3596.8999,
+        "week": 3515.3999,
+        "spark": [
+          4160.1001,
+          4142.6001,
+          4150,
+          4060.3999,
+          4007.8999,
+          4038.3999,
+          4074.6001,
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.99,
+        "asOf": "2026-11-28",
+        "prev": 92.4499,
+        "week": 92.67,
+        "spark": [
+          94.7113,
+          94.938,
+          95.187,
+          95.1778,
+          95.2095,
+          95.1524,
+          94.95,
+          94.905,
+          94.7254,
+          94.7484,
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99
+        ]
+      }
+    ]
+  }
+}
