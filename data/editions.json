@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-01",
+    "slice": "Quantum locks leak. Java exploit: 4 days. Down 67%, still bullish. Rules sought, moats lag. Ideas, outsourced.",
+    "artifact": "https://claude.ai/artifact/F6fMhxDZVHTafoBYW2cHR5",
+    "readingMinutes": 7,
+    "image": "/figs/2026-12-01-1.jpg",
+    "cover": "/figs/2026-12-01-cover.jpg",
+    "coverAlt": "Quantum locks leak. Java exploit: 4 days. Down 67%, still bullish. Rules sought, moats lag. Ideas, outsourced.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Anthropic AI finds weakness in NIST post-quantum encryption standards",
+        "category": "Cybersecurity",
+        "tag": "",
+        "url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e",
+        "src": "The Wall Street Journal and The Guardian",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Gujarat engineer uses AI to build a Java exploit in days",
+        "category": "Cybersecurity",
+        "tag": "",
+        "url": "https://www.moneycontrol.com/artificial-intelligence/how-a-security-engineer-from-gujarat-used-ai-to-exploit-java-in-days-not-weeks-article-14090637.html",
+        "src": "Moneycontrol",
+        "pay": false,
+        "themes": [
+          "AI",
+          "India"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Fund manager who lost 67% sees a $500tn AI wealth wipeout",
+        "category": "Markets",
+        "tag": "",
+        "url": "https://www.livemint.com/economy/from-nvidia-to-gold-why-this-25-year-old-investor-sees-a-500-trillion-wealth-wipeout-coming-11795948178292.html",
+        "src": "Mint",
+        "pay": false,
+        "themes": [
+          "Markets",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Paulson: US financial rules need rewiring for the AI age",
+        "category": "Regulation",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Banking",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Wide moats are investing's holy grail, yet the moat index lags",
+        "category": "Investing",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Personal finance"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "OpenAI study of 580,000 messages shows how scientists use ChatGPT",
+        "category": "Science",
+        "tag": "",
+        "url": "https://www.nature.com/articles/d41586-026-03898-z",
+        "src": "Nature",
+        "pay": false,
+        "themes": [
+          "Health & science",
+          "AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "slice": "India's poverty hits 2.6%. Chiefs get caps, codes get guards. AI drugs: $50bn, untried. Climate talks run dry.",
     "artifact": "https://claude.ai/artifact/5oZY416CGyGYpbPCT7fCC6",

@@ -772,5 +772,18 @@
       "band": "Severe",
       "asOf": "2026-11-27"
     }
+  },
+  "2026-12-01": {
+    "artifact": "https://claude.ai/artifact/F6fMhxDZVHTafoBYW2cHR5",
+    "stressIndex": {
+      "score": 47,
+      "band": "Elevated",
+      "asOf": "2026-11-30"
+    },
+    "stories": {
+      "Paulson: US financial rules need rewiring for the AI age": {
+        "stressIndex": true
+      }
+    }
   }
 }
