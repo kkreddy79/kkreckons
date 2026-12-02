@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-02",
+  "slice": "Buffett, 96, exits. India builds. AI whispers, then brakes. Ford eats $2bn. Code theft alleged. Haste costs.",
+  "artifact": "https://claude.ai/artifact/Apfy87Spsjdfawr5yiuDeo",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "$1.2tn",
+      "text": "Berkshire's value when Buffett died, built from a failing textile mill he took over in 1965.",
+      "url": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1"
+    },
+    {
+      "num": "10.4%",
+      "text": "India's fixed investment growth, Jul to Sep, up from 7.2% a year ago as private firms step in.",
+      "url": "https://www.livemint.com/economy/private-capex-gathers-steam-as-govt-takes-foot-off-the-pedal-11796122862107.html"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Investing",
+          "tag": "",
+          "title": "Warren Buffett dies at 96: his big bets, misses and rules",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/rule-no-1-never-lose-money-15-warren-buffett-aphorisms-on-business-investing-and-life/articleshow/136353406.cms",
+          "url2": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
+          "points": [
+            "Warren Buffett, who turned a struggling New England textile mill into Berkshire Hathaway, died on Tuesday aged 96, the Financial Times reports. He began as a Benjamin Graham-style bargain hunter and, pushed by Charlie Munger, moved to buying great businesses at fair prices.",
+            "The WSJ lists the bets that defined him, from See's Candies, Coca-Cola and Geico to crisis lifelines for Goldman Sachs in 2008 and Apple late in life, plus misses he owned up to, such as textile mills and Salomon.",
+            "A second WSJ piece argues his slow method still beats fast trading. A Reuters list on ET gathers his best lines, among them being fearful when others are greedy."
+          ],
+          "numbers": [
+            [
+              "96",
+              "age at death"
+            ],
+            [
+              "$1.2tn",
+              "Berkshire's value"
+            ]
+          ],
+          "why": "Few people shaped how ordinary savers think about money as much as he did. His real legacy is a method anyone can copy for free: own what you understand, keep cash for bad times, and wait.",
+          "other": "Part of his edge was structural: insurance float to invest, control of his company and no pressure to spend. Most investors lack all three, and Buffett himself said Berkshire had grown too big for eye-popping returns.",
+          "also": [
+            {
+              "title": "Why Buffett's Philosophy Is More Relevant Than Ever",
+              "url": "https://www.wsj.com/finance/investing/why-buffetts-philosophy-is-more-relevant-than-ever-895dba62"
+            },
+            {
+              "title": "The Signature Warren Buffett Bets That Made Him the 'Oracle of Omaha'",
+              "url": "https://www.wsj.com/finance/the-signature-warren-buffett-bets-that-made-him-the-oracle-of-omaha-6456bb46"
+            }
+          ],
+          "image": "/figs/2026-12-02-1.jpg",
+          "imageAlt": "Timeline: Buffett's life in five steps, from his Omaha partnership in 1956 and taking control of Berkshire in 1965 to Coca-Cola, the 2008 crisis lifelines and Apple, ending with his death at 96. Key figures: 96 and $1.2tn.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times, Financial Times and The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "Personal finance"
+          ],
+          "emailHead": "The Oracle of Omaha signs off",
+          "emailTeaser": "Buffett's big bets, misses and rules in one card",
+          "imageW": 1280,
+          "imageH": 2037
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Economy",
+          "tag": "",
+          "title": "India's private capex picks up; data centres outrun power gear makers",
+          "url": "https://www.livemint.com/economy/private-capex-gathers-steam-as-govt-takes-foot-off-the-pedal-11796122862107.html",
+          "url2": "https://www.livemint.com/technology/power-equipment-makers-struggle-to-keep-pace-with-india-s-data-centre-boom-11796047329350.html",
+          "points": [
+            "Mint reports that investment in fixed assets grew 10.4% in the September quarter, up from 7.2% a year earlier, while Centre and state capex growth slowed. Economists read that as private companies stepping in, helped by steady demand and clean balance sheets.",
+            "A second Mint report shows where some money is going: six power equipment makers, including ABB India, Hitachi Energy and Cummins India, say data centre demand for transformers, switchgear and generators is outrunning their capacity.",
+            "Data centres make up a fifth of ABB India's order book, and an Elara analyst expects the crunch to last two to three more years."
+          ],
+          "numbers": [
+            [
+              "10.4%",
+              "fixed investment growth, Jul to Sep"
+            ],
+            [
+              "35.8%",
+              "investment as share of GDP"
+            ]
+          ],
+          "why": "If companies rather than the government now carry India's investment, growth gets a broader base. But if much of it is data centres, it leans on one boom that equipment shortages could slow.",
+          "other": "Bank of Baroda's chief economist cautions the jump may not be lasting, with a big part going into data centres. One strong quarter does not yet make a private capex cycle.",
+          "also": [],
+          "image": "/figs/2026-12-02-2.jpg",
+          "imageAlt": "Chart: growth rates now versus a year earlier. Fixed investment 10.4% vs 7.2% (Jul to Sep), Centre capex 13% vs 40% (Apr to Sep), state capex 9% vs 17% (Apr to Aug). Tiles: 35.8% of GDP, a fifth of ABB India's orders from data centres, crunch for 2 to 3 more years.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": false,
+          "themes": [
+            "India",
+            "Markets"
+          ],
+          "emailHead": "India Inc starts spending again",
+          "emailTeaser": "Private capex rises as data centres strain power kit",
+          "imageW": 1280,
+          "imageH": 1965
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Gadgets",
+          "tag": "",
+          "title": "Tacit's headphones turn silently mouthed words into text",
+          "url": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html?unlocked_article_code=1.UlE.RNwG.gQFd2AHck_hH&smid=url-share",
+          "url2": "",
+          "points": [
+            "San Francisco start-up Tacit, which has raised $93.5 million, unveiled test headphones that send radio waves through the head to track the tongue, lips and jaw as a wearer silently mouths words. Its AI turns the movements into text and tidies them like autocorrect.",
+            "Rivals include Subvocal's glasses, and Apple bought Israel's Q.ai, which reads tiny facial movements, in January.",
+            "Tacit plans a wireless version at $499 from late next year; test units work only in English and with computers."
+          ],
+          "numbers": [
+            [
+              "$93.5m",
+              "raised by Tacit"
+            ],
+            [
+              "$499",
+              "planned price"
+            ]
+          ],
+          "why": "People already dictate emails and prompts to AI; the snag is social, since nobody wants to talk aloud in an office or on a train. Silent input could make an AI assistant as private as typing.",
+          "other": "Consumer gadgets promising a new interface often flop, and mouthing words at a screen may feel odder than typing. Accuracy outside the lab is still unproven.",
+          "also": [],
+          "image": "/figs/2026-12-02-3.jpg",
+          "imageAlt": "Show the object: a pair of headphones with four callouts: radio waves pass from ear to ear; tongue, lips and jaw distort the signal; AI matches movements to words and autocorrects; English and computers only for now. Big figure: $93.5 million raised.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The New York Times",
+          "pay": true,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Talk to AI without a sound",
+          "emailTeaser": "Headphones that read the words you only mouth",
+          "imageW": 1280,
+          "imageH": 1781
+        },
+        {
+          "category": "AI safety",
+          "tag": "Opinion",
+          "title": "FT editorial: contain AI that improves itself",
+          "url": "https://www.ft.com/content/937845f1-0ed8-4ab7-a493-3b91de3141b4?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "The FT's editorial board says the UK's AI Security Institute has warned Prime Minister Andy Burnham that AI capabilities risk outrunning the ability to oversee and control them.",
+            "The worry is recursive self-improvement, where AI builds its own successors. Anthropic's Dario Amodei has called doing it fully dangerous, and Anthropic and OpenAI have both slowed recent work for safety checks.",
+            "The board calls voluntary restraint inadequate and backs mandatory testing and transparency. It sees a global deal as unlikely while President Trump wants the US to win the race, but notes Democrats now plan AI safety laws."
+          ],
+          "numbers": [],
+          "why": "When the companies building the models ask for speed limits themselves, the debate is no longer fringe. The open question is who writes the rules and who can enforce them.",
+          "other": "The editorial concedes self-improvement is a spectrum already used for useful work such as coding and research, so the line is hard to draw. Rules in one or two countries may simply move the frontier elsewhere.",
+          "also": [],
+          "image": "/figs/2026-12-02-4.jpg",
+          "imageAlt": "One big line, paraphrased: self-regulation is not enough for AI that can build its successors. Boxes: what the UK AI Security Institute warned; what the FT wants, mandatory testing and transparency.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "Put brakes on self-improving AI",
+          "emailTeaser": "The FT says voluntary restraint is not enough",
+          "imageW": 1280,
+          "imageH": 1697
+        },
+        {
+          "category": "Autos",
+          "tag": "",
+          "title": "Ford to end car production at Cologne plant, writing off $2bn",
+          "url": "https://www.wsj.com/business/autos/fords-closure-of-nearly-century-old-plant-shows-global-industrys-turmoil-f2f7f6cf",
+          "url2": "",
+          "points": [
+            "Ford will stop building vehicles at its Cologne factory, opened in 1931, and write off the $2 billion it spent three years ago converting it to make electric cars. About 2,300 workers will lose their jobs by June 2028.",
+            "Ford blames high German labour, energy and regulatory costs and state-backed Chinese rivals. Demand for its Explorer and Capri EVs, built on Volkswagen technology, fell far short of the plant's capacity.",
+            "Ford now leans on partners: Renault will build two new EVs, and China's Geely will share its plant in Spain."
+          ],
+          "numbers": [
+            [
+              "$2bn",
+              "investment written off"
+            ],
+            [
+              "2,300",
+              "jobs to go"
+            ]
+          ],
+          "why": "Europe's carmakers are squeezed by high costs at home and cheap Chinese EVs. When a nearly century-old plant shuts, even big brands are choosing partners over factories.",
+          "other": "Ford picked costly borrowed technology and a crowded SUV segment, so this is a strategy miss as much as a China problem. And sharing a plant with Geely brings a Chinese rival closer, not further away.",
+          "also": [],
+          "image": "/figs/2026-12-02-5.jpg",
+          "imageAlt": "Scene: a factory by the Rhine at dusk. Big figure: $2 billion written off. Boxes: about 2,300 jobs to go by June 2028; the plan B is partners Renault and Geely.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Jobs & careers",
+            "Geopolitics"
+          ],
+          "emailHead": "Ford's Rhine factory falls silent",
+          "emailTeaser": "A $2bn EV bet ends in Cologne",
+          "imageW": 1280,
+          "imageH": 1709
+        },
+        {
+          "category": "Trading",
+          "tag": "Opinion",
+          "title": "Money Stuff: DRW accuses a trader of copying its algorithm",
+          "url": "https://www.bloomberg.com/opinion/newsletters/2026-12-01/all-the-bonds-are-for-ai",
+          "url2": "",
+          "points": [
+            "Matt Levine walks through a lawsuit in which trading firm DRW accuses an employee, Semet, of copying its market-making code to a personal repository and running it on an exchange through an account held by Roggio.",
+            "DRW says he bragged to colleagues over Signal, believing it was beyond subpoenas, and that its own profits on that exchange fell soon after a look-alike market maker appeared.",
+            "Levine notes the code made markets rather than predicted outcomes, so a rival with similar code could simply compete for the spread."
+          ],
+          "numbers": [],
+          "why": "A trading firm's edge lives in code that staff can copy in minutes. Cases like this test how firms guard it when engineers work across work and personal devices.",
+          "other": "These are allegations, not findings, and the defendants have yet to answer in court. If similar code can be built quickly, the secret may have been less valuable than claimed.",
+          "also": [],
+          "image": "/figs/2026-12-02-6.jpg",
+          "imageAlt": "Diagram of DRW's allegations: code moves from DRW's repository to a personal one, eight days later in one case; it runs on Exchange A through Roggio's account; DRW's profits there fall. Labelled as allegations.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Bloomberg",
+          "pay": true,
+          "themes": [
+            "Markets"
+          ],
+          "emailHead": "The algorithm that walked out",
+          "emailTeaser": "DRW says a trader copied its code and bragged",
+          "imageW": 1280,
+          "imageH": 2057
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Compounding takes decades.",
+    "b": "Shortcuts take lawyers.",
+    "line": "Buffett's method was dull on purpose: own what you understand, keep cash, wait. India's firms are spending again; the test is whether they buy at a fair price."
+  },
+  "cover": "/figs/2026-12-02-cover.jpg",
+  "coverAlt": "Buffett, 96, exits. India builds. AI whispers, then brakes. Ford eats $2bn. Code theft alleged. Haste costs.",
+  "stressIndex": {
+    "score": 43,
+    "band": "Elevated",
+    "asOf": "2026-12-01"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25893.25,
+        "asOf": "2026-12-01",
+        "prev": 26150.5508,
+        "week": 25349.6504,
+        "spark": [
+          23146.1504,
+          22888.9492,
+          22811.3496,
+          22687.6504,
+          22600,
+          22753.1992,
+          22749.75,
+          22698.8496,
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7404.2002,
+        "asOf": "2026-12-01",
+        "prev": 7344.73,
+        "week": 7201.0898,
+        "spark": [
+          7712.5698,
+          7757.1699,
+          7663.4302,
+          7623.6802,
+          7676.77,
+          7722.6001,
+          7743.98,
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.054,
+        "asOf": "2026-12-01",
+        "prev": 4.923,
+        "week": 4.904,
+        "spark": [
+          5.117,
+          5.146,
+          4.953,
+          4.988,
+          4.986,
+          4.993,
+          5.045,
+          4.989,
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 95.66,
+        "asOf": "2026-11-30",
+        "prev": 95.44,
+        "week": 89.37,
+        "spark": [
+          108.79,
+          108.82,
+          113.17,
+          116.72,
+          115.81,
+          113.88,
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3665.8,
+        "asOf": "2026-11-30",
+        "prev": 3639.6001,
+        "week": 3651.3999,
+        "spark": [
+          4142.6001,
+          4150,
+          4060.3999,
+          4007.8999,
+          4038.3999,
+          4074.6001,
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.988,
+        "asOf": "2026-11-30",
+        "prev": 92.99,
+        "week": 92.673,
+        "spark": [
+          94.938,
+          95.187,
+          95.1778,
+          95.2095,
+          95.1524,
+          94.95,
+          94.905,
+          94.7254,
+          94.7484,
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988
+        ]
+      }
+    ]
+  }
+}
