@@ -1,5 +1,92 @@
 [
   {
+    "date": "2026-12-02",
+    "slice": "Buffett, 96, exits. India builds. AI whispers, then brakes. Ford eats $2bn. Code theft alleged. Haste costs.",
+    "artifact": "https://claude.ai/artifact/Apfy87Spsjdfawr5yiuDeo",
+    "readingMinutes": 7,
+    "image": "/figs/2026-12-02-1.jpg",
+    "cover": "/figs/2026-12-02-cover.jpg",
+    "coverAlt": "Buffett, 96, exits. India builds. AI whispers, then brakes. Ford eats $2bn. Code theft alleged. Haste costs.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Warren Buffett dies at 96: his big bets, misses and rules",
+        "category": "Investing",
+        "tag": "",
+        "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/rule-no-1-never-lose-money-15-warren-buffett-aphorisms-on-business-investing-and-life/articleshow/136353406.cms",
+        "src": "The Economic Times, Financial Times and The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Personal finance"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "India's private capex picks up; data centres outrun power gear makers",
+        "category": "Economy",
+        "tag": "",
+        "url": "https://www.livemint.com/economy/private-capex-gathers-steam-as-govt-takes-foot-off-the-pedal-11796122862107.html",
+        "src": "Mint",
+        "pay": false,
+        "themes": [
+          "India",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Tacit's headphones turn silently mouthed words into text",
+        "category": "Gadgets",
+        "tag": "",
+        "url": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html?unlocked_article_code=1.UlE.RNwG.gQFd2AHck_hH&smid=url-share",
+        "src": "The New York Times",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "FT editorial: contain AI that improves itself",
+        "category": "AI safety",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/937845f1-0ed8-4ab7-a493-3b91de3141b4?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Ford to end car production at Cologne plant, writing off $2bn",
+        "category": "Autos",
+        "tag": "",
+        "url": "https://www.wsj.com/business/autos/fords-closure-of-nearly-century-old-plant-shows-global-industrys-turmoil-f2f7f6cf",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Jobs & careers",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Money Stuff: DRW accuses a trader of copying its algorithm",
+        "category": "Trading",
+        "tag": "Opinion",
+        "url": "https://www.bloomberg.com/opinion/newsletters/2026-12-01/all-the-bonds-are-for-ai",
+        "src": "Bloomberg",
+        "pay": true,
+        "themes": [
+          "Markets"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "slice": "Quantum locks leak. Java exploit: 4 days. Down 67%, still bullish. Rules sought, moats lag. Ideas, outsourced.",
     "artifact": "https://claude.ai/artifact/F6fMhxDZVHTafoBYW2cHR5",
