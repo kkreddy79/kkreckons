@@ -26,6 +26,7 @@ export type Edition = {
 };
 
 const PUBLISHERS: Record<string, string> = {
+  "darioamodei.com": "Dario Amodei",
   "bankofengland.co.uk": "Bank of England",
   "scottaaronson.blog": "Shtetl-Optimized (Scott Aaronson)",
   "openrouter.ai": "OpenRouter",
