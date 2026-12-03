@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-03",
+    "slice": "Labs want brakes. Founders won't share. Locks need repair. Gaia finds 23 black holes. Beijing won't dare.",
+    "artifact": "https://claude.ai/artifact/HnxPzp91iCo3KsAywUCeMN",
+    "readingMinutes": 6,
+    "image": "/figs/2026-12-03-1.jpg",
+    "cover": "/figs/2026-12-03-cover.jpg",
+    "coverAlt": "Labs want brakes. Founders won't share. Locks need repair. Gaia finds 23 black holes. Beijing won't dare.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Anthropic, OpenAI and DeepMind back AI rules to keep humans in charge",
+        "category": "AI regulation",
+        "tag": "",
+        "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+        "src": "Axios, Dario Amodei, OpenAI and Andy Burnham",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Devina Mehra: Tata and Nvidia show the cost of key-man risk",
+        "category": "Corporate governance",
+        "tag": "Opinion",
+        "url": "https://www.livemint.com/opinion/online-views/devina-mehra-what-happens-once-a-companys-leader-leaves-nvidia-tata-jensen-huang-11796128614965.html",
+        "src": "Mint",
+        "pay": false,
+        "themes": [
+          "Markets",
+          "India"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "NSA urges encryption upgrade now as AI finds new weak spots",
+        "category": "AI and cybersecurity",
+        "tag": "",
+        "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "src": "Anthropic, The Wall Street Journal, Axios and The Economic Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Banking"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Gaia's Milky Way map reveals 23 hidden black holes and new planets",
+        "category": "Space",
+        "tag": "",
+        "url": "https://www.nature.com/articles/d41586-026-03929-9",
+        "src": "Nature and Financial Times",
+        "pay": true,
+        "themes": [
+          "Health & science"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Xi Jinping's purges leave China's officials afraid to act, WSJ reports",
+        "category": "China",
+        "tag": "",
+        "url": "https://www.wsj.com/world/china/xi-jinping-purges-china-government-c6c7bd6d",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Geopolitics",
+          "Markets"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "slice": "Buffett, 96, exits. India builds. AI whispers, then brakes. Ford eats $2bn. Code theft alleged. Haste costs.",
     "artifact": "https://claude.ai/artifact/Apfy87Spsjdfawr5yiuDeo",

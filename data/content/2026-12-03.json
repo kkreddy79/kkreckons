@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-03",
+  "slice": "Labs want brakes. Founders won't share. Locks need repair. Gaia finds 23 black holes. Beijing won't dare.",
+  "artifact": "https://claude.ai/artifact/HnxPzp91iCo3KsAywUCeMN",
+  "readingMinutes": 6,
+  "callouts": [
+    {
+      "num": "60-90",
+      "text": "days Amodei's proposed wait before a far stronger model helps build the next.",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+      "num": "2.8bn",
+      "text": "stars and objects mapped in the Milky Way by ESA's Gaia telescope, in its fourth data release.",
+      "url": "https://www.nature.com/articles/d41586-026-03929-9"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "AI regulation",
+          "tag": "",
+          "title": "Anthropic, OpenAI and DeepMind back AI rules to keep humans in charge",
+          "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+          "url2": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "points": [
+            "The top labs spoke out within hours of each other on ChatGPT's fourth anniversary, Axios reports. Anthropic's Dario Amodei asked Congress for mandatory risk assessments, licensed testing with power to block releases, embedded evaluators and a 60 to 90 day wait before a far stronger model helps build the next.",
+            "OpenAI's Sam Altman and Greg Brockman want shared, evolving limits on how smart superintelligence gets relative to people, with safeguards proven before each step. Microsoft's Mustafa Suleyman says there is no path forward without regulation.",
+            "UK Prime Minister Andy Burnham says humans must always control AI and will put it atop Britain's G20 agenda; DeepMind's Demis Hassabis backed his call."
+          ],
+          "numbers": [
+            [
+              "60-90",
+              "day wait before a model builds the next"
+            ],
+            [
+              "6 wks",
+              "Anthropic's pre-training delay"
+            ]
+          ],
+          "why": "When the firms racing hardest ask for brakes, they are saying no single lab can slow down alone. The test is whether governments write rules before the next generation of models ships.",
+          "other": "David Sacks calls Amodei's plan regulatory capture: costs big labs absorb and startups can't. And September's voluntary accord produced no new laws, so loud pleas may still change little.",
+          "also": [
+            {
+              "title": "OpenAI: People must remain in control of the future",
+              "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+            },
+            {
+              "title": "Andy Burnham on X: Humans must always remain in control of AI",
+              "url": "https://x.com/andyburnham/status/2127495269231247585?a=Kp_F7_eL1k57S90SUZg&s=46"
+            }
+          ],
+          "image": "/figs/2026-12-03-1.jpg",
+          "imageAlt": "Picture tiles: The AI builders ask to be slowed down. Anthropic wants a 60-90 day wait between models; OpenAI wants shared limits on superintelligence; UK PM Andy Burnham puts AI control on the G20 agenda; Microsoft's Suleyman says regulation is needed. Caution: David Sacks calls it regulatory capture.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Axios, Dario Amodei, OpenAI and Andy Burnham",
+          "pay": false,
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "AI makers ask for brakes",
+          "emailTeaser": "A 60-90 day pause, shared limits and a G20 push",
+          "cite": "Anthropic CEO Dario Amodei proposed a 60- to 90-day pause before a new AI model can be used to develop the next model, Axios reported on 2 December 2026.",
+          "imageW": 1280,
+          "imageH": 2123
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Corporate governance",
+          "tag": "Opinion",
+          "title": "Devina Mehra: Tata and Nvidia show the cost of key-man risk",
+          "url": "https://www.livemint.com/opinion/online-views/devina-mehra-what-happens-once-a-companys-leader-leaves-nvidia-tata-jensen-huang-11796128614965.html",
+          "url2": "",
+          "points": [
+            "Investor Devina Mehra argues the Tata Group's boardroom fight is at root a failure of succession, from Ratan Tata's sweeping changes after J.R.D. to Cyrus Mistry's abrupt removal. Too many Indian founders, she says, keep back-seat driving after handing over.",
+            "In the US, Nvidia's board rehired Jensen Huang within days of saying he would not return, which she reads as weakening governance and proof there is no succession plan. Dual-class shares give founders such as Elon Musk near-total control.",
+            "Her verdict: trillion-dollar firms now carry huge key-man risk, and investors should ask whether that is any way to run them."
+          ],
+          "numbers": [],
+          "why": "Key-man risk rarely appears in a valuation until the key person leaves. For shareholders in founder-led or family-run firms, a credible successor is worth checking before the crisis, not during it.",
+          "other": "Founder control has a record too: many founder-led firms have outgrown professionally run rivals, and Mehra herself says family firms are not inherently worse. Her fund went overweight Nvidia a day before Huang's return, on valuation grounds.",
+          "also": [],
+          "image": "/figs/2026-12-03-2.jpg",
+          "imageAlt": "One big line: The empty chair nobody planned for. Devina Mehra's argument, paraphrased: trillion-dollar firms with no succession plan carry huge key-man risk. Tata: succession badly managed from J.R.D. to Mistry. Nvidia: Jensen Huang rehired within days.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": false,
+          "themes": [
+            "Markets",
+            "India"
+          ],
+          "emailHead": "One boss, one big risk",
+          "emailTeaser": "Tata and Nvidia show what happens with no successor",
+          "imageW": 1280,
+          "imageH": 1851
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "AI and cybersecurity",
+          "tag": "",
+          "title": "NSA urges encryption upgrade now as AI finds new weak spots",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "url2": "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc",
+          "points": [
+            "Unreleased Claude models found a new quantum route to attack the structured-lattice maths behind ML-KEM and ML-DSA, the new standards meant to replace today's locks, Axios and ET Prime report. It needs impractical computing power, but cryptographers formed an emergency review group.",
+            "The NSA now says AI companies have privately flagged other, unknown weaknesses in today's encryption, and urges agencies and businesses to upgrade immediately, the WSJ reports. A joint US statement says the threat is not immediate or widespread. Eight tech firms, from Amazon to Oracle, back the guidance.",
+            "For banks, ET Prime says the first job is mapping where every lock sits; India's RBI has an expert committee drafting a roadmap."
+          ],
+          "numbers": [
+            [
+              "8",
+              "tech firms backing the NSA's guidance"
+            ]
+          ],
+          "why": "Encryption guards every bank login and payment. If AI finds faster routes through the maths, the years-long switch to new locks becomes a race, and firms that can swap locks quickly will fare best.",
+          "other": "Officials say today's encryption faces no immediate, widespread threat, and the Claude attack is not practical. Rushing a migration has risks too: new code brings new bugs, and the new standards may themselves need revising.",
+          "also": [
+            {
+              "title": "ET Prime: Can the math of banking stay ahead of AI?",
+              "url": "https://m.economictimes.com/prime/can-the-math-of-banking-stay-ahead-of-ai/primearticleshow/136384662.cms"
+            }
+          ],
+          "image": "/figs/2026-12-03-3.jpg",
+          "imageAlt": "Diagram: AI finds weak spots in the locks. Layers run from your data to NIST's post-quantum standards to the maths underneath, where unreleased Claude models found a new attack needing impractical computing power. The NSA urges an immediate upgrade; 8 tech firms back it; India's RBI committee is drafting a roadmap.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Anthropic, The Wall Street Journal, Axios and The Economic Times",
+          "pay": true,
+          "freeUrl": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
+          "freeSrc": "Axios",
+          "themes": [
+            "AI",
+            "Banking"
+          ],
+          "emailHead": "Change the locks, now",
+          "emailTeaser": "AI finds flaws in the maths; the NSA says upgrade immediately",
+          "imageW": 1280,
+          "imageH": 2119
+        },
+        {
+          "category": "Space",
+          "tag": "",
+          "title": "Gaia's Milky Way map reveals 23 hidden black holes and new planets",
+          "url": "https://www.nature.com/articles/d41586-026-03929-9",
+          "url2": "https://www.ft.com/content/f64b8df0-28ba-46ae-9cfa-3f930c3208bd?syn-25a6b1a6=1",
+          "points": [
+            "The European Space Agency released its Gaia telescope's fourth and largest data set on 2 December: the positions and motion of 2.8 billion stars and other objects in the Milky Way, Nature reports.",
+            "Early analysis finds 23 new 'dormant' black holes, which give themselves away only by tugging on companion stars. The heaviest is 37 times the Sun's mass, above the roughly 20 that theory expected.",
+            "Thousands of likely planets turned up too; the FT says ESA counts 550 giant worlds as all but confirmed. Gaia was switched off in March 2025."
+          ],
+          "numbers": [
+            [
+              "2.8bn",
+              "stars and objects mapped"
+            ],
+            [
+              "37x",
+              "Sun's mass, heaviest new black hole"
+            ]
+          ],
+          "why": "A precise map of how stars move lets astronomers find what they cannot see, and a 37-solar-mass black hole forces theorists back to the drawing board on how such objects form.",
+          "other": "These are first, shallow passes through the data, and many planet candidates still await confirmation; early headline counts often shift as other teams check them.",
+          "also": [],
+          "image": "/figs/2026-12-03-4.jpg",
+          "imageAlt": "Scene: Gaia maps the Milky Way in motion. 2.8 billion stars and objects mapped; 23 new dormant black holes, the heaviest 37 times the Sun's mass; thousands of likely planets, 550 giant worlds all but confirmed per ESA via the FT.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Nature and Financial Times",
+          "pay": true,
+          "themes": [
+            "Health & science"
+          ],
+          "emailHead": "The galaxy, mapped in motion",
+          "emailTeaser": "2.8 billion stars, 23 hidden black holes, giant new worlds",
+          "imageW": 1280,
+          "imageH": 1851
+        },
+        {
+          "category": "China",
+          "tag": "",
+          "title": "Xi Jinping's purges leave China's officials afraid to act, WSJ reports",
+          "url": "https://www.wsj.com/world/china/xi-jinping-purges-china-government-c6c7bd6d",
+          "url2": "",
+          "points": [
+            "Xi Jinping's purges have left officials so fearful they avoid decisions, withhold bad news and sometimes invent good news, the WSJ reports, citing government advisers and former officials. Shanghai party chief Chen Jining, a driver of China's AI push, is the fourth Politburo member purged in under two years.",
+            "The paralysis reaches the economy: officials prop up falling stocks and lean on bailouts rather than attempt structural reform. The regulator who told Xi the economy was weak was ousted, then prosecuted.",
+            "October's plenum expelled a record 33 senior officials and wrote in that no one at the top is immune."
+          ],
+          "numbers": [
+            [
+              "33",
+              "senior officials expelled, a record"
+            ]
+          ],
+          "why": "A government that punishes bad news stops hearing it. That could leave China's slowdown unaddressed for longer and make Beijing's next moves harder to read for markets and neighbours, India included.",
+          "other": "The account leans on unnamed advisers and former officials in an opaque system. And concentrated power can still move fast when Xi decides, as China's state-led push in AI, chips and electric vehicles shows.",
+          "also": [],
+          "image": "/figs/2026-12-03-5.jpg",
+          "imageAlt": "Timeline: A government too afraid to govern. From early 2024, when regulator Yi Huiman told Xi the economy was weak and was ousted, to last week's investigation of Shanghai chief Chen Jining, the fourth Politburo member purged in under two years. A record 33 senior officials were expelled at the October plenum.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "freeUrl": "https://www.livemint.com/global/xi-jinping-has-made-his-government-afraid-to-govern-11796188968054.html",
+          "freeSrc": "Mint",
+          "themes": [
+            "Geopolitics",
+            "Markets"
+          ],
+          "emailHead": "Nobody dares tell Xi",
+          "emailTeaser": "Purges freeze officials as stocks and local debts sour",
+          "imageW": 1280,
+          "imageH": 1961
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Power wants a check.",
+    "b": "Few are willing to provide one.",
+    "line": "From AI labs to Nvidia's board to Beijing, today's stories turn on who can tell the person in charge to slow down."
+  },
+  "cover": "/figs/2026-12-03-cover.jpg",
+  "coverAlt": "Labs want brakes. Founders won't share. Locks need repair. Gaia finds 23 black holes. Beijing won't dare.",
+  "stressIndex": {
+    "score": 44,
+    "band": "Elevated",
+    "asOf": "2026-12-02"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25670,
+        "asOf": "2026-12-02",
+        "prev": 25893.25,
+        "week": 25819.25,
+        "spark": [
+          22888.9492,
+          22811.3496,
+          22687.6504,
+          22600,
+          22753.1992,
+          22749.75,
+          22698.8496,
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7401.2598,
+        "asOf": "2026-12-02",
+        "prev": 7404.2002,
+        "week": 7182.7798,
+        "spark": [
+          7757.1699,
+          7663.4302,
+          7623.6802,
+          7676.77,
+          7722.6001,
+          7743.98,
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.076,
+        "asOf": "2026-12-02",
+        "prev": 5.054,
+        "week": 4.848,
+        "spark": [
+          5.146,
+          4.953,
+          4.988,
+          4.986,
+          4.993,
+          5.045,
+          4.989,
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 94.79,
+        "asOf": "2026-12-01",
+        "prev": 95.66,
+        "week": 91.4,
+        "spark": [
+          108.82,
+          113.17,
+          116.72,
+          115.81,
+          113.88,
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3627.7,
+        "asOf": "2026-12-01",
+        "prev": 3665.8,
+        "week": 3561.8999,
+        "spark": [
+          4150,
+          4060.3999,
+          4007.8999,
+          4038.3999,
+          4074.6001,
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.2693,
+        "asOf": "2026-12-01",
+        "prev": 92.988,
+        "week": 92.9152,
+        "spark": [
+          95.187,
+          95.1778,
+          95.2095,
+          95.1524,
+          94.95,
+          94.905,
+          94.7254,
+          94.7484,
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693
+        ]
+      }
+    ]
+  }
+}
