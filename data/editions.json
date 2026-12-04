@@ -1,5 +1,107 @@
 [
   {
+    "date": "2026-12-04",
+    "slice": "Huang's chips stray. Roads get AI eyes. Crypto sweats, gold tags tech. AI slows, outbills staff. 35 forms win.",
+    "artifact": "https://claude.ai/artifact/Cd6wivGa84C2457SaXR2GT",
+    "readingMinutes": 8,
+    "image": "/figs/2026-12-04-1.jpg",
+    "cover": "/figs/2026-12-04-cover.jpg",
+    "coverAlt": "Huang's chips stray. Roads get AI eyes. Crypto sweats, gold tags tech. AI slows, outbills staff. 35 forms win.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Nvidia's Jensen Huang faces Senate over chips smuggled to China",
+        "category": "Nvidia and Congress",
+        "tag": "",
+        "url": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
+        "src": "Financial Times, The Wall Street Journal and The Economic Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "AI cameras to watch 50,000 km of India's highways by 2029",
+        "category": "Roads and AI",
+        "tag": "Explainer",
+        "url": "https://www.livemint.com/news/atms-ai-cameras-real-time-data-highway-monitoring-explainer-11796270505695.html",
+        "src": "Mint",
+        "pay": false,
+        "themes": [
+          "India",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Bitcoin slides as AI threatens the maths behind its locks",
+        "category": "Crypto and AI",
+        "tag": "",
+        "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Gold now moves with tech stocks, and nobody is sure why",
+        "category": "Gold and markets",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Personal finance"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Should AI labs speed up or slow down? Investors can't decide",
+        "category": "AI safety",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/5446ea55-b028-4ce4-b1c6-67fc35aa2b1c?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "AI-first firms like Anthropic squeeze more revenue from fewer staff",
+        "category": "AI and jobs",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Jobs & careers",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Paper still rules global trade, and it costs billions",
+        "category": "Trade and tech",
+        "tag": "",
+        "url": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Banking",
+          "Geopolitics"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "slice": "Labs want brakes. Founders won't share. Locks need repair. Gaia finds 23 black holes. Beijing won't dare.",
     "artifact": "https://claude.ai/artifact/HnxPzp91iCo3KsAywUCeMN",

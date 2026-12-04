@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-04",
+  "slice": "Huang's chips stray. Roads get AI eyes. Crypto sweats, gold tags tech. AI slows, outbills staff. 35 forms win.",
+  "artifact": "https://claude.ai/artifact/Cd6wivGa84C2457SaXR2GT",
+  "readingMinutes": 8,
+  "callouts": [
+    {
+      "num": "$13bn",
+      "text": "Megaspeed's Nvidia buys ran as high as $13 billion in servers, records cited by CBS show.",
+      "url": "https://m.economictimes.com/news/international/world-news/whats-love-got-to-do-with-chips-jensen-huang-stares-at-a-bigger-mess/articleshow/136457999.cms"
+    },
+    {
+      "num": "64,772",
+      "text": "Deaths on national highways in 2024: 36.6% of India's road toll on about 2% of the network.",
+      "url": "https://www.livemint.com/news/atms-ai-cameras-real-time-data-highway-monitoring-explainer-11796270505695.html"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Nvidia and Congress",
+          "tag": "",
+          "title": "Nvidia's Jensen Huang faces Senate over chips smuggled to China",
+          "url": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
+          "url2": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5",
+          "points": [
+            "Over three days of hearings, Huang conceded Nvidia's advanced chips were smuggled into China, and said his affair with Alice Huang, founder of Megaspeed, a Singapore customer Nvidia had blacklisted, went on for months after the blacklisting and was kept from the board, the FT reports.",
+            "The WSJ says senators of both parties openly doubted that a famously hands-on boss could know so little. Its editorial board argues Nvidia seems to see China as a competitor rather than an adversary.",
+            "The Economic Times adds a CBS report alleging Commerce officials scaled back 50 to 60 Nvidia-linked export probes; Howard Lutnick's spokesman calls that false."
+          ],
+          "numbers": [
+            [
+              "$13bn",
+              "Megaspeed's Nvidia server buys, at most"
+            ],
+            [
+              "50-60",
+              "export probes reportedly scaled back"
+            ]
+          ],
+          "why": "Nvidia sits at the centre of America's AI build-out, so doubts about whether it knows its own customers now shape export rules, board oversight and investor trust, not just one CEO's reputation.",
+          "other": "What to watch: Lutnick's scheduled hearing on 17 December. Huang's defence, that leaks happen far down a long chain of customers, may yet hold: a referral is not a prosecution, and claims from unnamed sources are not findings.",
+          "also": [
+            {
+              "title": "Jensen Huang's Capitol Hill Crucible (WSJ editorial)",
+              "url": "https://www.wsj.com/opinion/jensen-huang-testimony-congress-nvidia-china-aa9ceba8"
+            },
+            {
+              "title": "What's love got to do with chips? Jensen Huang stares at a bigger mess",
+              "url": "https://m.economictimes.com/news/international/world-news/whats-love-got-to-do-with-chips-jensen-huang-stares-at-a-bigger-mess/articleshow/136457999.cms"
+            }
+          ],
+          "image": "/figs/2026-12-04-1.jpg",
+          "imageAlt": "Timeline: Huang's week in Washington. Tuesday closed-door House interview where he concedes chips were smuggled into China; Wednesday general counsel Tim Teter testifies; Thursday public Senate hearing; next, Lutnick's 17 December hearing. Key figures: up to $13 billion of Nvidia servers bought by Megaspeed, 50 to 60 export probes reportedly scaled back.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times, The Wall Street Journal and The Economic Times",
+          "pay": true,
+          "freeUrl": "https://m.economictimes.com/news/international/world-news/whats-love-got-to-do-with-chips-jensen-huang-stares-at-a-bigger-mess/articleshow/136457999.cms",
+          "freeSrc": "The Economic Times",
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "Huang's worst week in Washington",
+          "emailTeaser": "Smuggling admitted, affair hidden, board subpoenas loom",
+          "cite": "Megaspeed bought as much as $13 billion worth of Nvidia servers, records cited by CBS News show, The Economic Times reported on 4 December 2026.",
+          "imageW": 1280,
+          "imageH": 2079
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Roads and AI",
+          "tag": "Explainer",
+          "title": "AI cameras to watch 50,000 km of India's highways by 2029",
+          "url": "https://www.livemint.com/news/atms-ai-cameras-real-time-data-highway-monitoring-explainer-11796270505695.html",
+          "url2": "",
+          "points": [
+            "The Centre plans a ₹6,000-crore Advanced Traffic Management System across nearly 50,000 km of four-lane and wider national highways and expressways by 2029, Mint reports. NHAI already runs it on corridors such as the Delhi-Meerut Expressway.",
+            "AI cameras will flag crashes, stalled vehicles, wrong-way driving and speeding. After an operator checks, the system can issue e-challans using VAHAN and FASTag data and alert police, ambulances and Dial 112.",
+            "National highways are about 2% of the road network but saw 64,772 deaths in 2024, 36.6% of India's road fatalities."
+          ],
+          "numbers": [
+            [
+              "₹6,000 cr",
+              "programme cost"
+            ],
+            [
+              "36.6%",
+              "of road deaths on national highways"
+            ]
+          ],
+          "why": "If alerts really get ambulances moving sooner, the payoff is lives, not just fines; the same data shows NHAI which black spots and stretches need engineering fixes.",
+          "other": "Cameras do not mend bad roads. As a consultant tells Mint, power, upkeep, safety audits and police coordination decide whether it works, and mass number-plate tracking raises its own questions about privacy.",
+          "also": [],
+          "image": "/figs/2026-12-04-2.jpg",
+          "imageAlt": "Diagram: how India's highway traffic system works. AI cameras on the road feed a traffic management centre at a toll plaza, linked by optical fibre to state and national centres; outputs are e-challans via VAHAN and FASTag, and alerts to police, ambulances and Dial 112. Covers nearly 50,000 km by 2029 at ₹6,000 crore; national highways carry 36.6% of road deaths.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": false,
+          "themes": [
+            "India",
+            "AI"
+          ],
+          "emailHead": "Highways get AI eyes",
+          "emailTeaser": "A ₹6,000-crore plan to catch crashes and speeders faster",
+          "imageW": 1280,
+          "imageH": 2063
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Crypto and AI",
+          "tag": "",
+          "title": "Bitcoin slides as AI threatens the maths behind its locks",
+          "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Bitcoin fell as much as 14% to below $51,000, its lowest in over two years, after the US National Security Agency warned that AI companies had shown the government discoveries that seriously threaten cryptography, the FT reports.",
+            "The NSA named elliptic curve cryptography, which guards bitcoin keys, among systems to replace urgently. No AI attack has been shown, but executives want a fast move to post-quantum code.",
+            "Unlike Ethereum or Solana, bitcoin has no one in charge: upgrades need developers and miners to agree, and the last one, Taproot, took years of debate."
+          ],
+          "numbers": [
+            [
+              "-14%",
+              "bitcoin's deepest fall on Thursday"
+            ]
+          ],
+          "why": "Having no boss was bitcoin's selling point; now it is the reason a fix may come slowly, and holders carry the risk while the community argues.",
+          "other": "Strategy's Michael Saylor stresses that no practical AI or quantum attack has been shown publicly and developers are already preparing. A scare that forces action now could leave bitcoin sturdier than before.",
+          "also": [],
+          "image": "/figs/2026-12-04-3.jpg",
+          "imageAlt": "Two sides: Bitcoin's locks meet AI, the alarm versus the calm. The alarm: an NSA warning, elliptic curve keys at risk, no one in charge of upgrades. The calm: no attack shown, upgrade proposals exist, a push to act now. Bitcoin fell as much as 14% to below $51,000.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "AI"
+          ],
+          "emailHead": "Bitcoin's lock problem",
+          "emailTeaser": "An NSA warning sends the token to a two-year low",
+          "imageW": 1280,
+          "imageH": 1805
+        },
+        {
+          "category": "Gold and markets",
+          "tag": "Opinion",
+          "title": "Gold now moves with tech stocks, and nobody is sure why",
+          "url": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Gold is meant to rise on fear and fall when stocks shine. Instead it surged alongside AI-driven shares, then slumped this year even as wars broke out and tech wilted, Gillian Tett writes.",
+            "Its link to the Nasdaq 100, near zero in 2013 to 2019, hit +0.70 in the weeks to 20 November, BullionVault estimates, a level seen only briefly in past crises.",
+            "Theories: fear of Fed rate rises hitting both; gold sold like a cash machine to cover tech losses; central banks, some wonder Saudi Arabia, quietly selling."
+          ],
+          "numbers": [
+            [
+              "+0.70",
+              "gold's recent correlation with the Nasdaq 100"
+            ]
+          ],
+          "why": "If gold sinks alongside stocks in a sell-off, it stops being the hedge most savers buy it for, and portfolios built on the old rule may be riskier than they look.",
+          "other": "Tett notes the links have looked a little more normal in recent days. A few odd weeks during one shock may say more about forced selling than a lasting change in what gold is.",
+          "also": [],
+          "image": "/figs/2026-12-04-4.jpg",
+          "imageAlt": "Picture tiles: why gold is trading like tech. Gold's correlation with the Nasdaq 100 reached +0.70, against near zero in 2013 to 2019. Tiles: fear of Fed rate rises, gold used as a cash machine, central banks possibly selling quietly, and whether recent normal-looking days will last.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "Personal finance"
+          ],
+          "emailHead": "Gold forgets its job",
+          "emailTeaser": "The safe haven has started trading like a tech stock",
+          "imageW": 1280,
+          "imageH": 1963
+        },
+        {
+          "category": "AI safety",
+          "tag": "Opinion",
+          "title": "Should AI labs speed up or slow down? Investors can't decide",
+          "url": "https://www.ft.com/content/5446ea55-b028-4ce4-b1c6-67fc35aa2b1c?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Anthropic's shares rose after it said it was slowing training of its next frontier model over safety; the same day Alphabet jumped on reports Google's models had overtaken Anthropic's in use, John Thornhill notes.",
+            "Dario Amodei wants mandatory testing and audits, outside evaluators inside labs, speed limits and an independent agency able to block unsafe models. Rivals call it self-serving: a regulatory moat only the richest labs can afford, and a gift to China.",
+            "Thornhill's verdict: letting one firm write the rules would be crazy, but dismissing all it says would be perverse."
+          ],
+          "numbers": [],
+          "why": "Whether frontier labs pace themselves, or are made to, decides how fast AI reaches jobs, security and markets, and who ends up controlling it.",
+          "other": "Cheap open-weight models such as Amazon's new Ergo suggest no lab can keep a lead for long, which weakens the moat charge; it also means one lab slowing down may change little.",
+          "also": [],
+          "image": "/figs/2026-12-04-5.jpg",
+          "imageAlt": "One big line, paraphrasing John Thornhill: letting one company write AI's rules would be crazy, but dismissing everything it says would be perverse. Boxes: Anthropic's asks (testing, outside evaluators, speed limits, an agency that can block models) and rivals' charge (a regulatory moat, a gift to China).",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "freeUrl": "https://axios.com/2026/11/30/new-essay-pacing-ai-delay",
+          "freeSrc": "Axios",
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "Brake or accelerator?",
+          "emailTeaser": "Anthropic slows down, and its rivals cry moat",
+          "imageW": 1280,
+          "imageH": 1829
+        },
+        {
+          "category": "AI and jobs",
+          "tag": "Opinion",
+          "title": "AI-first firms like Anthropic squeeze more revenue from fewer staff",
+          "url": "https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Anthropic's filings show that, at list prices, the AI it uses internally is now worth more than its monthly personnel costs excluding stock pay, Richard Waters writes. Revenue per employee rose to $6.6mn from $1.4mn a year earlier.",
+            "Big Tech has kept headcount in check as revenue climbed, with cuts and buyouts at Meta and Microsoft, partly to offset the heavy cost of AI data centres.",
+            "Anthropic says small sales, marketing and operations teams already use AI agents for work that once needed many more people."
+          ],
+          "numbers": [
+            [
+              "$6.6mn",
+              "revenue per Anthropic employee, Sept"
+            ]
+          ],
+          "why": "Payroll shifts in tech tend to spread: firms built around AI agents may set a cost benchmark that banks, insurers and consultancies are soon measured against.",
+          "other": "List-price usage is not cash spent, and Anthropic may need a big sales and support force to take on enterprise giants, eroding its edge; incumbents still own the customers and distribution.",
+          "also": [],
+          "image": "/figs/2026-12-04-6.jpg",
+          "imageAlt": "Show the object: a drawn IPO prospectus with callouts. AI used internally, at list prices, now worth more than monthly personnel costs excluding stock pay; revenue per employee $6.6mn, up from $1.4mn; small teams use AI agents; it may still need to hire for sales.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Jobs & careers",
+            "AI"
+          ],
+          "emailHead": "Fewer people, more output",
+          "emailTeaser": "Anthropic's AI use is now worth more than its payroll",
+          "freeUrl": "https://cryptobriefing.com/anthropic-revenue-per-employee-6-6-million/",
+          "freeSrc": "Crypto Briefing",
+          "imageW": 1280,
+          "imageH": 1851
+        },
+        {
+          "category": "Trade and tech",
+          "tag": "",
+          "title": "Paper still rules global trade, and it costs billions",
+          "url": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "A single cross-border trade can take months and involve 35 separate documents, and most trade finance still runs on paper, the FT reports.",
+            "Hong Kong's government-backed Port Community System and other pilots show secure digital records could replace bills of lading and letters of credit; advocates say that could unlock $10tn, mostly for small firms.",
+            "Earlier platforms such as Maersk and IBM's TradeLens failed to scale because firms distrust sharing data. Some now hope AI agents can link rival systems instead of waiting for one standard."
+          ],
+          "numbers": [
+            [
+              "35",
+              "documents in one cross-border trade"
+            ],
+            [
+              "$10tn",
+              "value advocates say digitisation could unlock"
+            ]
+          ],
+          "why": "Cheaper paperwork matters most to small exporters, who struggle to get trade finance; verifiable digital records give banks proof they can lend against.",
+          "other": "A decade of failed platforms is a warning, and one veteran shipping executive doubts he will see it in his lifetime. The paperwork exists because of distrust, and software alone does not create trust.",
+          "also": [],
+          "image": "/figs/2026-12-04-7.jpg",
+          "imageAlt": "Scene: a port with a ship and a towering stack of paper. Big number: 35 documents in one cross-border trade. Boxes: the prize, up to $10tn of value advocates see in digitisation, mostly for small firms; the snag, failed platforms such as TradeLens and firms' distrust of sharing data.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Banking",
+            "Geopolitics"
+          ],
+          "emailHead": "Trade's paper mountain",
+          "emailTeaser": "35 documents per shipment, and a $10tn prize",
+          "imageW": 1280,
+          "imageH": 1621
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Trust used to be assumed.",
+    "b": "Now it needs receipts.",
+    "line": "Chips, coins, gold and cargo all leaned on assumptions this week; the winners will be those who can prove where things are and who holds the keys."
+  },
+  "cover": "/figs/2026-12-04-cover.jpg",
+  "coverAlt": "Huang's chips stray. Roads get AI eyes. Crypto sweats, gold tags tech. AI slows, outbills staff. 35 forms win.",
+  "stressIndex": {
+    "score": 41,
+    "band": "Elevated",
+    "asOf": "2026-12-03"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25648.5,
+        "asOf": "2026-12-03",
+        "prev": 25670,
+        "week": 25884.5,
+        "spark": [
+          22811.3496,
+          22687.6504,
+          22600,
+          22753.1992,
+          22749.75,
+          22698.8496,
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7405.98,
+        "asOf": "2026-12-03",
+        "prev": 7401.2598,
+        "week": 7182.7798,
+        "spark": [
+          7663.4302,
+          7623.6802,
+          7676.77,
+          7722.6001,
+          7743.98,
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.076,
+        "asOf": "2026-12-03",
+        "prev": 5.076,
+        "week": 4.848,
+        "spark": [
+          4.953,
+          4.988,
+          4.986,
+          4.993,
+          5.045,
+          4.989,
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 92.94,
+        "asOf": "2026-12-03",
+        "prev": 95.33,
+        "week": 91.26,
+        "spark": [
+          116.72,
+          115.81,
+          113.88,
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3770.8999,
+        "asOf": "2026-12-03",
+        "prev": 3679.5,
+        "week": 3596.8999,
+        "spark": [
+          4007.8999,
+          4038.3999,
+          4074.6001,
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.9859,
+        "asOf": "2026-12-03",
+        "prev": 92.5252,
+        "week": 92.2376,
+        "spark": [
+          95.2095,
+          95.1524,
+          94.95,
+          94.905,
+          94.7254,
+          94.7484,
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859
+        ]
+      }
+    ]
+  }
+}
