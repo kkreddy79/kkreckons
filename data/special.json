@@ -1,5 +1,35 @@
 [
   {
+    "slug": "saas-ai-era",
+    "title": "AI is eating software. Which companies get eaten?",
+    "kicker": "AI & software stocks",
+    "dek": "49 US-listed software companies sorted into four plain-English groups: Riding the Wave, Hidden Gems, Hidden Traps and Fading Out.",
+    "blurb": "Wall Street sold software as one trade in 2026, but the businesses split in two. Companies that AI agents use, pay through or depend on are speeding up; apps that sell a screen per seat are stalling. A clickable map of 49 US-listed names, a scoreboard, a 10-question test you can run on any company, and the signals to watch in 2027.",
+    "date": "2026-12-03",
+    "themes": ["AI", "Markets"],
+    "reading_minutes": 9,
+    "file": "special/saas-ai-era.html",
+    "cover": "/special/saas-ai-era.jpg",
+    "cover_alt": "AI is eating software. Which companies get eaten? A navy-to-dusk sky over a city skyline, with the KKReckons special report kicker.",
+    "sources": [
+      "https://www.businesswire.com/news/home/20261202305340/en/Snowflake-Reports-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027",
+      "https://www.businesswire.com/news/home/20261202602810/en/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results",
+      "https://www.sec.gov/Archives/edgar/data/0001528396/000152839626000039/gwreex991earningsrelease73.htm",
+      "https://www.nasdaq.com/press-release/zoominfo-announces-third-quarter-2026-financial-results-2026-11-04",
+      "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
+      "https://www.sec.gov/Archives/edgar/data/0001713683/000110465926131045/tm2630454d4_425.htm"
+    ],
+    "sections": [
+      { "id": "drivers", "label": "What decides it" },
+      { "id": "map", "label": "The four groups" },
+      { "id": "board", "label": "Scoreboard" },
+      { "id": "diy", "label": "Score it yourself" },
+      { "id": "forces", "label": "Shake-ups" },
+      { "id": "watch", "label": "2027 watch" },
+      { "id": "other", "label": "Other side" }
+    ]
+  },
+  {
     "slug": "economy-in-plain-sight",
     "title": "The economy hides in plain sight. Who spots it first?",
     "kicker": "Alternative data",
