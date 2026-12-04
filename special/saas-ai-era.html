@@ -190,6 +190,13 @@ section{padding-block:48px 8px}
 .sources li{break-inside:avoid;margin-bottom:6px}
 footer{padding-block:28px 40px;font-family:var(--sans);font-size:12.5px;color:var(--mute)}
 @media (prefers-reduced-motion:no-preference){.co,.quad{transition:transform .15s ease}.co:hover,.quad:hover{transform:translateY(-2px)}}
+/* the report on one page: summary graphic under the opening question */
+.onepage{margin:36px auto 8px;max-width:720px}
+.onepage a.img{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 6px 24px rgba(29,43,58,.10)}
+.onepage img{display:block;width:100%;height:auto}
+.onepage figcaption{font-family:var(--sans);font-size:14px;color:var(--mute);margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline}
+.onepage figcaption b{color:var(--ink);font-weight:600}
+.onepage figcaption a{color:var(--teal);font-weight:600}
 </style>
 </head>
 <body>
@@ -221,6 +228,16 @@ footer{padding-block:28px 40px;font-family:var(--sans);font-size:12.5px;color:va
     <p class="big">Will AI agents <em>use, pay through or depend on</em> this product, or will they replace the screen it sells?</p>
     <p class="small">AI isn't killing software. It's killing one shape of it: apps priced per user whose main asset is a screen. Software that agents need is growing faster than before.</p>
   </div>
+
+  <figure class="onepage">
+    <a class="img" href="/special/saas-ai-era/summary.jpg" target="_blank" rel="noopener" aria-label="Open the one-page summary full size">
+      <picture>
+        <source type="image/webp" srcset="/special/saas-ai-era/summary-640.webp 640w, /special/saas-ai-era/summary-960.webp 960w, /special/saas-ai-era/summary-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px">
+        <img src="/special/saas-ai-era/summary.jpg" width="1280" height="1600" loading="lazy" decoding="async" alt="The report on one page: 49 US-listed software companies in four groups, each scored out of 10. Riding the Wave (AI helps, market agrees), 13 companies, average 7.8, led by Palantir and Snowflake at 9. Hidden Gems (AI helps, market doubts), 18 companies, average 6.8, led by Guidewire and Veeva at 9. Hidden Traps (AI hurts, market relaxed), 6 companies, average 4.5, including Atlassian, Figma, Salesforce and Workday. Fading Out (AI hurts, market agrees), 12 companies, average 3.0, down to Chegg at 1.">
+      </picture>
+    </a>
+    <figcaption><b>The whole report on one page.</b><span>Tap to enlarge</span><a href="/special/saas-ai-era/summary.jpg" download="kkreckons-software-in-the-ai-era.jpg">Download</a></figcaption>
+  </figure>
 
   <section aria-labelledby="drivers">
     <div class="sec-head">
