@@ -801,5 +801,19 @@
       "band": "Elevated",
       "asOf": "2026-12-02"
     }
+  },
+  "2026-12-04": {
+    "artifact": "https://claude.ai/artifact/Cd6wivGa84C2457SaXR2GT",
+    "stressIndex": {
+      "score": 41,
+      "band": "Elevated",
+      "asOf": "2026-12-03"
+    },
+    "stories": {
+      "AI-first firms like Anthropic squeeze more revenue from fewer staff": {
+        "freeUrl": "https://cryptobriefing.com/anthropic-revenue-per-employee-6-6-million/",
+        "freeSrc": "Crypto Briefing"
+      }
+    }
   }
 }

@@ -113,6 +113,7 @@ const PUBLISHERS: Record<string, string> = {
   "theverge.com": "The Verge",
   "wired.com": "Wired",
   "coindesk.com": "CoinDesk",
+  "cryptobriefing.com": "Crypto Briefing",
   "bitcoinmagazine.com": "Bitcoin Magazine",
   "facilitiesdive.com": "Facilities Dive",
   "theguardian.com": "The Guardian",
