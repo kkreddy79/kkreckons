@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-05",
+    "slice": "Rain 27% short, bonds short of buyers. Jio codes; Oracle pays 8.91%. Books fear bots. Denial isn't a plan.",
+    "artifact": "https://claude.ai/artifact/UPVJbLEX1vGGH4L8H7Ax2b",
+    "readingMinutes": 5,
+    "image": "/figs/2026-12-05-1.jpg",
+    "cover": "/figs/2026-12-05-cover.jpg",
+    "coverAlt": "Rain 27% short, bonds short of buyers. Jio codes; Oracle pays 8.91%. Books fear bots. Denial isn't a plan.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "El Niño drought hits Maharashtra farms and India's food prices",
+        "category": "Climate and economy",
+        "tag": "",
+        "url": "https://www.bloomberg.com/news/features/2026-12-03/india-sounds-early-warning-of-el-nino-s-economic-toll",
+        "src": "Bloomberg",
+        "pay": true,
+        "themes": [
+          "India",
+          "Health & science"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "India's ₹62 trillion bond market is big but short on buyers",
+        "category": "Bonds",
+        "tag": "",
+        "url": "https://www.livemint.com/industry/banking/india-62-trillion-corporate-bond-market-liquidity-gap-11796288914517.html",
+        "src": "Mint",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Banking"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Jio and Accenture put $480 million into an AI venture for global firms",
+        "category": "AI and business",
+        "tag": "",
+        "url": "https://m.economictimes.com/industry/telecom/telecom-news/jio-accenture-to-invest-480-million-in-ai-joint-venture-for-autonomous-business-operations/articleshow/136371833.cms",
+        "src": "The Economic Times",
+        "pay": false,
+        "themes": [
+          "AI",
+          "India"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Oracle's default insurance and bond yields hit records",
+        "category": "Markets and AI debt",
+        "tag": "",
+        "url": "https://m.economictimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms",
+        "src": "Reuters",
+        "pay": false,
+        "themes": [
+          "Markets",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "The literary world is in denial about AI, argues Stephen Marche",
+        "category": "Books and AI",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "slice": "Huang's chips stray. Roads get AI eyes. Crypto sweats, gold tags tech. AI slows, outbills staff. 35 forms win.",
     "artifact": "https://claude.ai/artifact/Cd6wivGa84C2457SaXR2GT",
