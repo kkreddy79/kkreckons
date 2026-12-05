@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-05",
+  "slice": "Rain 27% short, bonds short of buyers. Jio codes; Oracle pays 8.91%. Books fear bots. Denial isn't a plan.",
+  "artifact": "https://claude.ai/artifact/UPVJbLEX1vGGH4L8H7Ax2b",
+  "readingMinutes": 5,
+  "callouts": [
+    {
+      "num": "384.87",
+      "text": "bps: Oracle's five-year CDS, a record, as worries over its OpenAI exposure grow",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms"
+    },
+    {
+      "num": "$480m",
+      "text": "Initial bet by Jio and Accenture on an AI venture to run business operations for global firms",
+      "url": "https://m.economictimes.com/industry/telecom/telecom-news/jio-accenture-to-invest-480-million-in-ai-joint-venture-for-autonomous-business-operations/articleshow/136371833.cms"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Climate and economy",
+          "tag": "",
+          "title": "El Niño drought hits Maharashtra farms and India's food prices",
+          "url": "https://www.bloomberg.com/news/features/2026-12-03/india-sounds-early-warning-of-el-nino-s-economic-toll",
+          "url2": "",
+          "points": [
+            "Bloomberg reports from Maharashtra's Solapur district, where the weakest monsoon in over a decade left rainfall about 27% short and shrivelled pomegranates, sugarcane and corn.",
+            "Farmers who can pay for tanker water save their orchards; those who can't lose years of savings. Clothes shops, sweet sellers and the local sugar mill all report a slump.",
+            "India is among the first big economies to feel this El Niño: food prices are lifting inflation, rare duty-free sugar imports are allowed, and the central bank raised rates in October."
+          ],
+          "numbers": [
+            [
+              "27%",
+              "Maharashtra rain shortfall"
+            ]
+          ],
+          "why": "Food prices and rate hikes reach every household: a drought that widens gaps in villages also lands on city grocery bills and loan payments.",
+          "other": "One bad season is not a trend: forecasters see rising odds of a swing to La Niña, which could revive the monsoon, though it could also drench crops.",
+          "also": [],
+          "image": "/figs/2026-12-05-1.jpg",
+          "imageAlt": "Scene: a dry farm with an empty well under a hot sun. Headline: El Niño reaches India's farms first. Big figure: rainfall about 27% below normal in Maharashtra. On the ground, crops wither and only farmers who can buy tanker water cope; beyond the farm, food prices push inflation and the central bank raised rates in October.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Bloomberg",
+          "pay": true,
+          "themes": [
+            "India",
+            "Health & science"
+          ],
+          "emailHead": "El Niño lands on India first",
+          "emailTeaser": "Rain 27% short, and the bill reaches city kitchens",
+          "imageW": 1280,
+          "imageH": 1677
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Bonds",
+          "tag": "",
+          "title": "India's ₹62 trillion bond market is big but short on buyers",
+          "url": "https://www.livemint.com/industry/banking/india-62-trillion-corporate-bond-market-liquidity-gap-11796288914517.html",
+          "url2": "",
+          "points": [
+            "India's outstanding corporate bonds reached ₹61.95 trillion in October, Sebi data cited by Mint show, but the market is wide rather than deep: investors crowd into AAA paper and thin out below it.",
+            "Rules largely keep insurers and pension funds above the AA tier, so A-rated lenders such as gold-loan NBFC Indel Money pay far more than top-rated peers, and selling before maturity stays hard.",
+            "Debt funds lost about ₹1 trillion of flows after the 2023 tax change, a bank treasurer says. Ideas floated: market makers, letting banks hold some rated bonds, credit guarantees. Tokenisation alone won't create buyers."
+          ],
+          "numbers": [],
+          "why": "Without buyers who can also sell, mid-sized lenders lean on banks and pass higher funding costs on to the borrowers they serve.",
+          "other": "The AA line exists to protect savers' pensions and insurance money; widening the buyer pool for riskier paper also widens who carries the losses when it goes wrong.",
+          "also": [],
+          "image": "/figs/2026-12-05-2.jpg",
+          "imageAlt": "Diagram: India's corporate bond market as rating layers. Headline: A ₹62 trillion market short on buyers. AAA issuers draw crowds, access narrows at AA, insurers and pension funds mostly stop at the AA line, and A-rated issuers face steep costs and few buyers. Debt funds lost about ₹1 trillion of flows after the 2023 tax change.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "Banking"
+          ],
+          "emailHead": "Big market, missing buyers",
+          "emailTeaser": "Why lower-rated firms still pay more to borrow",
+          "imageW": 1280,
+          "imageH": 2043
+        },
+        {
+          "category": "AI and business",
+          "tag": "",
+          "title": "Jio and Accenture put $480 million into an AI venture for global firms",
+          "url": "https://m.economictimes.com/industry/telecom/telecom-news/jio-accenture-to-invest-480-million-in-ai-joint-venture-for-autonomous-business-operations/articleshow/136371833.cms",
+          "url2": "https://m.economictimes.com/news/company/corporate-trends/from-crude-to-code-mukesh-ambani-pushes-reliance-into-a-bigger-global-game-reliance-industries-accenture-joint-venture-reliance-ai-business-jio-platforms/articleshow/136446450.cms",
+          "points": [
+            "Jio Platforms and Accenture will put an initial $480 million, $240 million each, into an equally owned venture building AI products that run business operations, starting with telecom, retail and energy.",
+            "Products get tested inside Reliance companies first, work with clients' existing systems and target US and European customers from mid-to-late 2027. Former Accenture executive Senthil Ramani will be CEO.",
+            "An ET analysis frames it as Reliance moving from exporting petrochemicals to exporting technology, up against IBM, Microsoft, ServiceNow, Salesforce, Palantir and Indian IT firms."
+          ],
+          "numbers": [
+            [
+              "$480m",
+              "initial investment"
+            ],
+            [
+              "2027",
+              "operations expected"
+            ]
+          ],
+          "why": "If it works, India sells reusable AI products abroad rather than IT hours, and Reliance's own scale becomes the selling point.",
+          "other": "Big companies are wary of letting AI run critical operations, and the venture hasn't said which models it will use, who its first outside customers are or how it will price.",
+          "also": [],
+          "image": "/figs/2026-12-05-3.jpg",
+          "imageAlt": "Picture tiles: Reliance wants to export code, not just crude. Four tiles: $480 million initial investment, $240 million from each partner; operations from mid-to-late 2027; US and Europe first; telecom, retail and energy first. Caution strip: models, first customers and pricing are still open.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": false,
+          "themes": [
+            "AI",
+            "India"
+          ],
+          "emailHead": "Reliance's next export: code",
+          "emailTeaser": "A 50:50 AI venture aimed at US and Europe",
+          "imageW": 1280,
+          "imageH": 1885
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Markets and AI debt",
+          "tag": "",
+          "title": "Oracle's default insurance and bond yields hit records",
+          "url": "https://m.economictimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms",
+          "url2": "",
+          "points": [
+            "Oracle's five-year credit default swap widened 21.27 basis points to a record 384.87, and yields on its 2031, 2036 and 2050 dollar bonds hit new peaks, Reuters reports.",
+            "Shares fell 7.8% to a more than three-year low after The Wall Street Journal reported that OpenAI missed an internal fourth-quarter revenue target by nearly 20%. Oracle is OpenAI's main computing supplier.",
+            "Oracle has funded data centres for OpenAI's contracts partly with debt and stock sales; S&P rates it BBB-, one notch above junk."
+          ],
+          "numbers": [
+            [
+              "384.87",
+              "CDS, basis points"
+            ],
+            [
+              "8.91%",
+              "2036 bond yield"
+            ],
+            [
+              "-7.8%",
+              "share price"
+            ]
+          ],
+          "why": "When insuring against a big AI supplier's default costs a record, markets are pricing the AI boom's financing, not only its promise.",
+          "other": "What to watch: Oracle's second-quarter results in mid-December. Oracle says its OpenAI contract is fully funded, and a large backlog is real revenue if OpenAI keeps paying.",
+          "also": [],
+          "image": "/figs/2026-12-05-4.jpg",
+          "imageAlt": "Chart: Oracle's record bond yields, drawn to scale: 2031 bond 8.47%, 2036 bond 8.91%, 2050 bond 8.729%. Tiles: five-year CDS at 384.87 basis points, shares down 7.8%, S&P rating BBB-, one notch above junk.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Reuters",
+          "pay": false,
+          "themes": [
+            "Markets",
+            "AI"
+          ],
+          "emailHead": "Oracle's credit gets pricier",
+          "emailTeaser": "Record CDS as OpenAI misses a revenue goal",
+          "cite": "Oracle's five-year credit default swap widened to a record 384.87 basis points on 4 December 2026, Markit data showed.",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 1755
+        },
+        {
+          "category": "Books and AI",
+          "tag": "Opinion",
+          "title": "The literary world is in denial about AI, argues Stephen Marche",
+          "url": "https://www.wsj.com/arts-culture/books/the-literary-world-is-in-denial-about-ai-28dc0870",
+          "url2": "",
+          "points": [
+            "Novelist Stephen Marche, who wrote a novel through AI prompts, argues that 2026's run of AI scandals in publishing, from pulled novels to disputed prizes, shows an industry unprepared and in denial.",
+            "He says shutting AI out breeds ignorance and fraud nobody can prove, and that shaping a work through prompts takes as many choices as writing. Passing off generated work as wholly your own is still fraud.",
+            "His fix: treat generated writing as its own labelled form, as galleries already do, and judge work on quality rather than pedigree."
+          ],
+          "numbers": [],
+          "why": "Every field that runs on words faces the same choice between policing AI and setting rules for its open use; publishing is simply where the fight is loudest.",
+          "other": "Ted Chiang argues text generators leave too few real choices to make art, and readers may simply value knowing a person made the thing, which no label can prove.",
+          "also": [],
+          "image": "/figs/2026-12-05-5.jpg",
+          "imageAlt": "Two sides: Publishing's AI panic, argued both ways. Marche: bans breed ignorance and fraud, prompting takes many choices, label generated work. The caution: Ted Chiang says generators leave too few choices for art, publishers pulled books over suspected AI use, passing off generated work is fraud. Figure: a debut sold 35,000 copies before an AI accusation its author denies.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "A novelist defends writing with AI",
+          "emailTeaser": "Label machine work, he says, don't ban it",
+          "imageW": 1280,
+          "imageH": 1671
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Plenty on paper.",
+    "b": "Little at the tap.",
+    "line": "A record bond market without buyers and a farm without rain teach one lesson: size counts for little when nothing flows."
+  },
+  "cover": "/figs/2026-12-05-cover.jpg",
+  "coverAlt": "Rain 27% short, bonds short of buyers. Jio codes; Oracle pays 8.91%. Books fear bots. Denial isn't a plan.",
+  "stressIndex": {
+    "score": 47,
+    "band": "Elevated",
+    "asOf": "2026-12-04"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25698.9004,
+        "asOf": "2026-12-04",
+        "prev": 25648.5,
+        "week": 25607.1992,
+        "spark": [
+          22687.6504,
+          22600,
+          22753.1992,
+          22749.75,
+          22698.8496,
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7297.0698,
+        "asOf": "2026-12-04",
+        "prev": 7405.98,
+        "week": 7297.4902,
+        "spark": [
+          7623.6802,
+          7676.77,
+          7722.6001,
+          7743.98,
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.022,
+        "asOf": "2026-12-04",
+        "prev": 5.076,
+        "week": 4.936,
+        "spark": [
+          4.988,
+          4.986,
+          4.993,
+          5.045,
+          4.989,
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 92.94,
+        "asOf": "2026-12-03",
+        "prev": 95.33,
+        "week": 91.26,
+        "spark": [
+          116.72,
+          115.81,
+          113.88,
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3770.8999,
+        "asOf": "2026-12-03",
+        "prev": 3679.5,
+        "week": 3596.8999,
+        "spark": [
+          4007.8999,
+          4038.3999,
+          4074.6001,
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.25,
+        "asOf": "2026-12-04",
+        "prev": 92.9859,
+        "week": 92.4499,
+        "spark": [
+          95.1524,
+          94.95,
+          94.905,
+          94.7254,
+          94.7484,
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25
+        ]
+      }
+    ]
+  }
+}

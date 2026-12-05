@@ -815,5 +815,13 @@
         "freeSrc": "Crypto Briefing"
       }
     }
+  },
+  "2026-12-05": {
+    "artifact": "https://claude.ai/artifact/UPVJbLEX1vGGH4L8H7Ax2b",
+    "stressIndex": {
+      "score": 47,
+      "band": "Elevated",
+      "asOf": "2026-12-04"
+    }
   }
 }
