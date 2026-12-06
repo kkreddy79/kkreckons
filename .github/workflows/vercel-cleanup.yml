@@ -1,0 +1,40 @@
+name: Clean up old Vercel deployments
+
+# Keeps the Vercel team under the free plan's 10 GB Deployment Storage. Each deployment holds the whole
+# site (~250 MB with every edition's graphics), so old previews and production builds fill it in weeks.
+# Keeps the live deployment, the 3 newest other production deployments (rollback), previews of open
+# pull requests and anything under 24 hours old; deletes the rest. See scripts/vercel-cleanup.mjs.
+# Needs the VERCEL_TOKEN repository secret (a token from vercel.com/account/tokens scoped to the
+# kkr-eckons team). Runs by itself every day (deleting), and by hand (listing first unless
+# "Only list" is unticked).
+on:
+  schedule:
+    - cron: '41 9 * * *' # daily 09:41 UTC
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Only list, don't delete
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: Delete old deployments
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          DRY_RUN: ${{ github.event_name == 'schedule' && 'false' || inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          export OPEN_BRANCHES="$(gh api "repos/${{ github.repository }}/pulls?state=open&per_page=100" --jq '.[].head.ref')"
+          node scripts/vercel-cleanup.mjs
