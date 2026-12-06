@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-06",
+    "slice": "Nvidia's controls fail. Orbit's armed. Legends quit. AI knows your charm. 7m bitcoins bared. Cash keeps calm.",
+    "artifact": "https://claude.ai/artifact/PRSoUr265cGnNiWoFHuuJM",
+    "readingMinutes": 7,
+    "image": "/figs/2026-12-06-1.jpg",
+    "cover": "/figs/2026-12-06-cover.jpg",
+    "coverAlt": "Nvidia's controls fail. Orbit's armed. Legends quit. AI knows your charm. 7m bitcoins bared. Cash keeps calm.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Nvidia delays 10-Q, finds material weaknesses in internal controls",
+        "category": "Corporate governance",
+        "tag": "",
+        "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+        "src": "Financial Times, The Wall Street Journal and Forbes",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Markets"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Superpowers race to arm orbit. Where does India stand?",
+        "category": "Space security",
+        "tag": "Explainer",
+        "url": "https://economictimes.indiatimes.com/science/superpowers-secretly-build-a-new-battlefield-is-india-ready-to-join/articleshow/136483059.cms",
+        "src": "The Economic Times",
+        "pay": false,
+        "themes": [
+          "Geopolitics",
+          "India"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Great men, great businesses: the succession test for investors",
+        "category": "Investing",
+        "tag": "Opinion",
+        "url": "https://www.livemint.com/money/personal-finance/great-men-great-businesses-and-the-succession-test-11796282156029.html",
+        "src": "Mint",
+        "pay": false,
+        "themes": [
+          "Personal finance",
+          "Markets"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "You can skip the chatbot, but AI will still know you",
+        "category": "Privacy",
+        "tag": "Opinion",
+        "url": "https://www.livemint.com/ai/i-don-t-want-ai-to-know-me-but-it-will-anyway-11796196064480.html",
+        "src": "Mint",
+        "pay": false,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "AI cyber fears: time for a backup bank account and some cash?",
+        "category": "Money safety",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/73a59c73-89c8-4898-a19b-6e7fa5f64344?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Personal finance",
+          "Banking"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Bitcoin slides on quantum fears as Big Tech urges new encryption",
+        "category": "Crypto",
+        "tag": "",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-05/ai-s-first-victim-may-turn-out-to-be-crypto-merryn-talks-money",
+        "src": "Bloomberg and Forbes",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "slice": "Rain 27% short, bonds short of buyers. Jio codes; Oracle pays 8.91%. Books fear bots. Denial isn't a plan.",
     "artifact": "https://claude.ai/artifact/UPVJbLEX1vGGH4L8H7Ax2b",

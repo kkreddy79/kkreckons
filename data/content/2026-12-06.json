@@ -1,0 +1,520 @@
+{
+  "date": "2026-12-06",
+  "slice": "Nvidia's controls fail. Orbit's armed. Legends quit. AI knows your charm. 7m bitcoins bared. Cash keeps calm.",
+  "artifact": "https://claude.ai/artifact/PRSoUr265cGnNiWoFHuuJM",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "$1.2tn",
+      "text": "Possible cost of America's Golden Dome orbital missile shield over 20 years, per the CBO",
+      "url": "https://economictimes.indiatimes.com/science/superpowers-secretly-build-a-new-battlefield-is-india-ready-to-join/articleshow/136483059.cms"
+    },
+    {
+      "num": "42%",
+      "text": "Fall in Nvidia's market value from its October peak to about $3.35tn, Forbes reports",
+      "url": "https://www.forbes.com/sites/sandycarter/2026/12/05/nvidia-sec-filing-puts-boards-huang-reinstatement-under-scrutiny/"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Corporate governance",
+          "tag": "",
+          "title": "Nvidia delays 10-Q, finds material weaknesses in internal controls",
+          "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+          "url2": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+          "points": [
+            "Nvidia told the SEC on Friday it could not file its report for the quarter to 25 October on time after finding material weaknesses in its financial controls, the FT and WSJ report. Earlier assurances by management and auditor PwC that the controls worked can no longer be relied on, though no past accounts need correcting.",
+            "The filing blames senior management for not setting the right tone at the top and for failing to report personal relationships. The board's probe, opened on 8 November, now also covers possible export-control breaches and some chip shipments in Taiwan.",
+            "Forbes notes Nvidia aims to file by 9 December, and says its market value is down 42% from the October peak."
+          ],
+          "numbers": [
+            [
+              "7.8%",
+              "Nvidia share fall on Friday"
+            ],
+            [
+              "42%",
+              "market value lost since October peak"
+            ]
+          ],
+          "why": "Investors are being asked to trust numbers produced inside a control system the company itself calls weak. Having reinstated Huang while the probe was open, the board now owns whatever it finds.",
+          "other": "What to watch: the report Nvidia aims to file by 9 December. With no restatement and PwC's audit opinions intact, this may stay a governance story; the board also heard from government officials the public has not.",
+          "also": [
+            {
+              "title": "FT: Nvidia filing delay raises new questions for chip group",
+              "url": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1"
+            }
+          ],
+          "image": "/figs/2026-12-06-1.jpg",
+          "imageAlt": "Timeline: Nvidia's controls fail its own test. Starts with the board probe on 8 November and ends with Nvidia aiming to file by 9 December; tiles show a 7.8% share fall on Friday and a 42% drop in market value from the October peak.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times, The Wall Street Journal and Forbes",
+          "pay": true,
+          "freeUrl": "https://www.forbes.com/sites/sandycarter/2026/12/05/nvidia-sec-filing-puts-boards-huang-reinstatement-under-scrutiny/",
+          "freeSrc": "Forbes",
+          "themes": [
+            "AI",
+            "Markets"
+          ],
+          "emailHead": "Nvidia misses its own deadline",
+          "emailTeaser": "Board blames the top as the quarterly report slips",
+          "imageW": 1280,
+          "imageH": 1955
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Space security",
+          "tag": "Explainer",
+          "title": "Superpowers race to arm orbit. Where does India stand?",
+          "url": "https://economictimes.indiatimes.com/science/superpowers-secretly-build-a-new-battlefield-is-india-ready-to-join/articleshow/136483059.cms",
+          "url2": "",
+          "points": [
+            "Reuters reports that China's experimental Shiyan-33 satellite fired a projectile at a missile launched from Earth in an October test; whether it hit is unknown, though the Pentagon calls it a sign of China's growing counterspace power. Western intelligence also warns Russia may put a nuclear weapon in orbit, which Moscow denies.",
+            "America is building its own orbital interceptors under Golden Dome, which the Congressional Budget Office says could cost about $1.2 trillion over 20 years. The 1967 Outer Space Treaty bans nuclear arms in orbit but not conventional ones.",
+            "India's proven capability is still the 2019 Mission Shakti test, backed by a Defence Space Agency."
+          ],
+          "numbers": [
+            [
+              "$1.2tn",
+              "Golden Dome cost estimate, 20 years"
+            ],
+            [
+              "2019",
+              "India's Mission Shakti test"
+            ]
+          ],
+          "why": "Indian navigation, banking and defence lean on satellites that can't yet be shielded. The rules of deterrence in orbit are being written now, and latecomers tend to live by other people's rules.",
+          "other": "Reuters could not confirm the Chinese projectile hit anything, and the Russian claim rests on media reports of intelligence. An Indian arms push could also feed the race that makes orbit riskier for India's own satellites.",
+          "also": [],
+          "image": "/figs/2026-12-06-2.jpg",
+          "imageAlt": "Diagram: War is moving into orbit. Three layers: Russia's alleged nuclear satellite, China's Shiyan-33 firing at a missile from orbit, and ground-launched kills by India in 2019 and China in 2007; the 1967 treaty bans only nuclear arms in orbit; Golden Dome could cost $1.2tn over 20 years.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": false,
+          "themes": [
+            "Geopolitics",
+            "India"
+          ],
+          "emailHead": "War moves into orbit",
+          "emailTeaser": "China tests, Russia schemes, India counts its satellites",
+          "imageW": 1280,
+          "imageH": 1875
+        },
+        {
+          "category": "Investing",
+          "tag": "Opinion",
+          "title": "Great men, great businesses: the succession test for investors",
+          "url": "https://www.livemint.com/money/personal-finance/great-men-great-businesses-and-the-succession-test-11796282156029.html",
+          "url2": "",
+          "points": [
+            "Value Research's Dhirendra Kumar tests the great-man view of business on two firms. Nvidia's Jensen Huang resigned on 12 November and was back by unanimous board vote on 23 November; the chips and customers never changed, only views of one man.",
+            "Berkshire Hathaway, run by Greg Abel since Warren Buffett handed over this year, trailed the S&P 500 by over 37 points in the 12 months to April, then was up 13.6% for the year by early November against 7.8% for the index. Neither verdict says much about the business, he argues.",
+            "His advice: don't pay for a legend as if he is forever, and diversify."
+          ],
+          "numbers": [
+            [
+              "13.6%",
+              "Berkshire's 2026 gain by early Nov"
+            ]
+          ],
+          "why": "Indian markets are full of founder-led companies and once had star-manager funds. Pricing the person apart from the business is what protects a portfolio when the person goes.",
+          "other": "Some founders really are the edge, and selling out over key-person risk can cost decades of compounding. Broad diversification also dilutes the very winners that make a portfolio.",
+          "also": [],
+          "image": "/figs/2026-12-06-3.jpg",
+          "imageAlt": "One big line: Buying the business, or the boss? Kumar's argument, paraphrased, that an owner's fate is decided by the handover; Nvidia's CEO was out for 11 days; Berkshire trailed the S&P 500 by over 37 points to April, then led with 13.6% vs 7.8% by early November.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": false,
+          "themes": [
+            "Personal finance",
+            "Markets"
+          ],
+          "emailHead": "Buying the business, or the boss?",
+          "emailTeaser": "Nvidia and Berkshire put the great-man theory on trial",
+          "imageW": 1280,
+          "imageH": 1627
+        },
+        {
+          "category": "Privacy",
+          "tag": "Opinion",
+          "title": "You can skip the chatbot, but AI will still know you",
+          "url": "https://www.livemint.com/ai/i-don-t-want-ai-to-know-me-but-it-will-anyway-11796196064480.html",
+          "url2": "",
+          "points": [
+            "Mala Bhargava got an Audi offer on her phone minutes after a friend drove one to her home, a sign that location and profile data were matched though neither was using a chatbot.",
+            "Data brokers build files on nearly everyone from loyalty schemes, public records and apps, and AI then sorts and acts on them; opting out of one broker rarely clears the rest. Friends' photos and chats describe you too: Gemini built her a detailed dossier on a man who owns no Wi-Fi router.",
+            "She argues governments, with far richer records, can do the same, and AI will often get it wrong."
+          ],
+          "numbers": [],
+          "why": "Privacy has become a group setting: what contacts share and what brokers sell defines you more than your own app choices. Rules that cover apps but not brokers or the state miss most of the picture.",
+          "other": "The Audi ad is one anecdote and may be ordinary location targeting rather than AI. The same ambient data powers fraud alerts and useful services; limits on brokers and the state matter more than avoiding the technology.",
+          "also": [],
+          "image": "/figs/2026-12-06-4.jpg",
+          "imageAlt": "Picture tiles: AI knows you, chatbot or not. Four routes: data brokers, your friends, a chatbot search that built a dossier on a man with no Wi-Fi, and the state; a caution notes the trigger was one anecdote about an Audi ad.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": false,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Opting out of AI is over",
+          "emailTeaser": "Brokers, friends and the state fill in your profile",
+          "imageW": 1280,
+          "imageH": 1781
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Money safety",
+          "tag": "Opinion",
+          "title": "AI cyber fears: time for a backup bank account and some cash?",
+          "url": "https://www.ft.com/content/73a59c73-89c8-4898-a19b-6e7fa5f64344?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "FT consumer editor Claer Barrett says this week's AI-linked cyber warnings have brought the prepper mindset to personal finance. After the UK's welfare department was targeted, ministers advised everyone to open a backup bank account in case an attack takes a lender offline.",
+            "Cash demand is rising: withdrawals since the government's Be Ready campaign began in October are £225mn above what ATM network Link expected. Yet spending notes is getting harder as shops go cashless and branches close.",
+            "She wants banks to explain their own preparations and press for AI firms to be held accountable."
+          ],
+          "numbers": [
+            [
+              "£225mn",
+              "extra UK cash withdrawals since October"
+            ]
+          ],
+          "why": "Resilience is shifting from institutions to households. A spare account and a little cash are cheap insurance, but only if payment systems keep accepting them.",
+          "other": "A few calm voices see no immediate threat to encryption, and cashless shops limit what notes can do. A rush to hoard cash or switch banks could feed the very panic banks want to avoid.",
+          "also": [],
+          "image": "/figs/2026-12-06-5.jpg",
+          "imageAlt": "Two sides: Two accounts and a little cash. The worry: AI-assisted attacks could knock a bank offline. The precautions: a backup account and some cash. UK cash withdrawals are £225mn above expectations since October.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "freeUrl": "https://www.itv.com/news/2026-12-02/ai-minister-suggests-precaution-people-can-take-amid-threat-of-cyber-attacks",
+          "freeSrc": "ITV News",
+          "themes": [
+            "Personal finance",
+            "Banking"
+          ],
+          "emailHead": "Keep a spare bank account?",
+          "emailTeaser": "UK tells households to plan for an AI-era outage",
+          "imageW": 1280,
+          "imageH": 1621
+        },
+        {
+          "category": "Crypto",
+          "tag": "",
+          "title": "Bitcoin slides on quantum fears as Big Tech urges new encryption",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-05/ai-s-first-victim-may-turn-out-to-be-crypto-merryn-talks-money",
+          "url2": "https://www.forbes.com/sites/ninabambysheva/2026/12/03/is-quantum-computing-really-an-existential-threat-to-bitcoin/",
+          "points": [
+            "Bloomberg's Merryn Somerset Webb gives her running-on-fumes prize to Bitcoin, down 16% in the three days to Friday after the NSA and eight big US tech firms urged a faster move to quantum-resistant encryption. Its value rested on trust, she argues, and trust is what this dents.",
+            "Forbes reports Project Eleven's estimate that over 7 million bitcoin, about $430bn, are exposed because their public keys are already visible, and that moving 80% of coins to safer addresses could take about nine years at past rates.",
+            "Gold held steady as Bitcoin fell; Webb urges households to keep some physical cash."
+          ],
+          "numbers": [
+            [
+              "16%",
+              "Bitcoin's fall in three days to Friday"
+            ],
+            [
+              "7m+",
+              "coins with exposed public keys"
+            ]
+          ],
+          "why": "An asset whose only backing is belief has no cushion against a security scare. The same scare puts a question mark over every digital system, which is why cash and gold are getting a second look.",
+          "other": "No practical AI or quantum attack on Bitcoin's cryptography has been shown, its backers say the code can be upgraded, and Fireblocks has shown a workaround. The real test is whether a leaderless network can agree quickly.",
+          "also": [],
+          "image": "/figs/2026-12-06-6.jpg",
+          "imageAlt": "Scene: Bitcoin is running on fumes. A small car with a fuel gauge near empty; Bitcoin fell 16% in the three days to Friday after the NSA and big tech urged quantum-proof encryption; over 7 million coins, about $430bn, have visible public keys and moving 80% of coins could take nine years.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Bloomberg and Forbes",
+          "pay": true,
+          "freeUrl": "https://www.dailymaverick.co.za/article/2026-12-03-crypto-market-value-plunges-below-2-trillion-after-big-tech-encryption-warning/",
+          "freeSrc": "Reuters",
+          "themes": [
+            "Markets",
+            "AI"
+          ],
+          "emailHead": "Bitcoin runs on fumes",
+          "emailTeaser": "An encryption scare and 7m coins with exposed keys",
+          "imageW": 1280,
+          "imageH": 1599
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Every system runs on trust.",
+    "b": "This week, someone checked the receipts.",
+    "line": "From Nvidia's boardroom to Bitcoin's code, from orbit to your phone, the week asked who watches the people and systems we lean on, and the answers were thin."
+  },
+  "cover": "/figs/2026-12-06-cover.jpg",
+  "coverAlt": "Nvidia's controls fail. Orbit's armed. Legends quit. AI knows your charm. 7m bitcoins bared. Cash keeps calm.",
+  "stressIndex": {
+    "score": 47,
+    "band": "Elevated",
+    "asOf": "2026-12-04"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25698.9004,
+        "asOf": "2026-12-04",
+        "prev": 25648.5,
+        "week": 25607.1992,
+        "spark": [
+          22687.6504,
+          22600,
+          22753.1992,
+          22749.75,
+          22698.8496,
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7297.0698,
+        "asOf": "2026-12-04",
+        "prev": 7405.98,
+        "week": 7297.4902,
+        "spark": [
+          7623.6802,
+          7676.77,
+          7722.6001,
+          7743.98,
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.022,
+        "asOf": "2026-12-04",
+        "prev": 5.076,
+        "week": 4.936,
+        "spark": [
+          4.988,
+          4.986,
+          4.993,
+          5.045,
+          4.989,
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 91.63,
+        "asOf": "2026-12-04",
+        "prev": 92.94,
+        "week": 95.44,
+        "spark": [
+          115.81,
+          113.88,
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3783.3,
+        "asOf": "2026-12-04",
+        "prev": 3770.8999,
+        "week": 3639.6001,
+        "spark": [
+          4038.3999,
+          4074.6001,
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.98,
+        "asOf": "2026-12-05",
+        "prev": 92.25,
+        "week": 92.99,
+        "spark": [
+          94.95,
+          94.905,
+          94.7254,
+          94.7484,
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98
+        ]
+      }
+    ]
+  }
+}
