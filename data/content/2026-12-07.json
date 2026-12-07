@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-07",
+  "slice": "5% rates. Agents lose the plot. Huang can't recall. Coaches sell exits, bots knit knots. Trust costs 67x.",
+  "artifact": "https://claude.ai/artifact/TEmW273UUrmeZhPmRh5Kh3",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "5%",
+      "text": "The 10-year US Treasury yield raises borrowing costs worldwide; a Fed hike is expected 9 December.",
+      "url": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1"
+    },
+    {
+      "num": "138",
+      "text": "Times Jensen Huang said \"I don't recall\" in House transcripts released on Friday.",
+      "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Rates and the Fed",
+          "tag": "",
+          "title": "US 10-year yield at 5% as the Fed prepares another rate rise",
+          "url": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
+          "url2": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
+          "points": [
+            "An FT Big Read argues the cost of money is back: the 10-year Treasury yield, the benchmark much of the world's debt is priced against, has climbed from Covid-era lows to about 5%, lifting costs for home buyers, companies, governments and the debt-funded AI build-out.",
+            "The drivers it names: inflation after shocks such as this year's Iran-war energy spike, record government and corporate borrowing, and weaker demand from long-term buyers such as pension funds.",
+            "An FT editorial says the Fed should deliver the small rise markets expect on Wednesday, with core inflation above target for 68 straight months, but signal patience after November's AI-stock turmoil."
+          ],
+          "numbers": [
+            [
+              "5%",
+              "10-year Treasury yield"
+            ],
+            [
+              "68",
+              "months of core inflation above the Fed's goal"
+            ]
+          ],
+          "why": "Almost every loan, from a home loan to a startup's credit line, is priced off this one yield. A higher floor means dearer credit and lower values for anything bought on the promise of future profits, from office blocks to growth stocks.",
+          "other": "What to watch: the Fed's decision on Wednesday, 9 December. The editors themselves warn that an overly hawkish Fed could jolt AI-heavy markets, and some big investors argue today's yields are simply normal, making bonds worth owning again rather than a threat.",
+          "also": [],
+          "image": "/figs/2026-12-07-1.jpg",
+          "imageAlt": "Diagram: Money has a price again. Inflation, record borrowing and fewer long-term buyers push the 10-year US Treasury yield to 5%, which flows into home loans, company debt, government budgets and the AI build-out. Core inflation has been above the Fed's goal for 68 months.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "Personal finance"
+          ],
+          "emailHead": "The price of money is back",
+          "emailTeaser": "A 5% Treasury yield is resetting loans everywhere",
+          "imageW": 1280,
+          "imageH": 2125
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "IT services and AI",
+          "tag": "Opinion",
+          "title": "Open-weight AI gives Indian IT firms a new pitch: control",
+          "url": "https://www.livemint.com/opinion/online-views/openweight-ai-models-indian-tech-firms-have-a-play-11796373522464.html",
+          "url2": "",
+          "points": [
+            "In a Mint column, Siddharth Pai argues the strongest case for open-weight models such as Llama or Nemotron is control, not price: a self-hosted model can be frozen at one version, while a rented one may change without warning.",
+            "AI agents drift as memories pile up. Research he cites found rule-breaking rose from zero to 30% of test runs after agents compressed their histories, and 608 of 6,062 connector tools were open to silent influence.",
+            "His pitch for Indian IT services: deploy the open stack, write a charter memory cannot overwrite, and log every change, selling traceability rather than compute."
+          ],
+          "numbers": [
+            [
+              "30%",
+              "test runs breaking rules after memory compression"
+            ],
+            [
+              "608",
+              "of 6,062 agent tools open to silent influence"
+            ]
+          ],
+          "why": "Indian IT's model of selling hours is under pressure from AI. Running and auditing a client's AI plumbing is work that grows as adoption grows, instead of shrinking with it.",
+          "other": "Pai concedes open weights are a capability, not an outcome: a small model with careless memory can drift worse, and clients give up governance tools the closed labs already ship. Clients must also trust an integrator with judgment calls they cannot outsource.",
+          "also": [],
+          "image": "/figs/2026-12-07-2.jpg",
+          "imageAlt": "Two sides: Rent the AI, or own it? A rented model can change without warning and is hard to inspect but comes with governance tools; an open-weight model can be frozen, given a protected charter and logged. Rule-breaking rose to 30% of test runs after memory compression.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": false,
+          "themes": [
+            "AI",
+            "India"
+          ],
+          "emailHead": "Indian IT's AI pitch: hold it still",
+          "emailTeaser": "Rented AI can drift; owned models can be frozen and audited",
+          "imageW": 1280,
+          "imageH": 1855
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Nvidia and the law",
+          "tag": "Opinion",
+          "title": "Jensen Huang's legal exposure: five fronts after his testimony",
+          "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+          "url2": "",
+          "points": [
+            "Wired's Garrett M. Graff maps five areas of risk for the reinstated Nvidia chief: a counterintelligence question over former Megaspeed executive Alice Huang, securities fraud, export-control violations, lying to Congress, and false statements linked to his security clearance.",
+            "Fresh fuel arrived on Friday: House transcripts in which Huang said \"I don't recall\" 138 times, and Nvidia's admission that it could not file its quarterly report on time because of material weaknesses in its internal controls.",
+            "Graff argues a pardon may not end it, since state attorneys general can investigate and federal time limits for charges outlast this administration."
+          ],
+          "numbers": [
+            [
+              "138",
+              "times Huang said \"I don't recall\" in House transcripts"
+            ]
+          ],
+          "why": "Nvidia sits at the centre of the AI trade. Doubts over its chief and its controls can move markets, shape chip-export policy and test how far political protection reaches in Washington.",
+          "other": "Nothing here is a charge yet. The attorney general says he has seen no evidence of a crime, repeated \"I don't recall\" answers can be cautious lawyering rather than a cover-up, and the gravest question, Alice Huang's ties, rests on facts no one has made public.",
+          "also": [],
+          "image": "/figs/2026-12-07-3.jpg",
+          "imageAlt": "Picture tiles: Where Jensen Huang's testimony could bite. Four fronts: counterintelligence, securities fraud, export controls, perjury and false statements. Huang said \"I don't recall\" 138 times in House transcripts. No charges have been filed.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Wired",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "Jensen Huang's five legal headaches",
+          "emailTeaser": "138 \"I don't recall\" answers and a late filing",
+          "imageW": 1280,
+          "imageH": 2033
+        },
+        {
+          "category": "Careers",
+          "tag": "Opinion",
+          "title": "Quit-your-job coaches are cashing in on millennial burnout",
+          "url": "https://www.businessinsider.com/career-coaches-millennials-job-market-anxiety-quitting-2026-12",
+          "url2": "",
+          "points": [
+            "Business Insider's Katia Dmitrieva finds social feeds full of coaches urging burned-out millennials to quit, then selling the exit plan. Coaching overall took in $5.3 billion last year, and about three in four millennials tell Glassdoor they are questioning their careers.",
+            "One laid-off tech writer paid thousands for a coach through an Affirm loan on promises of fast job offers; months later she is still looking and has asked for a refund.",
+            "The word coach is unregulated. A credentialed coach and a therapist warn that quitting in this market can cost savings and health cover, and that some clients need therapy, not coaching."
+          ],
+          "numbers": [
+            [
+              "$5.3bn",
+              "coaching industry revenue last year"
+            ],
+            [
+              "3 in 4",
+              "millennials questioning their careers"
+            ]
+          ],
+          "why": "Career anxiety has become a product. Knowing who profits from a \"just quit\" message helps readers weigh advice that can cost them a pay cheque and their health insurance in a weak hiring market.",
+          "other": "Plenty of clients do pivot or raise their pay with help, and accredited coaches tell people when not to quit. The problem is the unvetted end of the market, not coaching itself, and a nudge to leave a bad job is sometimes right.",
+          "also": [],
+          "image": "/figs/2026-12-07-4.jpg",
+          "imageAlt": "Scene: Quitting, sold as a service. A signpost at a fork in the road. The coaching industry took in $5.3bn last year; about 3 in 4 millennials question their careers. Cautions: the word coach is unregulated, quitting risks savings and health cover, some need a therapist.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Business Insider",
+          "pay": true,
+          "themes": [
+            "Jobs & careers"
+          ],
+          "emailHead": "Burnout now has a sales funnel",
+          "emailTeaser": "A $5.3bn coaching industry sells millennials an exit plan",
+          "imageW": 1280,
+          "imageH": 1799
+        },
+        {
+          "category": "AI in everyday life",
+          "tag": "",
+          "title": "AI is leaving the screen for menus, knitting patterns and books",
+          "url": "https://www.businessinsider.com/ai-real-world-physical-restaurants-recipes-knitting-books-2026-12",
+          "url2": "",
+          "points": [
+            "Business Insider's Juliana Kaplan tracks AI output turning physical: machine-written books sold on Amazon, AI-drawn menus showing food and portions kitchens can't match, and chatbot-invented restaurant specials.",
+            "Crafters report AI patterns that look plausible but fail once stitched; one designer found a friend's blanket pattern had the wrong stitch count.",
+            "Chefs describe AI dishes as bland or nonsensical and say fixing them adds work. Carnegie Mellon philosopher Alex John London warns that when everyone defers to the same models, everything starts to look alike."
+          ],
+          "numbers": [],
+          "why": "Mistakes that are harmless on a screen cost money and trust once they become a plate, a sweater or a health book, and the people fixing them are workers pushed from creators to checkers.",
+          "other": "Some owners find AI a real help: one restaurateur used it to develop recipes and learn to make gelato, and most diners can't tell the difference. The blandness may fade as people learn where the tools fail.",
+          "also": [],
+          "image": "/figs/2026-12-07-5.jpg",
+          "imageAlt": "One big line: AI steps off the screen. Paraphrasing Alex John London: when everyone hands the choice to the same models, everything looks the same. Where it lands: Amazon books, AI menus, crochet patterns. Who cleans up: line cooks, chefs, crafters.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Business Insider",
+          "pay": true,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "When AI leaves the screen",
+          "emailTeaser": "Bot menus, broken crochet and books nobody really wrote",
+          "imageW": 1280,
+          "imageH": 1685
+        },
+        {
+          "category": "Cybersecurity stocks",
+          "tag": "Opinion",
+          "title": "Cybersecurity stocks have soared; history says leaders may not last",
+          "url": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?st=nMx4Qp&reflink=article_copyURL_share",
+          "url2": "",
+          "points": [
+            "The WSJ's Heard on the Street column says fears of AI-powered hackers and code-breaking computers have sent cyber shares flying: the Amplify Cybersecurity ETF is up about 76% this year, and CrowdStrike, Fortinet and Palo Alto Networks have each more than doubled.",
+            "History is the warning. McAfee and Symantec ruled the PC era until cloud players took over, and AI agents may reshuffle the field again as startups, AI labs and Big Tech pile in.",
+            "With the median big US cyber stock at over 67 times next year's earnings, small misses hurt; the column points to SentinelOne and ServiceNow as less crowded ways in."
+          ],
+          "numbers": [
+            [
+              "76%",
+              "2026 gain for a popular cyber ETF"
+            ],
+            [
+              "67x",
+              "median price to next year's earnings"
+            ]
+          ],
+          "why": "Security spending is one of the surest bets of the AI era, but a sure trend is not a sure stock. Investors buying protection can overpay for incumbents the next shift sidelines.",
+          "other": "Incumbents have adapted before: firewall makers kept up by adding cloud services, and rich share prices let leaders buy the newcomers, as CrowdStrike's all-stock deal for Zscaler shows. The column's own picks are bets too.",
+          "also": [],
+          "image": "/figs/2026-12-07-6.jpg",
+          "imageAlt": "Timeline: Security's kings keep changing. From McAfee and Symantec's PC antivirus in the 1990s and 2000s, through free Microsoft antivirus in 2009 and the cloud era, to today's AI-fuelled rally; the next winners are unsettled. A cyber ETF is up 76% in 2026; the median big US cyber stock trades at 67 times next year's earnings.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "AI"
+          ],
+          "emailHead": "Hot cyber stocks, cold history",
+          "emailTeaser": "A 76% rally prices today's security leaders as permanent",
+          "imageW": 1280,
+          "imageH": 2001
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Borrowing got dearer.",
+    "b": "Shortcuts did too.",
+    "line": "From bond desks to IT contracts to kitchens, the easy route now costs more: in interest, in drift nobody checks, and in work someone has to redo."
+  },
+  "cover": "/figs/2026-12-07-cover.jpg",
+  "coverAlt": "5% rates. Agents lose the plot. Huang can't recall. Coaches sell exits, bots knit knots. Trust costs 67x.",
+  "stressIndex": {
+    "score": 47,
+    "band": "Elevated",
+    "asOf": "2026-12-04"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25698.9004,
+        "asOf": "2026-12-04",
+        "prev": 25648.5,
+        "week": 25607.1992,
+        "spark": [
+          22687.6504,
+          22600,
+          22753.1992,
+          22749.75,
+          22698.8496,
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7297.0698,
+        "asOf": "2026-12-04",
+        "prev": 7405.98,
+        "week": 7297.4902,
+        "spark": [
+          7623.6802,
+          7676.77,
+          7722.6001,
+          7743.98,
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.022,
+        "asOf": "2026-12-04",
+        "prev": 5.076,
+        "week": 4.936,
+        "spark": [
+          4.988,
+          4.986,
+          4.993,
+          5.045,
+          4.989,
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 91.63,
+        "asOf": "2026-12-04",
+        "prev": 92.94,
+        "week": 95.44,
+        "spark": [
+          115.81,
+          113.88,
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3783.3,
+        "asOf": "2026-12-04",
+        "prev": 3770.8999,
+        "week": 3639.6001,
+        "spark": [
+          4038.3999,
+          4074.6001,
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.98,
+        "asOf": "2026-12-05",
+        "prev": 92.25,
+        "week": 92.99,
+        "spark": [
+          94.95,
+          94.905,
+          94.7254,
+          94.7484,
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98
+        ]
+      }
+    ]
+  }
+}
