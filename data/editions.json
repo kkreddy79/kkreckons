@@ -1,5 +1,92 @@
 [
   {
+    "date": "2026-12-07",
+    "slice": "5% rates. Agents lose the plot. Huang can't recall. Coaches sell exits, bots knit knots. Trust costs 67x.",
+    "artifact": "https://claude.ai/artifact/TEmW273UUrmeZhPmRh5Kh3",
+    "readingMinutes": 7,
+    "image": "/figs/2026-12-07-1.jpg",
+    "cover": "/figs/2026-12-07-cover.jpg",
+    "coverAlt": "5% rates. Agents lose the plot. Huang can't recall. Coaches sell exits, bots knit knots. Trust costs 67x.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "US 10-year yield at 5% as the Fed prepares another rate rise",
+        "category": "Rates and the Fed",
+        "tag": "",
+        "url": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Personal finance"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Open-weight AI gives Indian IT firms a new pitch: control",
+        "category": "IT services and AI",
+        "tag": "Opinion",
+        "url": "https://www.livemint.com/opinion/online-views/openweight-ai-models-indian-tech-firms-have-a-play-11796373522464.html",
+        "src": "Mint",
+        "pay": false,
+        "themes": [
+          "AI",
+          "India"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Jensen Huang's legal exposure: five fronts after his testimony",
+        "category": "Nvidia and the law",
+        "tag": "Opinion",
+        "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+        "src": "Wired",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Quit-your-job coaches are cashing in on millennial burnout",
+        "category": "Careers",
+        "tag": "Opinion",
+        "url": "https://www.businessinsider.com/career-coaches-millennials-job-market-anxiety-quitting-2026-12",
+        "src": "Business Insider",
+        "pay": true,
+        "themes": [
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "AI is leaving the screen for menus, knitting patterns and books",
+        "category": "AI in everyday life",
+        "tag": "",
+        "url": "https://www.businessinsider.com/ai-real-world-physical-restaurants-recipes-knitting-books-2026-12",
+        "src": "Business Insider",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Cybersecurity stocks have soared; history says leaders may not last",
+        "category": "Cybersecurity stocks",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?st=nMx4Qp&reflink=article_copyURL_share",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "slice": "Nvidia's controls fail. Orbit's armed. Legends quit. AI knows your charm. 7m bitcoins bared. Cash keeps calm.",
     "artifact": "https://claude.ai/artifact/PRSoUr265cGnNiWoFHuuJM",
