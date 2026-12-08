@@ -1,5 +1,79 @@
 [
   {
+    "date": "2026-12-08",
+    "slice": "Machines swing stocks. Musk's deal dies. Banks share a plug. Saylor bleeds $24bn. Less friction, more fiction!",
+    "artifact": "https://claude.ai/artifact/1FEihDGFo51a8J6NG6AhBX",
+    "readingMinutes": 6,
+    "image": "/figs/2026-12-08-1.jpg",
+    "cover": "/figs/2026-12-08-cover.jpg",
+    "coverAlt": "Machines swing stocks. Musk's deal dies. Banks share a plug. Saylor bleeds $24bn. Less friction, more fiction!",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Feedback loops, leverage and options are fuelling stock market swings",
+        "category": "Markets",
+        "tag": "",
+        "url": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Personal finance"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "RBI warns shared tech and AI could hit many banks at once",
+        "category": "Banking tech",
+        "tag": "",
+        "url": "https://www.livemint.com/news/rbi-systemic-risks-from-banks-dependence-on-tech-ai-deputy-governor-swaminathan-11796641167598.html",
+        "src": "Mint",
+        "pay": false,
+        "themes": [
+          "Banking",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Tesla and SpaceX end merger talks over valuation; Tesla shares slide",
+        "category": "Deals and Musk",
+        "tag": "",
+        "url": "https://www.axios.com/2026/12/07/spacex-tesla-merger",
+        "src": "Axios, Financial Times and The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Strategy's $24bn Bitcoin hole and Wall Street's new casino bets",
+        "category": "Crypto and markets",
+        "tag": "",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/michael-saylor-s-24-billion-crypto-hangover-fuels-backlash",
+        "src": "Bloomberg",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Personal finance"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Stephen Bush: AI made everything easier, including the junk",
+        "category": "Tech and society",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/8daaf8d4-dd1a-4c1f-afe8-43080cb75f6f?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "slice": "5% rates. Agents lose the plot. Huang can't recall. Coaches sell exits, bots knit knots. Trust costs 67x.",
     "artifact": "https://claude.ai/artifact/TEmW273UUrmeZhPmRh5Kh3",
