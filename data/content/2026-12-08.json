@@ -1,0 +1,477 @@
+{
+  "date": "2026-12-08",
+  "slice": "Machines swing stocks. Musk's deal dies. Banks share a plug. Saylor bleeds $24bn. Less friction, more fiction!",
+  "artifact": "https://claude.ai/artifact/1FEihDGFo51a8J6NG6AhBX",
+  "readingMinutes": 6,
+  "callouts": [
+    {
+      "num": "$3.6tn",
+      "text": "Combined value of the proposed Tesla and SpaceX merger, now called off",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1"
+    },
+    {
+      "num": "$24bn+",
+      "text": "Strategy's paper loss on Bitcoin near a three-year low",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/michael-saylor-s-24-billion-crypto-hangover-fuels-backlash"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Markets",
+          "tag": "",
+          "title": "Feedback loops, leverage and options are fuelling stock market swings",
+          "url": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6",
+          "url2": "",
+          "points": [
+            "The AI trade's unravelling and Nvidia's boardroom drama explain most recent selloffs and rebounds, but the WSJ says market mechanics are magnifying them: the Nasdaq fell 5.3% one Friday and rose 6.5% the next session, a first in over six years.",
+            "Volatility-control funds and trend-following algorithms sell as swings grow and buy back as they calm, banks can demand more collateral, and leveraged ETFs must rebalance near the close. A trader calls it a feedback loop.",
+            "Leverage is at records, from hedge funds to retail margin accounts, and options trading has never been busier; dealers hedging those bets can add to selling or fuel snap rallies."
+          ],
+          "numbers": [
+            [
+              "-5.3%",
+              "Nasdaq, one Friday"
+            ],
+            [
+              "+6.5%",
+              "the next session"
+            ]
+          ],
+          "why": "For long-term investors, a sharp daily drop may say more about forced, mechanical selling than about companies' prospects. Knowing that can stop panic selling at the bottom of a swing that machines started.",
+          "other": "The mechanics amplify moves but don't start them: the AI unwind and Nvidia's troubles are real, and analysts say leveraged ETFs are too small to drive volatility alone. The same funds also buy back in as calm returns.",
+          "also": [],
+          "image": "/figs/2026-12-08-1.jpg",
+          "imageAlt": "Two sides graphic: the machines making stocks swing. The spark: the AI trade unravelling, Nvidia's boardroom drama, chip makers and Tesla dragging the Nasdaq. The amplifier: volatility-control and trend funds selling, record leverage and collateral calls, leveraged ETFs and options dealers trading into the close. Nasdaq fell 5.3% one Friday, then rose 6.5% the next session.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "Personal finance"
+          ],
+          "emailHead": "Machines are rocking the market",
+          "emailTeaser": "Why the Nasdaq fell 5% then jumped 6%",
+          "imageW": 1280,
+          "imageH": 1791
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Banking tech",
+          "tag": "",
+          "title": "RBI warns shared tech and AI could hit many banks at once",
+          "url": "https://www.livemint.com/news/rbi-systemic-risks-from-banks-dependence-on-tech-ai-deputy-governor-swaminathan-11796641167598.html",
+          "url2": "",
+          "points": [
+            "RBI deputy governor Swaminathan J. says banks leaning on the same tech vendors, digital rails and AI models create hidden concentration risk: a lender can look sound alone yet be hit when the shared layer fails. Similar models could also make banks react alike.",
+            "On agentic AI, he asks whether a customer who lets an assistant review spending has also let it buy or move money, and how banks would tell the difference. Firms can delegate tasks, he says, not responsibility.",
+            "He wants supervisors to test whether banks can actually withstand outages, and sees fallback payment options as part of financial inclusion."
+          ],
+          "numbers": [],
+          "why": "Indian payments run on a few shared rails and vendors. A deputy governor saying this publicly hints that rules on vendor concentration and on what AI agents may do with customers' money could follow.",
+          "other": "Shared platforms exist because they are often cheaper and safer than each bank building its own. Pushing banks apart could swap one strong system for many weaker ones.",
+          "also": [],
+          "image": "/figs/2026-12-08-2.jpg",
+          "imageAlt": "Diagram graphic: when every bank shares one plug. Each bank can look sound alone, but all lean on common vendors, shared digital rails and widely used AI models, so one failure hits many banks. The agent question: may an AI that reviews spending also move money? Banks can delegate tasks, not responsibility.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": false,
+          "themes": [
+            "Banking",
+            "AI"
+          ],
+          "emailHead": "When every bank shares one plug",
+          "emailTeaser": "RBI flags single points of failure and AI agents that act alone",
+          "imageW": 1280,
+          "imageH": 2431
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Deals and Musk",
+          "tag": "",
+          "title": "Tesla and SpaceX end merger talks over valuation; Tesla shares slide",
+          "url": "https://www.axios.com/2026/12/07/spacex-tesla-merger",
+          "url2": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995",
+          "points": [
+            "Tesla and SpaceX called off merger talks on Monday, saying in filings they could not agree on valuation, price and other terms; both special committees were dissolved. The all-stock deal would have created a $3.6tn group, the largest merger ever.",
+            "Musk controls SpaceX's vote but only about 20% of Tesla's, so most Tesla shares had to back a deal. The FT says share prices drifting apart after talks began was a factor; the WSJ notes Democrats' Senate win promised more scrutiny.",
+            "Axios and the FT's Lex column expect the idea to return: SpaceX wants Tesla's chipmaking, the two already share the Terafab foundry, and Musk is left running two giant listed firms."
+          ],
+          "numbers": [
+            [
+              "$3.6tn",
+              "combined value on the table"
+            ],
+            [
+              "~20%",
+              "Musk's voting power at Tesla"
+            ]
+          ],
+          "why": "Without a merger, Tesla holders carry a quiet risk: Musk's stake in SpaceX is far larger, so if his attention has to be rationed, the rocket maker has the stronger pull.",
+          "other": "RBC reads the walk-away as Tesla's board refusing to sell cheap, which is governance working. And a deal that only works once Tesla's price falls would favour SpaceX holders, not Tesla's.",
+          "also": [
+            {
+              "title": "Tesla and SpaceX end talks over blockbuster merger (Financial Times)",
+              "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2?syn-25a6b1a6=1"
+            },
+            {
+              "title": "Lex: SpaceX-Tesla mega-merger is still more 'when' than 'if' (Financial Times)",
+              "url": "https://www.ft.com/content/a9adb1f6-8132-4cad-becc-1da291374177?syn-25a6b1a6=1"
+            }
+          ],
+          "image": "/figs/2026-12-08-3.jpg",
+          "imageAlt": "Two sides graphic (World): Tesla and SpaceX call it off. Why it broke: no deal on valuation, price and terms; share prices drifted apart; Musk holds about 20% of Tesla's vote. Why it may return: SpaceX wants Tesla's chips; shared Terafab foundry; Musk stretched across two firms. Big figure: $3.6tn combined group not built.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Axios, Financial Times and The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Markets"
+          ],
+          "emailHead": "Musk's megamerger hits the brakes",
+          "emailTeaser": "Tesla and SpaceX split over price. Gone for good?",
+          "imageW": 1280,
+          "imageH": 1689
+        },
+        {
+          "category": "Crypto and markets",
+          "tag": "",
+          "title": "Strategy's $24bn Bitcoin hole and Wall Street's new casino bets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/michael-saylor-s-24-billion-crypto-hangover-fuels-backlash",
+          "url2": "https://www.bloomberg.com/news/articles/2026-12-07/bitcoin-bust-is-a-sideshow-to-wall-street-s-new-casino-economy",
+          "points": [
+            "Bloomberg reports Strategy, the biggest corporate holder of Bitcoin, is sitting on more than $24bn of paper losses after quantum-security fears pushed the coin near a three-year low. Critics say Michael Saylor's model brought leverage and could force big sales if funding dries up; Saylor says Bitcoin's cryptography is still secure.",
+            "A second Bloomberg piece calls the crypto rout a sideshow: issuers keep launching leveraged ETFs on quantum and space stocks, Cboe offers binary options on company results, exchanges plan perpetual futures on single stocks, and Nasdaq and NYSE Arca now trade almost round the clock on weekdays. Leveraged ETFs hold $130bn."
+          ],
+          "numbers": [
+            [
+              "$24bn+",
+              "Strategy's paper loss"
+            ],
+            [
+              "$130bn",
+              "in leveraged ETFs"
+            ]
+          ],
+          "why": "The products differ but the pull is the same: short, amplified bets on assets that pay little or nothing today. When one game sours, money moves to the next table, and the firms selling the tables keep earning.",
+          "other": "Strategy has no debt due that forces it to sell and is still buying, and money keeps flowing into Vanguard's low-cost index funds. Tools to hedge or trade at night are not gambling for everyone who uses them.",
+          "also": [],
+          "image": "/figs/2026-12-08-4.jpg",
+          "imageAlt": "Picture tiles graphic: Bitcoin's bust, Wall Street's new casino. Strategy's paper loss on Bitcoin is over $24bn. Four new bets: leveraged ETFs on quantum and space stocks, Cboe KPI binary options, planned stock perpetual futures, near round-the-clock weekday trading. Leveraged ETFs hold $130bn.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Bloomberg",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "Personal finance"
+          ],
+          "emailHead": "Bitcoin bust, casino boom",
+          "emailTeaser": "Saylor's $24bn hole as Wall Street rolls out new bets",
+          "imageW": 1280,
+          "imageH": 2163
+        },
+        {
+          "category": "Tech and society",
+          "tag": "Opinion",
+          "title": "Stephen Bush: AI made everything easier, including the junk",
+          "url": "https://www.ft.com/content/8daaf8d4-dd1a-4c1f-afe8-43080cb75f6f?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "FT columnist Stephen Bush argues AI continues the digital revolution's main trick: it cuts costs and so removes friction. That helps commerce, but it also lets propagandists, criminals and hostile states work at a scale once out of reach.",
+            "Cheap AI copy now fills places nobody paid a writer for, such as second-hand listings. Friction was a crude quality filter, he says, and nothing has replaced it.",
+            "What we pay editors and publishers for is what they leave out. Readers now need their own pause to ask whether something is true, or worth the time."
+          ],
+          "numbers": [],
+          "why": "For anyone using AI at work, producing text is no longer the bottleneck. The scarce, valuable skill is deciding what not to publish, and that is where human judgment earns its keep.",
+          "other": "Friction also kept good voices out; citizen journalists gained from cheap publishing, as Bush concedes. Better filters, not new barriers, may be the fix, and old gatekeepers had their own biases.",
+          "also": [],
+          "image": "/figs/2026-12-08-5.jpg",
+          "imageAlt": "One big line graphic: the case for a little friction. Stephen Bush's argument, paraphrased: paying an editor or publisher buys everything they chose not to print. Friction kept low-value words off the shelf; AI copy now floods listings; propaganda scales; readers must build their own pause.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "The case for a little friction",
+          "emailTeaser": "Why easy AI publishing needs a pause button",
+          "imageW": 1280,
+          "imageH": 1685
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Speed is cheap.",
+    "b": "Judgment is scarce.",
+    "line": "Market loops, a stalled megadeal, shared bank plumbing and leveraged bets share a flaw: everyone moving fast on one assumption until it breaks."
+  },
+  "cover": "/figs/2026-12-08-cover.jpg",
+  "coverAlt": "Machines swing stocks. Musk's deal dies. Banks share a plug. Saylor bleeds $24bn. Less friction, more fiction!",
+  "stressIndex": {
+    "score": 52,
+    "band": "Severe",
+    "asOf": "2026-12-07"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25698.9004,
+        "asOf": "2026-12-04",
+        "prev": 25648.5,
+        "week": 25607.1992,
+        "spark": [
+          22687.6504,
+          22600,
+          22753.1992,
+          22749.75,
+          22698.8496,
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7222.54,
+        "asOf": "2026-12-07",
+        "prev": 7297.0698,
+        "week": 7344.73,
+        "spark": [
+          7676.77,
+          7722.6001,
+          7743.98,
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.004,
+        "asOf": "2026-12-07",
+        "prev": 5.022,
+        "week": 4.923,
+        "spark": [
+          4.986,
+          4.993,
+          5.045,
+          4.989,
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 91.63,
+        "asOf": "2026-12-04",
+        "prev": 92.94,
+        "week": 95.44,
+        "spark": [
+          115.81,
+          113.88,
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3783.3,
+        "asOf": "2026-12-04",
+        "prev": 3770.8999,
+        "week": 3639.6001,
+        "spark": [
+          4038.3999,
+          4074.6001,
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.98,
+        "asOf": "2026-12-05",
+        "prev": 92.25,
+        "week": 92.99,
+        "spark": [
+          94.95,
+          94.905,
+          94.7254,
+          94.7484,
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98
+        ]
+      }
+    ]
+  }
+}
