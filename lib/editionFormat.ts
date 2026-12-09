@@ -169,6 +169,8 @@ const PUBLISHERS: Record<string, string> = {
   "pib.gov.in": "PIB",
   "globalbankingandfinance.com": "Global Banking & Finance Review",
   "wccftech.com": "Wccftech",
+  "arstechnica.com": "Ars Technica",
+  "blogs.microsoft.com": "Microsoft",
 };
 
 /** "https://www.livemint.com/…" → "Mint" (falls back to the domain) */
