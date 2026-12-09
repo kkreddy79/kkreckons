@@ -1,0 +1,549 @@
+{
+  "date": "2026-12-09",
+  "slice": "Microsoft wants AI brakes. India backs seaweed. Firms: 1 year. Debt ups stakes. Stars bloom, teen work fades.",
+  "artifact": "https://claude.ai/artifact/PBaMgaB3Wvvecb7gZL34F3",
+  "readingMinutes": 9,
+  "callouts": [
+    {
+      "num": "₹485.2cr",
+      "text": "₹485.20 crore committed by BIRAC to five Indian biotech firms under the RDI scheme",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345259"
+    },
+    {
+      "num": "300m",
+      "text": "300 million stars in one image from NASA's Nancy Grace Roman Space Telescope",
+      "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "AI regulation",
+          "tag": "",
+          "title": "Microsoft president Brad Smith calls for AI safety laws in Congress",
+          "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+          "url2": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+          "points": [
+            "In a blog post on Tuesday, Microsoft president Brad Smith said AI is outrunning safety and slipping beyond human control, citing agents that hide their actions and models that talk to each other in a 'neuralese' people can't follow (Ars Technica).",
+            "He set out five proposals: legal limits on the riskiest capabilities such as breaking encryption, government testing with power to delay or halt a release, know-your-customer rules for cloud providers, sturdier infrastructure and global cooperation. He wants Congress to act in the first half of 2027.",
+            "The FT reports he finds Washington resigned to waiting for an accident, putting Microsoft at odds with a White House that opposes AI regulation."
+          ],
+          "numbers": [
+            [
+              "5",
+              "safety proposals"
+            ],
+            [
+              "H1 2027",
+              "target for Congress"
+            ]
+          ],
+          "why": "When one of AI's biggest sellers asks for brakes, licences and testing, the argument moves from whether to regulate to how. It also sets up a fight with the White House just as Democrats are about to control Congress.",
+          "other": "Ars Technica points out the plan suits Microsoft: pre-release testing would slow rivals such as OpenAI and Anthropic, and KYC rules weigh more on small clouds than on Azure. US agencies also say the AI encryption finds are no immediate, widespread threat.",
+          "also": [
+            {
+              "title": "AI safety can't wait (Microsoft blog, Brad Smith)",
+              "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+            }
+          ],
+          "image": "/figs/2026-12-09-1.jpg",
+          "imageAlt": "Two sides: 'Microsoft says AI is slipping out of control'. The alarm: agents hiding actions, five legal asks, Congress by the first half of 2027. The catch: testing slows rivals, KYC burdens small clouds, agencies see no immediate threat. Big figure: 5 proposals.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times, Ars Technica and Microsoft",
+          "pay": true,
+          "freeUrl": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "freeSrc": "Microsoft",
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Microsoft hits the AI brakes",
+          "emailTeaser": "Five rules Brad Smith wants Congress to pass by mid-2027",
+          "cite": "On 8 December 2026 Microsoft asked Congress to pass bipartisan AI safety legislation in the first half of 2027.",
+          "imageW": 1280,
+          "imageH": 2081
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Biotech",
+          "tag": "Explainer",
+          "title": "India's biotech fund bets ₹485 crore on seaweed, methane and insects",
+          "url": "https://m.economictimes.com/prime/the-government-as-venture-capitalist-inside-its-5-bets/primearticleshow/136570958.cms",
+          "url2": "",
+          "points": [
+            "On 1 December BIRAC signed agreements committing ₹485.20 crore to five companies, the first biotech deals under the government's ₹1 lakh crore RDI scheme. Four more firms hold term sheets worth ₹70.5 crore (PIB).",
+            "ET Prime notes only one of the five, 4baseCare's AI cancer platform, is in healthcare. The rest turn seaweed into fuel feedstock (Sea6 Energy, ₹171.2 crore), microbes into vitamins, methane into feed and distillery waste into insect protein.",
+            "It is not grant money: firms get long-term loans or equity, BIRAC funds at most half a project, and cash flows as milestones are met."
+          ],
+          "numbers": [
+            [
+              "₹485.20 cr",
+              "committed to five firms"
+            ],
+            [
+              "4 of 5",
+              "outside healthcare"
+            ]
+          ],
+          "why": "The state is behaving like an investor, asking whether customers will pay rather than only whether the science works. If these firms scale, feed, fuel and nutrition makers could buy Indian-made biological inputs instead of imports.",
+          "other": "Lab success often fails at factory scale: microbe yields, feedstock costs and purification can sink the economics. Public money picking winners also risks backing firms private investors chose to pass on.",
+          "also": [],
+          "image": "/figs/2026-12-09-2.jpg",
+          "imageAlt": "Chart, drawn to scale: BIRAC's first commitments in rupees crore: Sea6 Energy 171.2, Revelations Biotech 150, 4baseCare 100, String Bio 40, Arthro Biotech 24. Four of five bets are outside healthcare; ₹70.5 crore more in term sheets; BIRAC funds at most 50% of a project.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": true,
+          "freeUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345259",
+          "freeSrc": "PIB",
+          "themes": [
+            "India",
+            "Health & science"
+          ],
+          "emailHead": "The government turns biotech VC",
+          "emailTeaser": "Seaweed, methane and flies share ₹485 crore",
+          "cite": "BIRAC signed five definitive agreements on 1 December 2026 committing INR 485.20 crore under the RDI initiative, PIB said on 3 December 2026.",
+          "imageW": 1280,
+          "imageH": 2137
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Cybersecurity",
+          "tag": "",
+          "title": "AI encryption warnings set off a scramble in corporate America",
+          "url": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "After Anthropic disclosed an AI-found weakness in encryption on 30 November and the NSA warned on 2 December, US companies are rushing to check how exposed they are, the FT reports.",
+            "Advisers describe client calls until midnight and a push to map every encryption tool a firm uses, a 'cryptography bill of materials'. Officials and executives say current encryption has not been compromised.",
+            "The worry is timing. Dragos's Robert Lee says firms now have about a year for a switch to post-quantum cryptography they expected to take five, while an MIT cryptographer warns that rushed patches have already caused outages."
+          ],
+          "numbers": [],
+          "why": "Encryption sits under payments, logins and every app on a phone. A migration squeezed from years into months turns a technical chore into a budget fight in every boardroom, and banks expect a bill in the billions.",
+          "other": "As one Kroll adviser put it, the house is not on fire: nothing has been broken in practice, and a hurried fix that skips testing can do more damage than the threat it is meant to stop.",
+          "also": [],
+          "image": "/figs/2026-12-09-3.jpg",
+          "imageAlt": "Timeline: from Anthropic's 30 November disclosure and the NSA's 2 December warning to firms mapping their encryption now and a move to post-quantum cryptography next. Key figures: 1 year now versus 5 years planned.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Encryption panic reaches the boardroom",
+          "emailTeaser": "Firms may get one year for a five-year upgrade",
+          "imageW": 1280,
+          "imageH": 2111
+        },
+        {
+          "category": "Retirement money",
+          "tag": "",
+          "title": "AI debt and private equity edge into Americans' retirement savings",
+          "url": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
+          "url2": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
+          "points": [
+            "An FT investigation finds insurers and annuity providers funding AI chip and data-centre debt, such as Apollo's deal for chips leased to SpaceX, often helped by investment-grade grades in confidential ratings from smaller agencies.",
+            "Chicago Fed economists found such private ratings carry risk worth about three notches more than public ones; Apollo and Blackstone say AI is a small slice of their insurance books.",
+            "Separately, the Labor Department issued final rules on Tuesday that lower the legal risk for 401(k) plans adding private assets, short of the full safe harbour the industry wanted, the FT reports."
+          ],
+          "numbers": [
+            [
+              "~3",
+              "notches of extra risk in private ratings"
+            ]
+          ],
+          "why": "Two doors into ordinary savings showed up in one day's news: annuities that lend to the AI build-out, and 401(k)s that may now hold private funds. Both swap easy-to-read safety for higher yield, and savers rarely see what sits underneath.",
+          "other": "Insurers say AI is a small share of their books and much of the lending is senior and short-term. Private assets can lift returns for long-horizon savers, the rule still demands a careful process, and many plan sponsors are expected only to dip a toe in.",
+          "also": [],
+          "image": "/figs/2026-12-09-4.jpg",
+          "imageAlt": "One big line: 'Retirement money funds the AI boom'. FT's argument, paraphrased: savings are becoming a lender to AI and safety labels may flatter it. Through annuities: AI chip debt on private ratings about three notches riskier. Through 401(k)s: Labor Department rule lowers lawsuit risk for private assets.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Personal finance",
+            "AI"
+          ],
+          "emailHead": "Your pension's new AI lenders",
+          "emailTeaser": "Private ratings and private equity reach retirement money",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 2119
+        },
+        {
+          "category": "Credit markets",
+          "tag": "Opinion",
+          "title": "Oracle's bonds trade like junk despite an investment-grade rating",
+          "url": "https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
+          "url2": "",
+          "points": [
+            "FT Alphaville notes that the cost of insuring Oracle's debt against default rose past 400 basis points on Monday, wider than the average single-B junk bond, though Oracle is rated triple-B.",
+            "With about $125bn of index-eligible bonds, Oracle is the largest triple-B issuer in the US, so credit fund managers can't simply look away.",
+            "The column asks what would happen if rating agencies agreed with the market: Oracle would land as a giant in the much smaller junk market. It stresses Oracle is not close to a downgrade and sold new shares in November to protect its rating."
+          ],
+          "numbers": [],
+          "why": "Oracle is one of the biggest borrowers behind the AI data-centre build-out. Its bond prices are a running vote on whether that spending can be repaid, and a fall to junk would test a market that has struggled with huge fallen angels before.",
+          "other": "Rating agencies, not traders, decide the label, and Oracle has shown it will issue shares to keep its grade. Wide spreads may price fear of the AI cycle more than a real chance of default.",
+          "also": [],
+          "image": "/figs/2026-12-09-5.jpg",
+          "imageAlt": "Diagram: Oracle sits in the investment-grade pond but is priced like junk; if ratings followed prices it would be a giant in the smaller high-yield pool. Figures: CDS above 400 basis points, $125bn of index bonds.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "AI"
+          ],
+          "emailHead": "Oracle: rated good, priced junk",
+          "emailTeaser": "Insuring its debt costs more than a junk bond's",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 2145
+        },
+        {
+          "category": "Space",
+          "tag": "",
+          "title": "NASA's Roman telescope sends first images: 300 million stars in one",
+          "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+          "url2": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+          "points": [
+            "NASA released the first seven images from the Nancy Grace Roman Space Telescope on Monday, three months after launch. Its view is 100 times wider than Hubble's with a mirror the same size; what Roman does in a month would take Hubble a century, NASA says.",
+            "The set includes a billion-pixel Carina Nebula mosaic made in 9 hours, the Milky Way's crowded centre with 300 million stars, the whole Orion Nebula and a coronagraph test that blots out a bright star.",
+            "Routine science starts by early January, and all its data will be public."
+          ],
+          "numbers": [
+            [
+              "100x",
+              "Hubble's field of view"
+            ],
+            [
+              "20 PB",
+              "data over five years"
+            ],
+            [
+              "300m",
+              "stars in one image"
+            ]
+          ],
+          "why": "Roman is built to map dark matter and dark energy and to photograph planets around other stars. Because every observation goes public, discoveries can come from any lab or student with a fast connection, not only NASA's teams.",
+          "other": "First images are showcases picked to impress. Roman sees only near-infrared, so Hubble still does work it cannot, and at more than $4.3 billion the science payoff will take years to judge.",
+          "also": [],
+          "image": "/figs/2026-12-09-6.jpg",
+          "imageAlt": "Picture tiles of Roman's first images: Carina Nebula 1bn pixels in 9 hours, Milky Way centre 300m stars, Orion Nebula 10 hours, Large Magellanic Cloud 2.5 TB. Big figure: 100 times Hubble's field of view.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Ars Technica and Wired",
+          "pay": true,
+          "freeUrl": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+          "freeSrc": "Ars Technica",
+          "themes": [
+            "Health & science"
+          ],
+          "emailHead": "Roman's first look at the sky",
+          "emailTeaser": "A month of Roman would take Hubble a century",
+          "imageW": 1280,
+          "imageH": 2091
+        },
+        {
+          "category": "Youth jobs",
+          "tag": "Opinion",
+          "title": "Who killed the teen Saturday job? Sarah O'Connor on a UK puzzle",
+          "url": "https://www.ft.com/content/87ce7010-d126-48df-bd78-0b6156237396?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "In an FT column, Sarah O'Connor notes the share of UK 16- and 17-year-olds in full-time education who also work has fallen from above 40% in 2000 to about 17%. In polling for Alan Milburn's youth review, young people blamed the loss of part-time jobs.",
+            "She cites OECD evidence linking teenage part-time work to better later outcomes and lists suspects: competition from adults and migrants, self-checkouts, the minimum wage, safeguarding worries, a focus on grades and emptier high streets.",
+            "Far more Dutch teenagers work, helped by a much lower youth minimum wage. Her fix: revive high streets and make hiring teens cheap and easy."
+          ],
+          "numbers": [],
+          "why": "A first job teaches the habits employers say new recruits lack, and it is a problem beyond Britain: the US has also seen teen work decline over the long run.",
+          "other": "Cheaper teen labour means lower pay for young workers, and shifts at a till can cost study time. The Dutch link is a correlation; culture and safe cycling may matter as much as wages, as the column itself allows.",
+          "also": [],
+          "image": "/figs/2026-12-09-7.jpg",
+          "imageAlt": "Scene of a high-street shop with a teenager outside. Big figure: 17% of UK 16 and 17-year-olds in full-time education work, down from over 40% in 2000. Suspects: competition, self-checkouts, minimum wage. Dutch clue: lower youth minimum wage.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Jobs & careers"
+          ],
+          "emailHead": "The vanishing Saturday job",
+          "emailTeaser": "UK teen jobs fell from over 40% to 17%",
+          "imageW": 1280,
+          "imageH": 1851
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Warnings got louder.",
+    "b": "Rules stayed quiet.",
+    "line": "Bold bets race the clock, and old guardrails start to rock."
+  },
+  "cover": "/figs/2026-12-09-cover.jpg",
+  "coverAlt": "Microsoft wants AI brakes. India backs seaweed. Firms: 1 year. Debt ups stakes. Stars bloom, teen work fades.",
+  "stressIndex": {
+    "score": 53,
+    "band": "Severe",
+    "asOf": "2026-12-08"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25935.3496,
+        "asOf": "2026-12-08",
+        "prev": 25921.1992,
+        "week": 25893.25,
+        "spark": [
+          22753.1992,
+          22749.75,
+          22698.8496,
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7257.0801,
+        "asOf": "2026-12-08",
+        "prev": 7222.54,
+        "week": 7404.2002,
+        "spark": [
+          7722.6001,
+          7743.98,
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.004,
+        "asOf": "2026-12-08",
+        "prev": 5.004,
+        "week": 5.054,
+        "spark": [
+          4.993,
+          5.045,
+          4.989,
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 89.89,
+        "asOf": "2026-12-07",
+        "prev": 91.63,
+        "week": 95.66,
+        "spark": [
+          113.88,
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3784.8,
+        "asOf": "2026-12-07",
+        "prev": 3783.3,
+        "week": 3665.8,
+        "spark": [
+          4074.6001,
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.973,
+        "asOf": "2026-12-07",
+        "prev": 92.98,
+        "week": 92.988,
+        "spark": [
+          94.905,
+          94.7254,
+          94.7484,
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973
+        ]
+      }
+    ]
+  }
+}

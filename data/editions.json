@@ -1,5 +1,103 @@
 [
   {
+    "date": "2026-12-09",
+    "slice": "Microsoft wants AI brakes. India backs seaweed. Firms: 1 year. Debt ups stakes. Stars bloom, teen work fades.",
+    "artifact": "https://claude.ai/artifact/PBaMgaB3Wvvecb7gZL34F3",
+    "readingMinutes": 9,
+    "image": "/figs/2026-12-09-1.jpg",
+    "cover": "/figs/2026-12-09-cover.jpg",
+    "coverAlt": "Microsoft wants AI brakes. India backs seaweed. Firms: 1 year. Debt ups stakes. Stars bloom, teen work fades.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Microsoft president Brad Smith calls for AI safety laws in Congress",
+        "category": "AI regulation",
+        "tag": "",
+        "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+        "src": "Financial Times, Ars Technica and Microsoft",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "India's biotech fund bets ₹485 crore on seaweed, methane and insects",
+        "category": "Biotech",
+        "tag": "Explainer",
+        "url": "https://m.economictimes.com/prime/the-government-as-venture-capitalist-inside-its-5-bets/primearticleshow/136570958.cms",
+        "src": "The Economic Times",
+        "pay": true,
+        "themes": [
+          "India",
+          "Health & science"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "AI encryption warnings set off a scramble in corporate America",
+        "category": "Cybersecurity",
+        "tag": "",
+        "url": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "AI debt and private equity edge into Americans' retirement savings",
+        "category": "Retirement money",
+        "tag": "",
+        "url": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Personal finance",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Oracle's bonds trade like junk despite an investment-grade rating",
+        "category": "Credit markets",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "NASA's Roman telescope sends first images: 300 million stars in one",
+        "category": "Space",
+        "tag": "",
+        "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+        "src": "Ars Technica and Wired",
+        "pay": true,
+        "themes": [
+          "Health & science"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Who killed the teen Saturday job? Sarah O'Connor on a UK puzzle",
+        "category": "Youth jobs",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/87ce7010-d126-48df-bd78-0b6156237396?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Jobs & careers"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "slice": "Machines swing stocks. Musk's deal dies. Banks share a plug. Saylor bleeds $24bn. Less friction, more fiction!",
     "artifact": "https://claude.ai/artifact/1FEihDGFo51a8J6NG6AhBX",
