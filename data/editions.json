@@ -1,5 +1,81 @@
 [
   {
+    "date": "2026-12-10",
+    "slice": "World owes $372tn, AI borrows more. India turns $1 into $15.50. Diamonds dim. China builds. US homes freeze.",
+    "artifact": "https://claude.ai/artifact/63zmC67LYGNLbM3KEQpPTZ",
+    "readingMinutes": 6,
+    "image": "/figs/2026-12-10-1.jpg",
+    "cover": "/figs/2026-12-10-cover.jpg",
+    "coverAlt": "World owes $372tn, AI borrows more. India turns $1 into $15.50. Diamonds dim. China builds. US homes freeze.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Global debt hits record $372tn as Fitch warns of AI debt contagion",
+        "category": "Debt and AI",
+        "tag": "",
+        "url": "https://m.economictimes.com/markets/us-stocks/news/global-debt-hits-record-372-trillion-as-borrowing-costs-rise/articleshow/136585870.cms",
+        "src": "The Economic Times, Bloomberg and Fitch Ratings",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Markets"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "India beats China in stocks: $1 from 1992 is $15.50 vs $1.41",
+        "category": "Markets",
+        "tag": "Opinion",
+        "url": "https://www.bloomberg.com/opinion/articles/2026-12-08/why-india-keeps-beating-china-in-stocks",
+        "src": "Bloomberg",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "India"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "India's lab-grown diamond boom: cheaper stones, thinner moats",
+        "category": "Consumer startups",
+        "tag": "",
+        "url": "https://inc42.com/features/the-paradox-of-indias-lab-grown-diamond-boom/",
+        "src": "Inc42",
+        "pay": false,
+        "themes": [
+          "India",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "China shock 2.0 now hits Europe's most advanced industries",
+        "category": "Global trade",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Geopolitics",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "US existing home sales fall to 3.49mn pace, the lowest since 2010",
+        "category": "US housing",
+        "tag": "",
+        "url": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
+        "src": "Financial Times and The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Personal finance",
+          "Markets"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "slice": "Microsoft wants AI brakes. India backs seaweed. Firms: 1 year. Debt ups stakes. Stars bloom, teen work fades.",
     "artifact": "https://claude.ai/artifact/PBaMgaB3Wvvecb7gZL34F3",
