@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-10",
+  "slice": "World owes $372tn, AI borrows more. India turns $1 into $15.50. Diamonds dim. China builds. US homes freeze.",
+  "artifact": "https://claude.ai/artifact/63zmC67LYGNLbM3KEQpPTZ",
+  "readingMinutes": 6,
+  "callouts": [
+    {
+      "num": "$372tn",
+      "text": "Record global debt in the third quarter, up more than $6tn.",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/global-debt-hits-record-372-trillion-as-borrowing-costs-rise/articleshow/136585870.cms"
+    },
+    {
+      "num": "$15.50",
+      "text": "What $1 in Indian stocks from 1992 is worth today; in China, $1.41.",
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-08/why-india-keeps-beating-china-in-stocks"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Debt and AI",
+          "tag": "",
+          "title": "Global debt hits record $372tn as Fitch warns of AI debt contagion",
+          "url": "https://m.economictimes.com/markets/us-stocks/news/global-debt-hits-record-372-trillion-as-borrowing-costs-rise/articleshow/136585870.cms",
+          "url2": "https://www.bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+          "points": [
+            "Global debt rose by more than $6tn in the third quarter to a record $372tn, nearly 311% of world GDP, IIF data cited by Reuters show, as governments and AI firms competed for funds; the IIF expects AI financing to reach $1tn next year.",
+            "A Fitch report, covered by Bloomberg, says AI credit risk is contained for now, more like the dot-com era than 2008, with shareholders carrying most of it and banks well capitalised.",
+            "But off-balance-sheet guarantees from big tech hide true leverage, private credit spreads exposure to insurers and pensions, and in Fitch's scenario a 35% fall in US shares causes a recession."
+          ],
+          "numbers": [
+            [
+              "$372tn",
+              "record global debt"
+            ],
+            [
+              "$1tn",
+              "AI financing next year"
+            ]
+          ],
+          "why": "Debt taken on cheaply now rolls over at higher rates, and if AI borrowing sours, losses would travel through pension and insurance money and AI-heavy stock portfolios rather than through banks, which makes them harder to spot early.",
+          "other": "The global debt ratio rose only about two points in nine months, a crash is not Fitch's base case, and insurers report AI assets of only a few per cent. As long as hyperscalers keep paying, the guarantees are never called.",
+          "also": [
+            {
+              "title": "Fitch Ratings: AI Overbuild Credit Risk Contained, but Contagion Rising",
+              "url": "https://cdn.roxhillmedia.com/production/email/attachment/1880001_1890000/dfa8a921d7cdb29c64a815d8242c4e949d72a00e.pdf"
+            }
+          ],
+          "image": "/figs/2026-12-10-1.jpg",
+          "imageAlt": "Picture tiles: record global debt of $372tn, $1tn of AI financing expected next year, AI stocks at 35-50% of the S&P 500, and a 35% US share fall causing recession in Fitch's scenario. Fitch's verdict: contained for now, but hidden guarantees and private credit spread exposure.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times, Bloomberg and Fitch Ratings",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Markets"
+          ],
+          "emailHead": "Record debt, hidden AI risk",
+          "emailTeaser": "$372 trillion owed, and AI's share is harder to see",
+          "cite": "Global debt rose by more than $6 trillion in the third quarter of 2026 to a record $372 trillion, according to Institute of International Finance data.",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 2127
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Markets",
+          "tag": "Opinion",
+          "title": "India beats China in stocks: $1 from 1992 is $15.50 vs $1.41",
+          "url": "https://www.bloomberg.com/opinion/articles/2026-12-08/why-india-keeps-beating-china-in-stocks",
+          "url2": "",
+          "points": [
+            "A Bloomberg Opinion column notes that a dollar put into Chinese equities at the end of 1992 is now worth $1.41, against $15.50 in Indian stocks, and that India has led over 10, 20 and 25 years.",
+            "The columnist's explanation is policy: New Delhi mostly lets investors set prices, while Beijing treats the market as a state tool, curbing sales by big holders, slowing IPOs and sending state-backed buyers in.",
+            "India let prices reset when foreigners sold in late 2024; in November, as the tech rally faded, it beat China by its widest monthly margin since January 2024."
+          ],
+          "numbers": [
+            [
+              "$15.50",
+              "India, $1 from 1992"
+            ],
+            [
+              "$1.41",
+              "China, same dollar"
+            ]
+          ],
+          "why": "For savers in India and fund managers abroad, the column argues that restraint costs pain early but builds a market investors trust; with analysts raising Indian earnings estimates and cutting Chinese ones, the gap may widen into 2027.",
+          "other": "Long-run comparisons hinge on the start date, China's rescue rallies have rewarded nimble traders, and India intervenes too, through LIC buying and the Yes Bank rescue. A valuation lead also leaves less room if Indian earnings disappoint.",
+          "also": [],
+          "image": "/figs/2026-12-10-2.jpg",
+          "imageAlt": "Two sides graphic: India's $1 grew to $15.50, China's to $1.41 since end-1992. India lets investors set prices and let the 2024 sell-off run; China curbs big-holder sales, slows IPOs and uses state buying.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Bloomberg",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "India"
+          ],
+          "emailHead": "India's dollar outgrew China's",
+          "emailTeaser": "Why letting markets fall built trust",
+          "cite": "A dollar invested in Indian equities at the end of 1992 was worth $15.50 by December 2026, against $1.41 for Chinese equities, Bloomberg Opinion reported.",
+          "imageW": 1280,
+          "imageH": 1723
+        },
+        {
+          "category": "Consumer startups",
+          "tag": "",
+          "title": "India's lab-grown diamond boom: cheaper stones, thinner moats",
+          "url": "https://inc42.com/features/the-paradox-of-indias-lab-grown-diamond-boom/",
+          "url2": "",
+          "points": [
+            "Lab-grown diamonds, 70-80% cheaper than mined ones, have opened diamond jewellery to many more Indian buyers, but Inc42 reports that dozens of look-alike D2C brands now face rising customer acquisition costs and price wars that squeeze order values and margins.",
+            "Investors quoted say the moats lie in fast design, trust through certification, buyback and exchange, customer data, and careful spending on stores.",
+            "The offline race is on: GIVA raised ₹975 Cr to add 160 stores in FY27, Limelight runs over 100 stores and Aukera 40, while BlueStone invested ₹25 Cr in Ethera."
+          ],
+          "numbers": [
+            [
+              "70-80%",
+              "cheaper than mined diamonds"
+            ],
+            [
+              "₹975 Cr",
+              "GIVA's raise for 160 more stores"
+            ]
+          ],
+          "why": "Shoppers get bigger stones for less, but for founders and investors the category shows how fast a cost edge becomes a commodity; survival will turn on store-level economics and whether buyers trust a brand enough to pay above the cheapest offer.",
+          "other": "Falling prices need not be a trap: an investor quoted argues lab-grown jewellery can earn better margins than plain gold thanks to fast-moving stock, and legacy jewellers may hold back to protect mined-diamond sales. Most voices in the piece also have a stake in the category.",
+          "also": [],
+          "image": "/figs/2026-12-10-3.jpg",
+          "imageAlt": "One big line: selling diamonds cheap wins buyers, but when every brand is cheap price stops being a reason to choose. Moats: fast design, trust, customer data. Store race: GIVA raised ₹975 Cr for 160 stores in FY27, Limelight 100+ stores, Aukera 40, BlueStone ₹25 Cr in Ethera.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Inc42",
+          "pay": false,
+          "themes": [
+            "India",
+            "Markets"
+          ],
+          "emailHead": "Lab diamonds get cheap, brands sweat",
+          "emailTeaser": "Low prices win buyers, but they're no moat",
+          "imageW": 1280,
+          "imageH": 1865
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Global trade",
+          "tag": "Opinion",
+          "title": "China shock 2.0 now hits Europe's most advanced industries",
+          "url": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Martin Wolf argues that the second China shock differs from the first: it is landing on sophisticated sectors such as cars, machinery and chemicals, with Germany the most exposed.",
+            "China makes a little over a third of the world's manufactured goods, more than the next eight countries together, and weak demand at home plus a cheaper currency lifted its 2025 trade surplus to $1.2tn.",
+            "Drawing on Centre for European Reform research, he warns that Germany's new state spending could leak into Chinese imports, and concludes that western producers' dominance is over."
+          ],
+          "numbers": [],
+          "why": "Europe's response, whether tariffs, subsidies or deals, will shape prices and jobs well beyond Germany, and India, chasing the same manufacturing ambitions, meets the same competitor in third markets.",
+          "other": "Cheaper Chinese goods also cut costs for consumers and the energy transition, and Wolf concedes stronger demand inside China would shrink its surpluses. Defensive trade policy risks shielding laggards rather than pushing them to innovate.",
+          "also": [],
+          "image": "/figs/2026-12-10-4.jpg",
+          "imageAlt": "Diagram: weak Chinese demand and a cheaper currency push exports, the 2025 surplus reaches $1.2tn, exports now overlap rich economies' cars, machinery and chemicals, and Germany is most exposed. China makes over a third of world manufacturing output.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Geopolitics",
+            "Markets"
+          ],
+          "emailHead": "China's second shock hits Europe",
+          "emailTeaser": "Cars, machines, chemicals now in the line of fire",
+          "imageW": 1280,
+          "imageH": 1961
+        },
+        {
+          "category": "US housing",
+          "tag": "",
+          "title": "US existing home sales fall to 3.49mn pace, the lowest since 2010",
+          "url": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
+          "url2": "https://www.wsj.com/economy/housing/homes-sales-in-november-plunged-to-their-lowest-level-since-2010-0c3844a7",
+          "points": [
+            "Sales of previously owned US homes ran at an annual pace of 3.49mn in November, the weakest since July 2010 and worse than forecast, National Association of Realtors data show, the FT and WSJ report.",
+            "Both tie the slump to October, when mortgage rates hit a multiyear high; the WSJ says 2026 is likely the weakest year since 1995, and the median price slipped slightly from a year earlier.",
+            "Owners with cheap pandemic-era loans won't sell, and sellers who must now cut prices or cover buyers' closing costs, while the few buyers left face less competition."
+          ],
+          "numbers": [],
+          "why": "Frozen turnover reaches beyond estate agents: fewer moves mean less spending on furniture, renovation and new mortgages, and the Fed is caught between AI-fuelled spending and a housing market hurt by high rates.",
+          "other": "A frozen market is also a buyer's opening: with rivals gone, patient buyers are winning price cuts and help with costs. Any drop in rates could release pent-up listings quickly.",
+          "also": [],
+          "image": "/figs/2026-12-10-5.jpg",
+          "imageAlt": "Timeline: pending sales hit a record low in September, mortgage rates reach a multiyear high in October, November sales run at a 3.49mn pace, slowest since July 2010, and the Fed was expected to raise rates again.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times and The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Personal finance",
+            "Markets"
+          ],
+          "emailHead": "US home sales freeze up",
+          "emailTeaser": "High mortgage rates keep buyers and sellers home",
+          "imageW": 1280,
+          "imageH": 1957
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Debt can be tucked away.",
+    "b": "Its bill cannot.",
+    "line": "Record borrowing and off-book AI guarantees will be paid for somewhere, while India's long stock run shows markets reward letting prices, not planners, decide."
+  },
+  "cover": "/figs/2026-12-10-cover.jpg",
+  "coverAlt": "World owes $372tn, AI borrows more. India turns $1 into $15.50. Diamonds dim. China builds. US homes freeze.",
+  "stressIndex": {
+    "score": 50,
+    "band": "Severe",
+    "asOf": "2026-12-09"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25963.3496,
+        "asOf": "2026-12-09",
+        "prev": 25935.3496,
+        "week": 25670,
+        "spark": [
+          22749.75,
+          22698.8496,
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7258.0698,
+        "asOf": "2026-12-09",
+        "prev": 7257.0801,
+        "week": 7401.2598,
+        "spark": [
+          7743.98,
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.937,
+        "asOf": "2026-12-09",
+        "prev": 5.004,
+        "week": 5.076,
+        "spark": [
+          5.045,
+          4.989,
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 90.75,
+        "asOf": "2026-12-08",
+        "prev": 89.89,
+        "week": 94.79,
+        "spark": [
+          115.32,
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3797.1001,
+        "asOf": "2026-12-08",
+        "prev": 3784.8,
+        "week": 3627.7,
+        "spark": [
+          4051.6001,
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.7273,
+        "asOf": "2026-12-08",
+        "prev": 92.973,
+        "week": 92.2693,
+        "spark": [
+          94.7254,
+          94.7484,
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273
+        ]
+      }
+    ]
+  }
+}
