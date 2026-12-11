@@ -1,5 +1,92 @@
 [
   {
+    "date": "2026-12-11",
+    "slice": "Junk pays 18%. AI cranes freeze. Homes feel the Fed's squeeze. Pull one string and the whole world swings.",
+    "artifact": "https://claude.ai/artifact/9xeenEteKGU7C25fpYhixt",
+    "readingMinutes": 7,
+    "image": "/figs/2026-12-11-1.jpg",
+    "cover": "/figs/2026-12-11-cover.jpg",
+    "coverAlt": "Junk pays 18%. AI cranes freeze. Homes feel the Fed's squeeze. Pull one string and the whole world swings.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "AI data-centre financing strains as junk bond borrowing costs soar",
+        "category": "Credit and rates",
+        "tag": "",
+        "url": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b",
+        "src": "The Wall Street Journal and Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "AI"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "India's GCCs hit 2,500 centres and 3 million staff, Quess says",
+        "category": "Capability centres",
+        "tag": "",
+        "url": "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp",
+        "src": "YourStory",
+        "pay": false,
+        "themes": [
+          "India",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "India's AI push leans 81% on Nvidia as US chip rules tighten",
+        "category": "AI chips",
+        "tag": "",
+        "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/bt-big-story-indias-ai-ambition-has-an-nvidia-problem-and-trusted-partner-status-wont-fix-it-572464-2026-12-11",
+        "src": "Business Today",
+        "pay": false,
+        "themes": [
+          "India",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Fed hikes are crushing US home sales while AI spending shrugs",
+        "category": "US economy",
+        "tag": "",
+        "url": "https://www.reuters.com/commentary/reuters-open-interest/ai-is-forcing-fed-break-things-mike-dolan-2026-12-10/",
+        "src": "Reuters and Barron's",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Personal finance"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Cyber-panic over encryption echoes Y2K, and the fix will be costly",
+        "category": "Cyber security",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/9700dc68-31a9-4322-a28a-e6820caf1e76?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Critical chemicals are the next hidden supply risk after rare earths",
+        "category": "Supply chains",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/781fbd2c-836e-41c0-aad1-be78a4606ff0",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Geopolitics"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "slice": "World owes $372tn, AI borrows more. India turns $1 into $15.50. Diamonds dim. China builds. US homes freeze.",
     "artifact": "https://claude.ai/artifact/63zmC67LYGNLbM3KEQpPTZ",
