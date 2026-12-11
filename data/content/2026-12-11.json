@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-11",
+  "slice": "Junk pays 18%. AI cranes freeze. Homes feel the Fed's squeeze. Pull one string and the whole world swings.",
+  "artifact": "https://claude.ai/artifact/9xeenEteKGU7C25fpYhixt",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "64%",
+      "text": "Implied odds that CoreWeave defaults within five years, as priced by credit swaps.",
+      "url": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b"
+    },
+    {
+      "num": "81%",
+      "text": "Share of IndiaAI's empanelled GPUs supplied by Nvidia, one company behind India's AI push.",
+      "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/bt-big-story-indias-ai-ambition-has-an-nvidia-problem-and-trusted-partner-status-wont-fix-it-572464-2026-12-11"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Credit and rates",
+          "tag": "",
+          "title": "AI data-centre financing strains as junk bond borrowing costs soar",
+          "url": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b",
+          "url2": "https://www.ft.com/content/7c4c0457-8e05-4791-999a-05945d74eb46?syn-25a6b1a6=1",
+          "points": [
+            "The Wall Street Journal reports strain across the AI build-out: a West Virginia data-centre campus for Anthropic is ramping down while Nscale and Nvidia haggle over a loan guarantee, AI listings are slipping to 2027, and credit swaps imply a 64% chance CoreWeave defaults within five years.",
+            "OpenAI missed its fundraising goal and hyperscaler bond sales have nearly stopped; a Wellington manager says worry is spreading from the most indebted firms to stronger ones.",
+            "The Financial Times finds America's weakest borrowers paying the biggest premium since 2020, with triple C bond yields near 18.4%, as Fed hikes and heavy hyperscaler borrowing crowd them out."
+          ],
+          "numbers": [
+            [
+              "64%",
+              "implied CoreWeave default odds"
+            ],
+            [
+              "18.4%",
+              "triple C bond yield"
+            ]
+          ],
+          "why": "Cheap money paid for the AI boom. As the Fed tightens, lenders are sorting borrowers, and the most indebted, from triple C firms to leveraged AI clouds, feel it first. Anyone holding high-yield or AI-heavy funds may want to know what sits inside them.",
+          "other": "Strong growth keeps investment-grade spreads low, and CoreWeave has raised what it needs for customer commitments through 2027. Stress at the edges of credit is not yet stress at the core, and a quick Fed retreat could ease it.",
+          "also": [],
+          "image": "/figs/2026-12-11-1.jpg",
+          "imageAlt": "Diagram: Tighter money finds the weak spots. Four steps: the Fed raises rates again; Treasury yields climb; triple C bond yields near 18.4%; AI data-centre projects and IPOs stall. Big figure: 64% implied five-year default odds for CoreWeave.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal and Financial Times",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "AI"
+          ],
+          "emailHead": "Tighter money finds the weak spots",
+          "emailTeaser": "Junk yields near 18%, AI projects stall, IPOs slip",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 1917
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Capability centres",
+          "tag": "",
+          "title": "India's GCCs hit 2,500 centres and 3 million staff, Quess says",
+          "url": "https://yourstory.com/enterprise-story/2026/12/india-2500-gcc-employing-3-million-professionals-quess-corp",
+          "url2": "",
+          "points": [
+            "Quess Corp's India GCC Landscape 2026 report counts about 3 million people in 2,500 global capability centres; 124 opened in the past year, 91 of them firms' first in India, with Hyderabad (48) ahead of Bengaluru (35).",
+            "Banking and financial services leads with 755,000 staff, then tech and software with 701,000; finance and accounting (286,000) now outnumbers engineering (270,000).",
+            "Nearly half (46.7%) work outside tech and engineering, 461,000 have data and AI skills, and median experience is 8.9 years."
+          ],
+          "numbers": [
+            [
+              "3M",
+              "GCC professionals"
+            ],
+            [
+              "124",
+              "new centres in a year"
+            ]
+          ],
+          "why": "GCCs are moving from back office to running real parts of global firms. For Indian professionals the growth is in finance, planning and data roles, not only coding, and Hyderabad is now winning more new centres than Bengaluru.",
+          "other": "This is a staffing firm's count, and Quess sells workforce services to these centres. With 85.2% of staff having four or more years of experience, the boom may open fewer doors for freshers than the headline suggests.",
+          "also": [],
+          "image": "/figs/2026-12-11-2.jpg",
+          "imageAlt": "Bar chart: India's back offices grow up. GCC staff: banking and finance 755,000; tech and software 701,000; finance and accounting 286,000; engineering 270,000. Tiles: 124 new centres in a year, 48 in Hyderabad vs 35 in Bengaluru, 46.7% outside tech and engineering.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "YourStory",
+          "pay": false,
+          "themes": [
+            "India",
+            "Jobs & careers"
+          ],
+          "emailHead": "India's back offices grow up",
+          "emailTeaser": "3 million GCC staff; finance roles now beat engineering",
+          "imageW": 1280,
+          "imageH": 1755
+        },
+        {
+          "category": "AI chips",
+          "tag": "",
+          "title": "India's AI push leans 81% on Nvidia as US chip rules tighten",
+          "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/bt-big-story-indias-ai-ambition-has-an-nvidia-problem-and-trusted-partner-status-wont-fix-it-572464-2026-12-11",
+          "url2": "",
+          "points": [
+            "MeitY Secretary S. Krishnan says tighter US curbs on advanced AI chips will barely touch India, a trusted partner whose data centres are not covered. Indian AI executives and analysts are less sure.",
+            "Nvidia supplies about 81% of the GPUs empanelled under IndiaAI's compute programme, and big private data centres are being built around its Blackwell chips.",
+            "The fear is not a ban but creeping rules: licensing, end-user checks and a 19 November 2026 US rule on how US-tech compute is used in foreign data centres. Smaller startups would feel the cost and delay most."
+          ],
+          "numbers": [
+            [
+              "81%",
+              "IndiaAI GPUs from Nvidia"
+            ]
+          ],
+          "why": "India's AI plans need predictable, affordable compute, and most of it comes from one US company under one government's export rules. Spreading suppliers and building chip design at home takes years, so the dependence is likely to last.",
+          "other": "India is far better placed than countries Washington sees as threats, and the AI Diffusion Framework that would have limited it was scrapped in May 2025. Compliance paperwork is a cost, not a cutoff, and large players can absorb it.",
+          "also": [],
+          "image": "/figs/2026-12-11-3.jpg",
+          "imageAlt": "Timeline: India's AI runs on one supplier. May 2025, the AI Diffusion Framework is rescinded; 19 Nov 2026, a US rule targets foreign data-centre compute; now, MeitY says India won't be significantly hit; feared next, licensing and audits. Figure: 81% of IndiaAI GPUs are Nvidia's.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Business Today",
+          "pay": false,
+          "themes": [
+            "India",
+            "AI"
+          ],
+          "emailHead": "India's AI runs on one supplier",
+          "emailTeaser": "81% of IndiaAI GPUs are Nvidia's, and US rules are tightening",
+          "imageW": 1280,
+          "imageH": 1973
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "US economy",
+          "tag": "",
+          "title": "Fed hikes are crushing US home sales while AI spending shrugs",
+          "url": "https://www.reuters.com/commentary/reuters-open-interest/ai-is-forcing-fed-break-things-mike-dolan-2026-12-10/",
+          "url2": "https://www.barrons.com/articles/the-bond-market-is-on-the-brink-of-sending-a-scary-economic-signal-780dba5b",
+          "points": [
+            "Reuters columnist Mike Dolan says the Fed's renewed tightening, with its main rate back above 4%, is hitting housing hardest: existing home sales fell more than 6% in November to their slowest pace since July 2010, while AI data-centre building barely notices.",
+            "Apollo's Torsten Slok argues the Fed is fighting the wrong battle if AI is carrying growth; TS Lombard's Steven Blitz bets Fed Chair Kevin Warsh backs off if stocks fall more than 10%.",
+            "Barron's notes the 10-year Treasury yields only 0.15 point more than the 2-year, close to an inversion that has often come before recessions."
+          ],
+          "numbers": [
+            [
+              "-6%",
+              "Nov existing home sales"
+            ],
+            [
+              "7.21%",
+              "30-year mortgage rate"
+            ]
+          ],
+          "why": "Rate hikes reach families through mortgages long before they reach AI budgets. If the Fed's tool misses the engine of growth, households carry the cost of inflation control that AI spenders largely skip.",
+          "other": "Cooler housing is the Fed doing its job on affordability, and many 2027 outlooks expect inflation to ease anyway. Dolan also notes that similar claims a year ago, that the Fed had broken jobs and AI would sink inflation, did not play out.",
+          "also": [],
+          "image": "/figs/2026-12-11-4.jpg",
+          "imageAlt": "Bar chart: Homes pay, AI doesn't. US 30-year mortgage rate: 30-year average 5%, now 7.21%, October high 7.4%. Tiles: existing home sales down 6% in November, down nearly 15% from a year earlier, slowest pace since July 2010.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Reuters and Barron's",
+          "pay": true,
+          "freeUrl": "https://www.livemint.com/market/bonds/the-bond-market-is-on-the-brink-of-sending-a-scary-economic-signal-11796952754253.html",
+          "freeSrc": "Mint",
+          "themes": [
+            "Markets",
+            "Personal finance"
+          ],
+          "emailHead": "Homes pay, AI doesn't",
+          "emailTeaser": "Home sales hit a 2010 low as AI building rolls on",
+          "imageW": 1280,
+          "imageH": 1577
+        },
+        {
+          "category": "Cyber security",
+          "tag": "Opinion",
+          "title": "Cyber-panic over encryption echoes Y2K, and the fix will be costly",
+          "url": "https://www.ft.com/content/9700dc68-31a9-4322-a28a-e6820caf1e76?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Richard Waters argues the latest scare, set off by outages, encryption warnings and an NSA call for new standards after AI models showed signs of one day cracking today's codes, follows a familiar cycle of alarm, finger-pointing and moving on, with critics calling it hype from vendors and AI labs.",
+            "He likens the move to new cryptography to Y2K, which cost more than $300bn to head off, and notes Anthropic and OpenAI brought forward moving their own systems.",
+            "The bill will be messy: patching or replacing much of today's software and building faster, automated defences. Microsoft once took ten years to replace one Windows algorithm."
+          ],
+          "numbers": [],
+          "why": "If AI makes code-breaking cheaper, the cost lands on every company running old software. Security budgets and the disruption from rushed upgrades are likely to rise together, as the recent botched-upgrade outages hint.",
+          "other": "Y2K's success left people doubting the danger was ever real, and Waters himself says alarm can sap the will to act. If the threat stays years away, firms may rationally wait for standards to settle.",
+          "also": [],
+          "image": "/figs/2026-12-11-5.jpg",
+          "imageAlt": "Two sides: Y2K, but for encryption. The alarm: AI may one day crack today's codes, the NSA urges new standards, software must be patched. The doubt: scares recur, critics see hype, alarm saps will. Big figure: Y2K cost more than $300bn to head off.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Y2K, but for encryption",
+          "emailTeaser": "Swapping codes AI may crack could rival Y2K's $300bn bill",
+          "imageW": 1280,
+          "imageH": 1741
+        },
+        {
+          "category": "Supply chains",
+          "tag": "Opinion",
+          "title": "Critical chemicals are the next hidden supply risk after rare earths",
+          "url": "https://www.ft.com/content/781fbd2c-836e-41c0-aad1-be78a4606ff0",
+          "url2": "",
+          "points": [
+            "JPMorgan's Grant Harris says chemicals vanish inside finished goods, so dependence is hard to see: one chip needs hundreds of process chemicals, China controls most key inputs for drugs such as amoxicillin, and trade and production data are too coarse to show chokepoints.",
+            "China produces more than a third of the world's chemical output against about 13.5% for the US, and leads in discovering new substances.",
+            "He wants a resilience taxonomy and a living list of critical chemicals, so firms, investors and governments know where to act, rather than subsidies for everything."
+          ],
+          "numbers": [],
+          "why": "Rare earths showed how a processing lead turns into leverage. Chips, medicines, farming, energy and artillery all rest on chemical inputs few buyers can name, so one export licence could reprice whole industries.",
+          "other": "The US still has cheap feedstock and strong speciality chemistry, and not every import is a security risk. A broad critical list could also invite the lobbying and blanket subsidies the author warns against.",
+          "also": [],
+          "image": "/figs/2026-12-11-6.jpg",
+          "imageAlt": "Diagram: The next rare earths: chemicals. Layers from starting materials to process chemicals to strategic goods such as chips, medicines and artillery, with a data blind spot in between. Big figure: China makes more than a third of global chemical output, against about 13.5% for the US.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Geopolitics"
+          ],
+          "emailHead": "The next rare earths: chemicals",
+          "emailTeaser": "China makes over a third of the world's chemicals",
+          "imageW": 1280,
+          "imageH": 1867
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Money got choosy.",
+    "b": "Hidden links got exposed.",
+    "line": "Tighter money is squeezing households and the most indebted AI builders, while chips, encryption and chemicals show how much risk hides in plain sight; India's GCCs keep hiring."
+  },
+  "cover": "/figs/2026-12-11-cover.jpg",
+  "coverAlt": "Junk pays 18%. AI cranes freeze. Homes feel the Fed's squeeze. Pull one string and the whole world swings.",
+  "stressIndex": {
+    "score": 57,
+    "band": "Severe",
+    "asOf": "2026-12-10"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25719.4492,
+        "asOf": "2026-12-10",
+        "prev": 25963.3496,
+        "week": 25648.5,
+        "spark": [
+          22698.8496,
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7046.5698,
+        "asOf": "2026-12-10",
+        "prev": 7258.0698,
+        "week": 7405.98,
+        "spark": [
+          7720.3901,
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.929,
+        "asOf": "2026-12-10",
+        "prev": 4.937,
+        "week": 5.076,
+        "spark": [
+          4.989,
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 89.7,
+        "asOf": "2026-12-09",
+        "prev": 90.75,
+        "week": 95.33,
+        "spark": [
+          114.88,
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3801.8,
+        "asOf": "2026-12-09",
+        "prev": 3797.1001,
+        "week": 3679.5,
+        "spark": [
+          4031.3999,
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.5423,
+        "asOf": "2026-12-09",
+        "prev": 92.7273,
+        "week": 92.5252,
+        "spark": [
+          94.7484,
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423
+        ]
+      }
+    ]
+  }
+}
