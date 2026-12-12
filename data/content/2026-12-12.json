@@ -1,0 +1,518 @@
+{
+  "date": "2026-12-12",
+  "slice": "Banks get brakes. 18 quantum checks, trash fuels. 2027 frets, labs play gods, states hoard. Morals, on sale.",
+  "artifact": "https://claude.ai/artifact/NfoLm66KHCaPXj372p2uPV",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "$167bn",
+      "text": "OpenAI Foundation assets at end-2025, as AI labs take on jobs once done by governments.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/how-ai-labs-are-amassing-power-once-held-by-governments"
+    },
+    {
+      "num": "37%",
+      "text": "more likely to misbehave: financial advisers who gained co-workers with misconduct records.",
+      "url": "https://www.wsj.com/opinion/the-economics-of-moral-outrage-38255141"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Banking regulation",
+          "tag": "",
+          "title": "RBI's final AI model risk rules require kill switches at banks",
+          "url": "https://m.economictimes.com/industry/banking/finance/banking/rbis-new-ai-rules-inside-indias-counter-to-rogue-agents-in-banks-reserve-bank-kill-artificial-intelligence-kill-switch/articleshow/136609425.cms",
+          "url2": "",
+          "points": [
+            "The RBI's final model risk guidance, issued on 3 December, makes banks, NBFCs and other regulated lenders answer for every model they run, including AI supplied by outside tech firms.",
+            "Boards must approve a model-risk policy, models are graded by complexity, automation and customer impact, and each needs independent validation; high-risk and generative AI systems need senior management sign-off.",
+            "AI that acts on its own needs limits, human override and kill switches. Customers must be told when they are dealing with AI and can ask for a person."
+          ],
+          "numbers": [
+            [
+              "Dec 3",
+              "final guidance issued"
+            ],
+            [
+              "Apr 2027",
+              "ECL rules add model checks"
+            ]
+          ],
+          "why": "Indian lenders are pushing AI into credit and service. Putting the blame for a vendor's faulty model on the bank should slow careless rollouts and gives borrowers a human to appeal to.",
+          "other": "Rules on paper are the easy part. Smaller cooperative banks may lack people who understand both risk and AI, so enforcement could be weakest where customers are most exposed.",
+          "also": [],
+          "image": "/figs/2026-12-12-1.jpg",
+          "imageAlt": "Picture tiles: RBI hands banks an AI off switch. Four safeguards in the final rules issued 3 December: banks own the risk of every model, boards sign off and models are independently validated, customers are told about AI and can ask for a human, and autonomous AI needs a kill switch.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": false,
+          "themes": [
+            "AI",
+            "Banking"
+          ],
+          "emailHead": "RBI hands banks an AI off switch",
+          "emailTeaser": "Kill switches, human help, and blame that can't be outsourced.",
+          "cite": "The Reserve Bank of India issued its final model risk management guidance on 3 December 2026, covering AI models supplied by outside technology companies.",
+          "imageW": 1280,
+          "imageH": 1941
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Cybersecurity",
+          "tag": "",
+          "title": "Niti Aayog unveils a quantum risk score for banks and insurers",
+          "url": "https://m.economictimes.com/industry/banking/finance/banking/help-at-hand-for-banks-insurers-to-prepare-early-for-attack-framework-to-assess-quantum-risks-unveiled/articleshow/136665415.cms",
+          "url2": "",
+          "points": [
+            "Niti Aayog's Quantum Risk Assessment Framework gives banks, insurers and other financial firms a standard way to rank which systems future quantum-powered attacks could break, ahead of a shift to post-quantum cryptography.",
+            "It has two tiers: QRA-S scores applications on 18 parameters from 0 to 100, while QRA-C gives larger, diversified groups a fuller review and a migration path.",
+            "Niti Aayog will nudge RBI, SEBI and TRAI to make their regulated firms use it. The launch came days after speculation that an AI lab had cracked RSA-2048 encryption."
+          ],
+          "numbers": [
+            [
+              "18",
+              "parameters in QRA-S"
+            ],
+            [
+              "0 to 100",
+              "quantum risk score"
+            ]
+          ],
+          "why": "Encrypted data stolen today could be read once quantum machines mature. A shared score lets regulators see which institutions are furthest behind before the threat is real.",
+          "other": "A score is only as useful as the action it forces. Without deadlines, this could become one more self-assessment filed and forgotten, and the RSA-2048 claim is still speculation.",
+          "also": [],
+          "image": "/figs/2026-12-12-2.jpg",
+          "imageAlt": "Diagram: a quantum health check for banks. Systems go through Tier 1 QRA-S (18 parameters, score 0 to 100), then Tier 2 QRA-C for large groups, ending in ranked weak spots and a path to post-quantum cryptography.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": false,
+          "themes": [
+            "Banking",
+            "India"
+          ],
+          "emailHead": "A quantum health check for banks",
+          "emailTeaser": "18 parameters, one risk score from 0 to 100.",
+          "imageW": 1280,
+          "imageH": 1943
+        },
+        {
+          "category": "Climate tech",
+          "tag": "",
+          "title": "BITS Pilani graduates' start-up turns landfill plastic into fuel",
+          "url": "https://m.economictimes.com/small-biz/sustainability/how-a-landfill-stench-sparked-an-idea-to-turn-plastic-waste-into-industrial-fuel/articleshow/136645029.cms",
+          "url2": "",
+          "points": [
+            "The smell from Hyderabad's Jawaharnagar landfill, a waste mound taller than Golconda fort, set BITS Pilani students Mihir Tomar and Shashwat Sharma on the path to CarbonM FuelMax Technology, incorporated in August 2025.",
+            "The deep-tech start-up is building ways to turn hard-to-recycle plastic, such as multilayer packaging and mixed plastics that recyclers have little use for, into industrial fuels and chemicals.",
+            "Sharma says the idea is to treat plastic as an untapped carbon resource and make industrial decarbonisation pay."
+          ],
+          "numbers": [],
+          "why": "Multilayer packets are the plastic India's recycling chain can't profit from, which is why they pile up in landfills. A process that earns money from them targets the hardest part of the waste problem.",
+          "other": "Fuel made from plastic still releases fossil carbon when burned, so is it decarbonisation or a slower route to the same emissions? The firm is barely a year old, and its costs at scale are untested.",
+          "also": [],
+          "image": "/figs/2026-12-12-3.jpg",
+          "imageAlt": "Scene: from landfill stink to fuel. A landfill mound beside a smaller fort, with plastic turned into a fuel drum. CarbonM was incorporated in August 2025 by Mihir Tomar and Shashwat Sharma to turn multilayer and mixed plastics into industrial fuels and chemicals.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": false,
+          "themes": [
+            "India"
+          ],
+          "emailHead": "From landfill stink to fuel",
+          "emailTeaser": "Two graduates bet on the plastic nobody wants.",
+          "imageW": 1280,
+          "imageH": 1851
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "AI safety",
+          "tag": "Opinion",
+          "title": "Peggy Noonan: AI's 'Three Mile Island' could come in 2027",
+          "url": "https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23",
+          "url2": "",
+          "points": [
+            "Noonan argues that warnings from people close to AI turned concrete this week: Microsoft's president spoke of a possible catastrophe, Jaan Tallinn of extinction, and Stuart Russell said 2027 could bring systems that threaten human control.",
+            "She cites investor Leopold Aschenbrenner's view that only a very large accident, an \"AI Three Mile Island\", would jolt Washington into action.",
+            "Her ask: Congress, the one body she thinks can still help, should move now to stop or slow the frontier labs rather than wait for January."
+          ],
+          "numbers": [],
+          "why": "When a mainstream conservative columnist sides with lab insiders and Bernie Sanders on AI brakes, safety stops being a niche tech debate and becomes a voting issue for both parties.",
+          "other": "Dated doom forecasts can't be tested until the date passes. Slowing only American labs could hand ground to rivals, and rules written in a panic may miss the real risks.",
+          "also": [],
+          "image": "/figs/2026-12-12-4.jpg",
+          "imageAlt": "One big line: Noonan says brace for AI's meltdown. Her argument, paraphrased: Congress should slow the frontier labs before the first big accident. She cites Microsoft's president, Jaan Tallinn, Stuart Russell and Leopold Aschenbrenner; Russell says 2027 could bring systems that threaten human control.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Noonan: brace for AI's meltdown",
+          "emailTeaser": "Insiders now put a date on the danger: 2027.",
+          "imageW": 1280,
+          "imageH": 2097
+        },
+        {
+          "category": "AI and power",
+          "tag": "Opinion",
+          "title": "Gordon LaForge: AI labs are taking on the work of governments",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/how-ai-labs-are-amassing-power-once-held-by-governments",
+          "url2": "",
+          "points": [
+            "Gordon LaForge of New America argues OpenAI, Anthropic and Google DeepMind are hiring ex-diplomats, Pentagon officials and scholars, and taking on roles once held by governments, think tanks and universities.",
+            "He points to economic advisory councils, OpenAI for Countries, public benefit funds and huge research grants; the OpenAI Foundation reported $167 billion in assets at the end of 2025.",
+            "He likens the labs to the medieval church, whose control of literacy brought political power: they answer to investors, not voters, while US government capacity shrinks."
+          ],
+          "numbers": [],
+          "why": "When the builders of AI also fund the research on it and draft society's response, the public loses an independent referee just as the technology starts reshaping jobs and security.",
+          "other": "LaForge himself grants the labs have been unusually public-spirited and keep asking for regulation. The fix may be rebuilding state capacity rather than curbing the labs.",
+          "also": [],
+          "image": "/figs/2026-12-12-5.jpg",
+          "imageAlt": "Timeline: AI labs are the new clerics. From Xerox PARC and Bell Labs in the 1970s, to Google's Ideas think tank in 2010, to platform policy teams, to AI labs now running economic councils, country programmes and research funds; next, power may drift to the labs. OpenAI Foundation assets $167bn; Anthropic research fund $200m.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Bloomberg",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "AI labs are the new clerics",
+          "emailTeaser": "Think tanks, welfare funds, diplomacy: the labs do it all.",
+          "imageW": 1280,
+          "imageH": 2307
+        },
+        {
+          "category": "Economy",
+          "tag": "Opinion",
+          "title": "Bloomberg: resilience is replacing efficiency, and someone must pay",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/how-to-be-resilient-and-prepare-for-ai-war-and-high-energy-prices",
+          "url2": "",
+          "points": [
+            "War, cyberattacks, energy shortages, extreme weather and the scramble to harden software against AI are ending four decades in which governments, boards and investors put efficiency first.",
+            "Resilience means stockpiles, duplicate supply chains and backup systems, and with little private incentive to pay, states are stepping in; Britons are being advised to keep three days of essential supplies.",
+            "The piece expects more inflation and costlier borrowing, gains for infrastructure and defence suppliers, and losses for asset-light firms with long supply chains through China."
+          ],
+          "numbers": [],
+          "why": "For decades markets rewarded companies for cutting slack. If spare capacity becomes the priority, valuations, inflation and where capital may flow could all reset.",
+          "other": "Resilience can easily become cover for protectionism, and each country's safety step makes rivals feel less safe, eroding gains from trade that kept prices low.",
+          "also": [],
+          "image": "/figs/2026-12-12-6.jpg",
+          "imageAlt": "Diagram: the price of resilience. Old rule, efficiency first; shocks from rare earths, Hormuz, cyberattacks and low rivers; new rule, resilience with stockpiles and backup systems; the bill, likely higher inflation and borrowing costs. The Trump administration holds direct stakes in at least 49 companies.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Bloomberg",
+          "pay": true,
+          "themes": [
+            "Geopolitics",
+            "Markets"
+          ],
+          "emailHead": "The price of resilience",
+          "emailTeaser": "Spare capacity is back, and so is the bill.",
+          "imageW": 1280,
+          "imageH": 1941
+        },
+        {
+          "category": "Behavioural economics",
+          "tag": "Opinion",
+          "title": "Roland Fryer: self-interest shapes our moral outrage",
+          "url": "https://www.wsj.com/opinion/the-economics-of-moral-outrage-38255141",
+          "url2": "",
+          "points": [
+            "Harvard economist Roland Fryer uses the split reactions to Nvidia's board bringing back Jensen Huang to ask whether our moral verdicts follow principle or private interest.",
+            "Drawing on a model by Bénabou, Falk and Tirole, he argues people build moral excuses for outcomes they already want, and shared excuses spread through groups, making lapses easier for everyone.",
+            "He cites evidence that misconduct is contagious: financial advisers who gained co-workers with misconduct records were 37% more likely to misbehave themselves."
+          ],
+          "numbers": [],
+          "why": "If outrage tracks usefulness, boards, voters and investors will keep forgiving stars who make them money, and each accepted excuse lowers the bar for the next scandal.",
+          "other": "Changing a verdict when the evidence or the stakes differ is not always hypocrisy. Weighing the cost of punishment against the harm done can be a fair judgment, not a rationalisation.",
+          "also": [],
+          "image": "/figs/2026-12-12-7.jpg",
+          "imageAlt": "Two sides: is your outrage for sale? The ideal (right is right even when it costs us, judge the conduct) against the evidence (we excuse people who make us money, excuses spread, misconduct spreads among peers). Advisers were 37% more likely to misbehave after gaining tainted co-workers.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Markets"
+          ],
+          "emailHead": "Is your outrage for sale?",
+          "emailTeaser": "Why we forgive the people who make us money.",
+          "imageW": 1280,
+          "imageH": 1851
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Machines can be unplugged.",
+    "b": "Excuses cannot.",
+    "line": "A regulator can make a bank pull the plug on rogue software; no rule stops us from talking ourselves out of judging the people we need."
+  },
+  "cover": "/figs/2026-12-12-cover.jpg",
+  "coverAlt": "Banks get brakes. 18 quantum checks, trash fuels. 2027 frets, labs play gods, states hoard. Morals, on sale.",
+  "stressIndex": {
+    "score": 54,
+    "band": "Severe",
+    "asOf": "2026-12-11"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25921.8008,
+        "asOf": "2026-12-11",
+        "prev": 25719.4492,
+        "week": 25698.9004,
+        "spark": [
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7066.1699,
+        "asOf": "2026-12-11",
+        "prev": 7046.5698,
+        "week": 7297.0698,
+        "spark": [
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.883,
+        "asOf": "2026-12-11",
+        "prev": 4.929,
+        "week": 5.022,
+        "spark": [
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 90.18,
+        "asOf": "2026-12-10",
+        "prev": 89.7,
+        "week": 92.94,
+        "spark": [
+          117.64,
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3745.8,
+        "asOf": "2026-12-10",
+        "prev": 3801.8,
+        "week": 3770.8999,
+        "spark": [
+          3898.8999,
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.4976,
+        "asOf": "2026-12-10",
+        "prev": 92.5423,
+        "week": 92.9859,
+        "spark": [
+          94.5154,
+          94.4589,
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976
+        ]
+      }
+    ]
+  }
+}
