@@ -74,6 +74,13 @@
 .meterLabels small { display: block; font-weight: 500; font-size: 12px; }
 .interp { font-size: 16px; line-height: 1.45; color: var(--si-ink); margin: 10px 0 0; font-weight: 600; }
 .alert { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+.alertBanner { margin: 0 0 12px; background: var(--si-warn-bg); color: var(--si-warn); border-left: 5px solid var(--si-band-orange); border-radius: 10px; padding: 9px 12px; }
+.alertSevere { background: var(--si-bad-bg); color: var(--si-bad); border-left-color: var(--si-red); }
+.alertHead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+.alertHead b { font-size: 16px; font-weight: 800; }
+.alertTag { font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; }
+.alertWhen { font-size: 13px; font-weight: 600; }
+.alertBanner p { margin: 3px 0 0; font-size: 13.5px; line-height: 1.45; font-weight: 500; }
 
 .hookCol { display: flex; flex-direction: column; gap: 12px; }
 .hookCol > :last-child { flex: 1; }
