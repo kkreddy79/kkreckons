@@ -1,5 +1,104 @@
 [
   {
+    "date": "2026-12-12",
+    "slice": "Banks get brakes. 18 quantum checks, trash fuels. 2027 frets, labs play gods, states hoard. Morals, on sale.",
+    "artifact": "https://claude.ai/artifact/NfoLm66KHCaPXj372p2uPV",
+    "readingMinutes": 7,
+    "image": "/figs/2026-12-12-1.jpg",
+    "cover": "/figs/2026-12-12-cover.jpg",
+    "coverAlt": "Banks get brakes. 18 quantum checks, trash fuels. 2027 frets, labs play gods, states hoard. Morals, on sale.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "RBI's final AI model risk rules require kill switches at banks",
+        "category": "Banking regulation",
+        "tag": "",
+        "url": "https://m.economictimes.com/industry/banking/finance/banking/rbis-new-ai-rules-inside-indias-counter-to-rogue-agents-in-banks-reserve-bank-kill-artificial-intelligence-kill-switch/articleshow/136609425.cms",
+        "src": "The Economic Times",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Banking"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Niti Aayog unveils a quantum risk score for banks and insurers",
+        "category": "Cybersecurity",
+        "tag": "",
+        "url": "https://m.economictimes.com/industry/banking/finance/banking/help-at-hand-for-banks-insurers-to-prepare-early-for-attack-framework-to-assess-quantum-risks-unveiled/articleshow/136665415.cms",
+        "src": "The Economic Times",
+        "pay": false,
+        "themes": [
+          "Banking",
+          "India"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "BITS Pilani graduates' start-up turns landfill plastic into fuel",
+        "category": "Climate tech",
+        "tag": "",
+        "url": "https://m.economictimes.com/small-biz/sustainability/how-a-landfill-stench-sparked-an-idea-to-turn-plastic-waste-into-industrial-fuel/articleshow/136645029.cms",
+        "src": "The Economic Times",
+        "pay": false,
+        "themes": [
+          "India"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Peggy Noonan: AI's 'Three Mile Island' could come in 2027",
+        "category": "AI safety",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/opinion/ais-three-mile-island-is-coming-in-2027-4e352d23",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Gordon LaForge: AI labs are taking on the work of governments",
+        "category": "AI and power",
+        "tag": "Opinion",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/how-ai-labs-are-amassing-power-once-held-by-governments",
+        "src": "Bloomberg",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Bloomberg: resilience is replacing efficiency, and someone must pay",
+        "category": "Economy",
+        "tag": "Opinion",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/how-to-be-resilient-and-prepare-for-ai-war-and-high-energy-prices",
+        "src": "Bloomberg",
+        "pay": true,
+        "themes": [
+          "Geopolitics",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Roland Fryer: self-interest shapes our moral outrage",
+        "category": "Behavioural economics",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/opinion/the-economics-of-moral-outrage-38255141",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Markets"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "slice": "Junk pays 18%. AI cranes freeze. Homes feel the Fed's squeeze. Pull one string and the whole world swings.",
     "artifact": "https://claude.ai/artifact/9xeenEteKGU7C25fpYhixt",
