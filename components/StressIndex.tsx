@@ -77,6 +77,14 @@ const VERDICT: Record<AlertEp["verdict"], string> = { early: "Early warning", co
 
 // Formal alert names. L1 is "Stress Watch" so it is not confused with the "Elevated" stress band.
 const ALERTS: Record<string, string> = { L1: "Stress Watch", L2: "Financing Strain", L3: "Broad Correction", L4: "Systemic Dislocation" };
+// What each alert means, for the banner beside the score (same rules as "Exact rules, thresholds and data sources").
+const ALERT_RULE: Record<string, string> = {
+  L1: "The index has been 50 or above for 5 straight trading days.",
+  L2: "The index is 60 or above with private-credit or CCC stress, for 5 straight trading days.",
+  L3: "The index is 70 or above with semiconductors and the AI ETF deep in drawdown, for 5 straight trading days.",
+  L4: "The index is 75 or above, the Nasdaq-100 is down 25% and credit stress is severe, for 5 straight trading days.",
+};
+const ALERT_KIND: Record<string, string> = { L1: "an early warning", L2: "an early warning", L3: "confirms damage already under way", L4: "confirms damage already under way" };
 const PILLAR: Record<string, string> = { Equity: "AI equities", Financing: "AI financing", Credit: "Credit markets" };
 const PILLAR_KEYS = ["Equity", "Financing", "Credit"] as const;
 const SHORT: Record<string, string> = {
@@ -673,6 +681,22 @@ function Report({ d, bt, marks = [], watch = [], drawdowns = null }: { d: Data; 
               )}
             </span>
           </div>
+          {[...d.levels].reverse().filter((l) => l.active || l.paused).map((l) => {
+            const i = l.streakStart ? d.history.findIndex((r) => r.date === l.streakStart) : -1;
+            const confirmed = i >= 0 ? d.history[i + 4]?.date ?? null : null;
+            const day = i >= 0 ? d.history.length - i : null;
+            const severe = l.level === "L3" || l.level === "L4";
+            return (
+              <div key={l.level} className={`${s.alertBanner} ${severe ? s.alertSevere : ""}`} role="status">
+                <div className={s.alertHead}>
+                  <span className={s.alertTag}>{l.paused && !l.active ? "Alert paused" : "Formal alert"}</span>
+                  <b>{l.level} {ALERTS[l.level]}</b>
+                  <span className={s.alertWhen}>{l.paused && !l.active ? "recovery mode" : l.streakStart ? `since ${longDate(l.streakStart)}${confirmed ? `, confirmed ${longDate(confirmed)}` : ""}${day ? ` · day ${day}` : ""}` : "active"}</span>
+                </div>
+                <p>{ALERT_RULE[l.level]} This is {ALERT_KIND[l.level]}, not a forecast of a crash.</p>
+              </div>
+            );
+          })}
           {stale.length > 0 && (
             <p className={s.staleWarn}>⚠ {stale.length} input{stale.length > 1 ? "s are" : " is"} stale ({pct(staleW)} of the index weight): the score includes carried-forward data.{staleW > LIMITED ? " Above 25% stale, no stress band is shown." : ""}</p>
           )}
@@ -779,7 +803,7 @@ function Report({ d, bt, marks = [], watch = [], drawdowns = null }: { d: Data; 
           <WeeklyChart Wk={d.weekly} />
           <div className={s.label} style={{ marginTop: 16 }}>Formal alerts</div>
           <ul className={s.levelList}>
-            {d.levels.map((l) => <li key={l.level}><b>{l.level} {ALERTS[l.level]}</b><span>{l.active ? "Active now" : l.paused ? "Paused: recovery mode" : l.firstDate ? `First confirmed ${longDate(l.firstDate)}` : "Not triggered"}</span></li>)}
+            {d.levels.map((l) => <li key={l.level}><b>{l.level} {ALERTS[l.level]}</b><span>{l.active ? (l.streakStart ? `Active since ${longDate(l.streakStart)}` : "Active now") : l.paused ? "Paused: recovery mode" : l.firstDate ? `First confirmed ${longDate(l.firstDate)}` : "Not triggered"}</span></li>)}
           </ul>
           <p className={s.small}>Each alert needs the index and specific gauges to stay high for 5 trading days in a row. The four alerts are independent tripwires, not a staircase: Systemic Dislocation can fire before Broad Correction, and Financing Strain can be skipped. Stress Watch and Financing Strain are the early warnings; the other two confirm damage already under way.</p>
         </div>
