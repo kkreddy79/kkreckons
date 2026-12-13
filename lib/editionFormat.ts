@@ -155,6 +155,7 @@ const PUBLISHERS: Record<string, string> = {
   "wolfstreet.com": "Wolf Street",
   "reuters.com": "Reuters",
   "thehindu.com": "The Hindu",
+  "firstpost.com": "Firstpost",
   "investmentnews.com": "InvestmentNews",
   "nature.com": "Nature",
   "apnews.com": "AP News",

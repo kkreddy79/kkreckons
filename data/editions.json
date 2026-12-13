@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-13",
+    "slice": "Canada frees 97.77%. Markets skip sleep. 17 states hacked. Jobs net 89m. Speed borrows; history bills.",
+    "artifact": "https://claude.ai/artifact/Pn1Sr44joM8YiPmNJVA88g",
+    "readingMinutes": 8,
+    "image": "/figs/2026-12-13-1.jpg",
+    "cover": "/figs/2026-12-13-cover.jpg",
+    "coverAlt": "Canada frees 97.77%. Markets skip sleep. 17 states hacked. Jobs net 89m. Speed borrows; history bills.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "India, Canada conclude trade pact talks; deal to be signed next year",
+        "category": "Trade",
+        "tag": "",
+        "url": "https://m.economictimes.com/news/economy/foreign-trade/india-canada-conclude-trade-pact-talks-ottawa-to-scrap-tariffs-on-nearly-all-indian-imports-eyes-100-billion-investment-in-new-delhi/articleshow/136692338.cms",
+        "src": "The Economic Times, Firstpost, Mint and The New York Times",
+        "pay": true,
+        "themes": [
+          "India",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "US stocks now trade 23 hours a day. Your portfolio doesn't have to",
+        "category": "Personal finance",
+        "tag": "Opinion",
+        "url": "https://www.livemint.com/money/personal-finance/us-stock-market-hours-overnight-trading-mistakes-investors-make-wall-street-11797051743776.html",
+        "src": "Mint",
+        "pay": false,
+        "themes": [
+          "Personal finance",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Hacks hit US jobless systems in 17 states as AI warnings grow",
+        "category": "Cybersecurity",
+        "tag": "",
+        "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+        "src": "Axios",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "WEF sees 89 million net new jobs by 2032. Who gets them?",
+        "category": "Jobs",
+        "tag": "Opinion",
+        "url": "https://www.firstpost.com/opinion/more-jobs-but-who-gets-them-what-the-wef-2027-future-of-jobs-report-reveals-14066140.html",
+        "src": "Firstpost",
+        "pay": false,
+        "themes": [
+          "Jobs & careers",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Harari: a few lab tests can't prove AI is safe",
+        "category": "AI safety",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Did the crash of 1873 shape today's world? Liaquat Ahamed's new book",
+        "category": "Books",
+        "tag": "Opinion",
+        "url": "https://www.livemint.com/mint-lounge/ideas/1873-financial-crash-liaquat-ahamed-11796920304471.html",
+        "src": "Mint",
+        "pay": false,
+        "themes": [
+          "Markets",
+          "Geopolitics"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "slice": "Banks get brakes. 18 quantum checks, trash fuels. 2027 frets, labs play gods, states hoard. Morals, on sale.",
     "artifact": "https://claude.ai/artifact/NfoLm66KHCaPXj372p2uPV",

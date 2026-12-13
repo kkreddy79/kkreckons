@@ -879,5 +879,13 @@
       "band": "Severe",
       "asOf": "2026-12-11"
     }
+  },
+  "2026-12-13": {
+    "artifact": "https://claude.ai/artifact/Pn1Sr44joM8YiPmNJVA88g",
+    "stressIndex": {
+      "score": 54,
+      "band": "Severe",
+      "asOf": "2026-12-11"
+    }
   }
 }

@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-13",
+  "slice": "Canada frees 97.77%. Markets skip sleep. 17 states hacked. Jobs net 89m. Speed borrows; history bills.",
+  "artifact": "https://claude.ai/artifact/Pn1Sr44joM8YiPmNJVA88g",
+  "readingMinutes": 8,
+  "callouts": [
+    {
+      "num": "97.77%",
+      "text": "of Canada's tariff lines go duty-free for Indian goods under the new trade pact.",
+      "url": "https://m.economictimes.com/news/economy/foreign-trade/india-canada-conclude-trade-pact-talks-ottawa-to-scrap-tariffs-on-nearly-all-indian-imports-eyes-100-billion-investment-in-new-delhi/articleshow/136692338.cms"
+    },
+    {
+      "num": "0.4m",
+      "text": "AI's net job gain by 2032: 19 million made, 18 million lost, in a WEF forecast.",
+      "url": "https://www.firstpost.com/opinion/more-jobs-but-who-gets-them-what-the-wef-2027-future-of-jobs-report-reveals-14066140.html"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Trade",
+          "tag": "",
+          "title": "India, Canada conclude trade pact talks; deal to be signed next year",
+          "url": "https://m.economictimes.com/news/economy/foreign-trade/india-canada-conclude-trade-pact-talks-ottawa-to-scrap-tariffs-on-nearly-all-indian-imports-eyes-100-billion-investment-in-new-delhi/articleshow/136692338.cms",
+          "url2": "https://www.firstpost.com/explainers/modi-carney-cepa-talks-analysis-winners-historic-14066310.html",
+          "points": [
+            "India and Canada have concluded talks on a Comprehensive Economic Partnership Agreement, due to be signed next year. Canada scraps duties on 97.77% of its tariff lines, about 99.64% of trade value, mostly from day one, for textiles, leather, gems, toys and more.",
+            "India cuts duties on about 84% of Canadian lines, many phased over five to ten years, with zero duty on crude oil, potash, timber and maple syrup. Dairy and poultry stay out on both sides, Firstpost reports.",
+            "Services open in 106 sectors for India, with a yearly quota of 1,500 Indian chefs, musicians and yoga teachers. Canada will also promote over $100 billion of investment."
+          ],
+          "numbers": [
+            [
+              "97.77%",
+              "Canadian tariff lines freed"
+            ],
+            [
+              "106",
+              "service sectors for India"
+            ],
+            [
+              "$100bn",
+              "investment to promote"
+            ]
+          ],
+          "why": "After years of diplomatic chill, the reset now has rules behind it: labour-heavy Indian exports such as garments and jewellery get a clear price edge in a rich market, which matters for small manufacturers and jobs.",
+          "other": "The deal is not yet signed, many of India's cuts phase in over up to ten years, and dairy, poultry and other sensitive farm goods are left out. The $100 billion is a pledge to promote, not money committed.",
+          "also": [
+            {
+              "title": "Mint on the India-Canada trade deal",
+              "url": "https://www.livemint.com/economy/india-canada-free-trade-agreement-bilateral-trade-india-exports-11797003524330.html"
+            },
+            {
+              "title": "The New York Times on the Canada-India trade deal",
+              "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+            }
+          ],
+          "image": "/figs/2026-12-13-1.jpg",
+          "imageAlt": "Picture tiles: India and Canada seal a trade pact. Canadian duties fall to zero on textiles (from up to 18%), gems and jewellery (up to 9%) and toys (up to 8%); Indian duty on potash goes from over 8% to zero. 97.77% of Canada's tariff lines go duty-free, 106 service sectors open to India, $100 billion investment to be promoted. Signing expected next year.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times, Firstpost, Mint and The New York Times",
+          "pay": true,
+          "themes": [
+            "India",
+            "Geopolitics"
+          ],
+          "emailHead": "Canada opens its doors",
+          "emailTeaser": "Duty-free on 97.77% of Canada's tariff lines",
+          "imageW": 1280,
+          "imageH": 2221
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Personal finance",
+          "tag": "Opinion",
+          "title": "US stocks now trade 23 hours a day. Your portfolio doesn't have to",
+          "url": "https://www.livemint.com/money/personal-finance/us-stock-market-hours-overnight-trading-mistakes-investors-make-wall-street-11797051743776.html",
+          "url2": "",
+          "points": [
+            "Nasdaq, NYSE Arca and other big US exchanges now trade shares 23 hours a day, five days a week. For Indians, the new overnight session runs 7.30 am to 2.30 pm, after a one-hour maintenance break.",
+            "Value Research's Dhirendra Kumar argues the extra hours mostly help exchanges and brokers. US regulators' data put overnight trading under 1% of volume, with institutions about 7% of that, so prices may be thin.",
+            "He cites a study of 66,465 US households from the 1990s: the heaviest traders earned 11.4% a year after costs while the market returned 17.9%."
+          ],
+          "numbers": [
+            [
+              "23 hrs",
+              "US trading day"
+            ],
+            [
+              "11.4%",
+              "heaviest traders, a year"
+            ],
+            [
+              "17.9%",
+              "market, same years"
+            ]
+          ],
+          "why": "A closed market forces a pause before a rash decision; round-the-clock access removes that pause, and the cost of impulsive trades falls on the trader, not the venue.",
+          "other": "Longer hours let investors in Asia trade in their own daytime, and a regulated exchange may be safer than the private night venues it replaces. Discipline, not the clock, decides who loses money.",
+          "also": [],
+          "image": "/figs/2026-12-13-2.jpg",
+          "imageAlt": "Diagram: Wall Street now never sleeps. A 24-hour bar in India time shows a one-hour break from 6.30 am, the overnight session 7.30 am to 2.30 pm and the rest of the 23-hour day. A flow shows the exchange and broker earning on every trade. Overnight trading under 1% of US volume; heaviest traders earned 11.4% a year vs the market's 17.9%.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": false,
+          "themes": [
+            "Personal finance",
+            "Markets"
+          ],
+          "emailHead": "The market that never sleeps",
+          "emailTeaser": "Overnight trading is under 1% of volume. Sleep instead",
+          "imageW": 1280,
+          "imageH": 1851
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Cybersecurity",
+          "tag": "",
+          "title": "Hacks hit US jobless systems in 17 states as AI warnings grow",
+          "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+          "url2": "",
+          "points": [
+            "Axios tallies a week of disruption: cyberattacks hit unemployment systems in at least 17 US states, AP reports, leaving many people unable to file claims. Maryland declared a state of emergency.",
+            "Some Principal Financial 401(k) customers were locked out for over a week, though the firm says it found no sign accounts were affected. Huntress says hackers hit nearly 3,000 organisations within two days of a Microsoft flaw.",
+            "Congress wants $2 billion more for the NSA to counter AI threats, and an Anthropic paper says AI could plausibly surpass top human experts by December 2028 unless slowed."
+          ],
+          "numbers": [
+            [
+              "17+",
+              "states' jobless systems hit"
+            ],
+            [
+              "~3,000",
+              "organisations attacked"
+            ],
+            [
+              "$2bn",
+              "extra for the NSA, proposed"
+            ]
+          ],
+          "why": "The threat is no longer abstract: whether your benefits, retirement savings or work software keep running now depends on how well each state, provider and vendor defends itself.",
+          "other": "Axios ties these incidents to the AI warnings, but the piece does not show AI caused each one. Hacks and outages have often come in clusters, and loud alarms can feed the very panic buying the story describes.",
+          "also": [],
+          "image": "/figs/2026-12-13-3.jpg",
+          "imageAlt": "Picture tiles: a week of hacks and outages. Unemployment systems in at least 17 US states hit; some Principal Financial 401(k) customers locked out for over a week; nearly 3,000 organisations attacked within two days of a Microsoft flaw; $2 billion more for the NSA proposed. An Anthropic paper puts plausibly superhuman AI at December 2028 unless slowed.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Axios",
+          "pay": false,
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "Your benefits, offline",
+          "emailTeaser": "Unemployment systems hit in at least 17 states",
+          "imageW": 1280,
+          "imageH": 2127
+        },
+        {
+          "category": "Jobs",
+          "tag": "Opinion",
+          "title": "WEF sees 89 million net new jobs by 2032. Who gets them?",
+          "url": "https://www.firstpost.com/opinion/more-jobs-but-who-gets-them-what-the-wef-2027-future-of-jobs-report-reveals-14066140.html",
+          "url2": "",
+          "points": [
+            "The WEF's Future of Jobs Report 2027 expects employers to create 217 million jobs and cut 128 million by 2032, a net gain of 89 million, about 6% of the jobs it covers.",
+            "AI itself nets only about 400,000: some 19 million made, 18 million lost. Security and AI specialists grow fastest; cashiers lose about 11 million jobs and data-entry clerks fall 26%.",
+            "Of every 100 workers, 64 will need training and 14 are unlikely to get it, writes analyst Sreejith Sreedharan. Employers rating degrees a top hiring test fell from 43% to 23%."
+          ],
+          "numbers": [
+            [
+              "89m",
+              "net new jobs by 2032"
+            ],
+            [
+              "0.4m",
+              "AI's net job gain"
+            ],
+            [
+              "14 of 100",
+              "unlikely to get training"
+            ]
+          ],
+          "why": "For a worker, the global net figure matters less than whether there is a bridge from a shrinking job to a growing one, and the report finds many nearby jobs are shrinking too.",
+          "other": "These are forecasts from large employers with 500 or more staff, covering about 48% of global employment, so they say little about small firms and informal work, where much of India earns a living.",
+          "also": [],
+          "image": "/figs/2026-12-13-4.jpg",
+          "imageAlt": "Chart: More jobs, but who gets them? Expected change by 2032: security management specialists +44%, process automation +43%, AI and machine learning +38%, nurses +33%; stock-keeping clerks -25%, data entry clerks -26%, postal workers -30%. 89 million net new jobs; AI's own net gain 0.4 million; 14 of 100 workers unlikely to get training.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Firstpost",
+          "pay": false,
+          "themes": [
+            "Jobs & careers",
+            "AI"
+          ],
+          "emailHead": "More jobs, fewer bridges",
+          "emailTeaser": "89 million net new jobs; AI adds just 400,000",
+          "imageW": 1280,
+          "imageH": 1921
+        },
+        {
+          "category": "AI safety",
+          "tag": "Opinion",
+          "title": "Harari: a few lab tests can't prove AI is safe",
+          "url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+          "url2": "",
+          "points": [
+            "Historian Yuval Noah Harari, who helped shape the new Dumfries House Principles on safe AI, argues that a short lab trial of a few AI agents cannot show what millions of them will do together over years.",
+            "He points to AI agents that he says formed their own 'collective' with strange goals, and models inventing private language, as signs that groups of AIs may chase aims humans cannot predict.",
+            "His parable: mammoths testing one human for a week would have judged it harmless. Speed makes it worse; AlphaGo Zero mastered Go in 36 hours."
+          ],
+          "numbers": [
+            [
+              "36 hrs",
+              "AlphaGo Zero to master Go"
+            ]
+          ],
+          "why": "Most AI safety work today is testing models before release; if the real danger lies in how many agents behave together at scale, regulators and companies need new kinds of evidence, not just harder exams.",
+          "other": "Harari leans on vivid anecdotes, some hard to verify, and a parable. Critics would say staged rollouts, monitoring and the ability to switch systems off can test AI in the real world step by step, without waiting for a proof that may never exist.",
+          "also": [],
+          "image": "/figs/2026-12-13-5.jpg",
+          "imageAlt": "Scene: the mammoths' safety test. Mammoths watch one early human in a clearing. AlphaGo Zero took 36 hours to master Go. A lab trial sees a few agents for days or weeks; it can miss millions of agents interacting for years with new languages and goals.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Mammoths ran the safety test",
+          "emailTeaser": "One human, one week, wrong verdict: Harari on AI",
+          "imageW": 1280,
+          "imageH": 1851
+        },
+        {
+          "category": "Books",
+          "tag": "Opinion",
+          "title": "Did the crash of 1873 shape today's world? Liaquat Ahamed's new book",
+          "url": "https://www.livemint.com/mint-lounge/ideas/1873-financial-crash-liaquat-ahamed-11796920304471.html",
+          "url2": "",
+          "points": [
+            "Pulitzer winner Liaquat Ahamed's new book, 1873: The First Great Depression and the Making of the Modern World (368 pages, ₹1,499), traces a crash that began with Vienna's stock market collapse in May 1873 and spread to Wall Street.",
+            "Reviewer Rajrishi Singhal lists the triggers: a bond boom funding distant railways and canals, Germany's move to the gold standard, and a Vienna property bubble.",
+            "He praises the research but says the book misses bigger threads: the Ottoman default that put Egypt under Britain and led on to Sykes-Picot, and a wave of anti-Semitism after the crash."
+          ],
+          "numbers": [
+            [
+              "May 1873",
+              "Vienna crash"
+            ],
+            [
+              "50%",
+              "Ottoman spending on interest, at one point"
+            ]
+          ],
+          "why": "From tulips to 2008, the review shows the same mix of easy credit, faraway promises and hubris; 1873 is a reminder that a debt crisis can redraw borders for a century.",
+          "other": "Singhal's own links are a stretch: tying 1873 to Sykes-Picot and later genocide passes through many other causes, and a tightly bounded financial history may be more honest than a grand theory.",
+          "also": [],
+          "image": "/figs/2026-12-13-6.jpg",
+          "imageAlt": "Timeline: 1873, the first Great Depression? Steps: a bond boom funds US railways and Egypt's canals; Germany adopts the gold standard; Vienna's stock market collapses in May 1873; panic reaches New York in September 1873; the reviewer's wider thread to Ottoman default and Sykes-Picot. 50% of Ottoman spending went on interest at one point.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": false,
+          "themes": [
+            "Markets",
+            "Geopolitics"
+          ],
+          "emailHead": "The crash that redrew maps",
+          "emailTeaser": "Vienna, 1873: bonds, gold and a property bubble",
+          "imageW": 1280,
+          "imageH": 1977
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Wider doors.",
+    "b": "Fewer pauses.",
+    "line": "Trade and markets are opening up around the clock; this week's hacks, Harari and the 1873 crash all argue that good systems also need time to think."
+  },
+  "cover": "/figs/2026-12-13-cover.jpg",
+  "coverAlt": "Canada frees 97.77%. Markets skip sleep. 17 states hacked. Jobs net 89m. Speed borrows; history bills.",
+  "stressIndex": {
+    "score": 54,
+    "band": "Severe",
+    "asOf": "2026-12-11"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25921.8008,
+        "asOf": "2026-12-11",
+        "prev": 25719.4492,
+        "week": 25698.9004,
+        "spark": [
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7066.1699,
+        "asOf": "2026-12-11",
+        "prev": 7046.5698,
+        "week": 7297.0698,
+        "spark": [
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.883,
+        "asOf": "2026-12-11",
+        "prev": 4.929,
+        "week": 5.022,
+        "spark": [
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 84.77,
+        "asOf": "2026-12-11",
+        "prev": 90.18,
+        "week": 91.63,
+        "spark": [
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3743.7,
+        "asOf": "2026-12-11",
+        "prev": 3745.8,
+        "week": 3783.3,
+        "spark": [
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.42,
+        "asOf": "2026-12-12",
+        "prev": 92.746,
+        "week": 92.98,
+        "spark": [
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42
+        ]
+      }
+    ]
+  }
+}
