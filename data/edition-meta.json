@@ -894,6 +894,12 @@
       "score": 54,
       "band": "Severe",
       "asOf": "2026-12-11"
+    },
+    "stories": {
+      "India trade deals: Canada CEPA done, EU pact next, US deal still open": {
+        "follows": "/daily/december-13-2026/1",
+        "update": "Ottawa set a $50bn trade goal for 2030 on Modi's visit; the EU pact is due to be signed next."
+      }
     }
   }
 }
