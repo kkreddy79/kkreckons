@@ -11,10 +11,12 @@
           "test": "An AI-infrastructure borrower can't refinance, or pays sharply more to borrow.",
           "state": "partly",
           "since": "2026-10-21",
-          "evidence": "Yields on CoreWeave's 2031 notes passed 16% and its five-year default insurance hit a record 1,194.5 basis points on 15 October. No one has forecast a default; it reports results in November.",
+          "evidence": "Yields on CoreWeave's 2031 notes passed 16% and its five-year default insurance hit a record 1,194.5 basis points on 15 October. In December, SoftBank's five-year default swaps sat near 600 basis points, levels last seen in 2009, and borrowing against AI chips reached $232bn, nearly all of it this year. No one has forecast a default.",
           "links": [
             { "href": "/daily/october-21-2026/2", "date": "2026-10-21" },
-            { "href": "/daily/october-25-2026/1", "date": "2026-10-25" }
+            { "href": "/daily/october-25-2026/1", "date": "2026-10-25" },
+            { "href": "/daily/december-14-2026/3", "date": "2026-12-14" },
+            { "href": "/daily/december-14-2026/4", "date": "2026-12-14" }
           ],
           "history": []
         },
