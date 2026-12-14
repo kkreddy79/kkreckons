@@ -1,5 +1,107 @@
 [
   {
+    "date": "2026-12-14",
+    "slice": "India goes West. 2027 has 8 risks. Chips pawned: $232bn. SoftBank sinks 60%. China sulks. AI ROI: no ping yet.",
+    "artifact": "https://claude.ai/artifact/BseR2FJQMUKxVUgNY8t9CS",
+    "readingMinutes": 8,
+    "image": "/figs/2026-12-14-1.jpg",
+    "cover": "/figs/2026-12-14-cover.jpg",
+    "coverAlt": "India goes West. 2027 has 8 risks. Chips pawned: $232bn. SoftBank sinks 60%. China sulks. AI ROI: no ping yet.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "India trade deals: Canada CEPA done, EU pact next, US deal still open",
+        "category": "Trade & diplomacy",
+        "tag": "",
+        "url": "https://m.economictimes.com/opinion/et-commentary/taming-the-wild-west-modis-signalling-a-western-pivot-for-india-on-trade-commerce-economics/articleshow/136707575.cms",
+        "src": "The Economic Times and Firstpost",
+        "pay": false,
+        "themes": [
+          "India",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Bloomberg Economics: eight risks that could upend the 2027 economy",
+        "category": "Global outlook",
+        "tag": "",
+        "url": "https://www.bloomberg.com/news/features/2026-12-13/global-economy-2027-the-economic-cost-of-eight-major-risks",
+        "src": "Bloomberg",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Borrowing against AI chips tops $232bn",
+        "category": "AI finance",
+        "tag": "",
+        "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "SoftBank's big AI bet comes under pressure",
+        "category": "Investing",
+        "tag": "",
+        "url": "https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Ruchir Sharma: China keeps disappointing even the pessimists",
+        "category": "China markets",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/aa930e3b-a67f-4e36-8bf4-41514d1b7e58?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Companies got workers using AI. Now they ask where the return is",
+        "category": "AI at work",
+        "tag": "",
+        "url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Congress weighs a speed-of-light test to track Nvidia chips",
+        "category": "Export controls",
+        "tag": "",
+        "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "slice": "Canada frees 97.77%. Markets skip sleep. 17 states hacked. Jobs net 89m. Speed borrows; history bills.",
     "artifact": "https://claude.ai/artifact/Pn1Sr44joM8YiPmNJVA88g",

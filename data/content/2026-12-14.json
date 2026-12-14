@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-14",
+  "slice": "India goes West. 2027 has 8 risks. Chips pawned: $232bn. SoftBank sinks 60%. China sulks. AI ROI: no ping yet.",
+  "artifact": "https://claude.ai/artifact/BseR2FJQMUKxVUgNY8t9CS",
+  "readingMinutes": 8,
+  "callouts": [
+    {
+      "num": "9 FTAs",
+      "text": "India's trade deal tally hits nine, counting the EU pact due to be signed on Wednesday.",
+      "url": "https://www.firstpost.com/opinion/cepa-with-canada-in-bag-mother-of-all-deals-with-eu-up-next-india-enters-g20-as-the-showstopper-14066514.html"
+    },
+    {
+      "num": "$232bn",
+      "text": "Debt raised against AI chips has passed $232bn, almost all of it this year.",
+      "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Trade & diplomacy",
+          "tag": "",
+          "title": "India trade deals: Canada CEPA done, EU pact next, US deal still open",
+          "url": "https://m.economictimes.com/opinion/et-commentary/taming-the-wild-west-modis-signalling-a-western-pivot-for-india-on-trade-commerce-economics/articleshow/136707575.cms",
+          "url2": "https://m.economictimes.com/opinion/et-commentary/modis-four-nation-tour-tests-ties-with-us-canada-and-eu/articleshow/136707534.cms",
+          "points": [
+            "Modi's tour runs Prague, Ottawa, Miami, Brussels. Czechia signed seven agreements, Canada's CEPA was completed on Saturday with a $50bn trade target for 2030, and the EU pact is due to be signed on Wednesday, Firstpost reports, calling it India's ninth trade deal.",
+            "An ET column argues India is finally pivoting trade West: it runs a surplus of about $20bn with the EU but deficits of about $45bn with Asean and $112bn with China. Washington's offer is a deal with an 18% baseline tariff, against a renewed 25% threat.",
+            "In Miami, Modi met Andy Burnham, Friedrich Merz, Tim Cook and Sundar Pichai before his Trump bilateral."
+          ],
+          "numbers": [
+            [
+              "9",
+              "trade deals, incl. EU"
+            ],
+            [
+              "$50bn",
+              "India-Canada trade goal, 2030"
+            ],
+            [
+              "$112bn",
+              "trade deficit with China"
+            ]
+          ],
+          "why": "Trade was the one pillar missing from India's tilt to the West. Deals with rule-heavy rich markets reward quality over cheapness, so the real test now moves from negotiators to Indian factories.",
+          "other": "What to watch: the EU signing in Brussels on Wednesday. Firstpost's victory-lap tone is opinion; treaties only open doors, Europe's carbon border rules and higher standards still bite, and a US deal on Trump's terms could change the maths.",
+          "also": [
+            {
+              "title": "G20 Summit: PM Modi meets UK PM Burnham, Sundar Pichai, Tim Cook and Merz in Miami",
+              "url": "https://m.economictimes.com/news/india/g20-summit-pm-modi-kickstarts-miami-visit-with-meetings-with-uk-pm-burnham-apples-tim-cook-and-german-chancellor-merz/articleshow/136712757.cms"
+            },
+            {
+              "title": "Cepa with Canada in bag, 'mother of all deals' with EU up next, India enters G20 as the showstopper",
+              "url": "https://www.firstpost.com/opinion/cepa-with-canada-in-bag-mother-of-all-deals-with-eu-up-next-india-enters-g20-as-the-showstopper-14066514.html"
+            }
+          ],
+          "image": "/figs/2026-12-14-1.jpg",
+          "imageAlt": "Timeline: India's trade pivot West. Prague, seven agreements with Czechia; Ottawa, Canada CEPA completed with a $50bn trade goal for 2030; Miami G20, US deal talks around an 18% baseline tariff; Brussels on Wednesday, EU pact signing. Key figures: nine trade deals; $112bn trade deficit with China.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times and Firstpost",
+          "pay": false,
+          "themes": [
+            "India",
+            "Geopolitics"
+          ],
+          "emailHead": "India's trade map turns West",
+          "emailTeaser": "Canada done, EU on Wednesday, Trump next",
+          "imageW": 1280,
+          "imageH": 1989
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Global outlook",
+          "tag": "",
+          "title": "Bloomberg Economics: eight risks that could upend the 2027 economy",
+          "url": "https://www.bloomberg.com/news/features/2026-12-13/global-economy-2027-the-economic-cost-of-eight-major-risks",
+          "url2": "",
+          "points": [
+            "Bloomberg Economics expects a calmer 2027, with global growth slowing to 3.1% as the Iran war's drag and AI's boost both fade. Then it maps eight scenarios that could upend that.",
+            "The costliest is an AI investment bust: a $1.7 trillion hit to world output in its model, and worse if credit markets seize as in 2008. Others: AI-powered cyberattacks on infrastructure, a Taiwan war choking chip supply, an oil glut, a Fed that keeps hiking, French and UK bond turmoil, a US debt-ceiling standoff and extreme weather."
+          ],
+          "numbers": [],
+          "why": "India lands on the right side of two scenarios: Bloomberg says an AI bust would reverse the flight of capital away from it, and an oil slump would shrink its import bill.",
+          "other": "Scenario costs come from models, not predictions, and Bloomberg's own base case is calmer. It also lists upside surprises, from peace in Ukraine and Iran to AI finally delivering productivity.",
+          "also": [],
+          "image": "/figs/2026-12-14-2.jpg",
+          "imageAlt": "Picture tiles: eight risks for 2027. AI bubble bursts, a $1.7 trillion hit to world output in Bloomberg's model; AI cyberattacks on power, water and payments; a Taiwan conflict choking chip supply; an oil glut easing bills for India, China and Europe. Base case: global growth slows to 3.1%.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Bloomberg",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "Geopolitics"
+          ],
+          "emailHead": "Eight ways 2027 could go wrong",
+          "emailTeaser": "An AI bust tops Bloomberg's risk list",
+          "imageW": 1280,
+          "imageH": 1835
+        },
+        {
+          "category": "AI finance",
+          "tag": "",
+          "title": "Borrowing against AI chips tops $232bn",
+          "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Debt backed by AI chips has reached $232bn by FT count, nearly all raised this year, as AI labs and neoclouds borrow to buy Nvidia and Google processors. The biggest deals buy chips and lease them out: SpaceX closed one worth $44bn, Broadcom has arranged debt for chips leased to Anthropic, and Meta is exploring the same.",
+            "Leases spread costs over years and stay off balance sheets until delivery. Lenders like the short terms and no construction risk, but the collateral is the build-out's fastest-depreciating asset."
+          ],
+          "numbers": [],
+          "why": "AI's leverage is moving from buildings to the chips inside them. If demand slips, lenders hold collateral that loses value fast, and a downturn could hurt AI labs and chipmakers at the same time.",
+          "other": "Bankers say most deals rest on contracts that repay the loan within the lease term, and SpaceX's deal won an investment-grade rating because it must pay even if the chips fail. Used chips have also resold better than the rating agency assumes.",
+          "also": [],
+          "image": "/figs/2026-12-14-3.jpg",
+          "imageAlt": "Diagram: how chip-backed debt works. Lenders fund a vehicle that buys Nvidia or Google chips and leases them to an AI company, whose lease payments repay the debt. Total: $232bn; largest deal: SpaceX, $44bn. Risk: chips are the fastest-depreciating asset.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Markets"
+          ],
+          "emailHead": "Chips become collateral",
+          "emailTeaser": "AI groups pledge processors to borrow at record pace",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 1971
+        },
+        {
+          "category": "Investing",
+          "tag": "",
+          "title": "SoftBank's big AI bet comes under pressure",
+          "url": "https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "SoftBank shares have fallen about 60% since a June record as OpenAI, its biggest bet, delays a listing and struggles to close a funding round, and Arm's shares slide too. Five-year default swaps sit near 600 basis points, levels last seen in 2009.",
+            "Its loan-to-value ratio is edging towards its self-imposed cap, lenders are wary of more exposure, and plans for ABB Robotics, Allied Universal and SK Hynix have stalled or been derailed, people familiar told the FT."
+          ],
+          "numbers": [],
+          "why": "SoftBank has become the market's handiest way to bet against AI. Its slide shows how one stalled funding round at OpenAI can ripple through a debt-funded investor and the credit markets around it.",
+          "other": "Insiders say there are assets to sell and room on the balance sheet, and SoftBank still backs OpenAI. Son has recovered from steeper falls since the dotcom crash; one investor argues the time to buy is when everyone doubts him.",
+          "also": [],
+          "image": "/figs/2026-12-14-4.jpg",
+          "imageAlt": "Two sides: SoftBank's AI bet. The worry: shares down about 60% since June, OpenAI listing delayed, lenders wary, deals stalled. The defence: assets that can be sold, balance-sheet room, Son's record of recoveries. Default swaps near 600 basis points.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Markets"
+          ],
+          "emailHead": "Masa's AI bet hits turbulence",
+          "emailTeaser": "Shares down about 60% since June, default insurance soars",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 1657
+        },
+        {
+          "category": "China markets",
+          "tag": "Opinion",
+          "title": "Ruchir Sharma: China keeps disappointing even the pessimists",
+          "url": "https://www.ft.com/content/aa930e3b-a67f-4e36-8bf4-41514d1b7e58?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Rockefeller International chair Ruchir Sharma argues China now underwhelms as both an economy and a market: its MSCI index is down 20% this year, the worst major market, while the bulk of global stock flows has gone to the US.",
+            "He blames state capitalism: credit and subsidies flood sectors such as solar, EVs and AI, competition wipes out profits, firms dilute shareholders whenever prices rise, and erratic interventions keep long-term foreign money away."
+          ],
+          "numbers": [],
+          "why": "For Indian investors it is a useful mirror: Sharma finds far more large Indian firms than Chinese ones deliver steady high returns, one reason money that avoids China may look harder at India.",
+          "other": "China still leads in exports and technology, and chipmakers are the one tech sector with positive returns there this year. Sharma has been a China sceptic for a decade by his own account; a policy turn or cheap prices could lure buyers back.",
+          "also": [],
+          "image": "/figs/2026-12-14-5.jpg",
+          "imageAlt": "One big line: Sharma's argument, paraphrased, that Chinese state capitalism keeps investors away. MSCI China down 20% this year. Supporting points: subsidies breed cut-throat competition and thin profits; dilution and erratic interventions hurt shareholders.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "Geopolitics"
+          ],
+          "emailHead": "China's market, a no-fly zone",
+          "emailTeaser": "Worst major stock market this year, and why",
+          "imageW": 1280,
+          "imageH": 1741
+        },
+        {
+          "category": "AI at work",
+          "tag": "",
+          "title": "Companies got workers using AI. Now they ask where the return is",
+          "url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
+          "url2": "",
+          "points": [
+            "After pushing staff to adopt AI, many bosses can't see clear financial returns, the WSJ reports: AI saves time but creates bottlenecks, needs human checking, and frontier models are costly. Of executives voicing worries to consultancy Section, 30% cited proving AI's return.",
+            "Health-tech firm Innovaccer found unlimited access produced more work and 'slop'. It mapped its processes, moved most tasks to small in-house models and expects to spend $5m-$7m a year instead of about $25m.",
+            "A Wharton survey found the biggest gains came from redesigning workflows, not cutting the most staff."
+          ],
+          "numbers": [],
+          "why": "The next phase of workplace AI is less about who uses it and more about who changes how work is done. That rewards careful workflow design over blanket licences, and puts AI budgets under the CFO's eye.",
+          "other": "Returns often lag new technology, and some payoffs hide in time saved or software no longer bought, as manufacturer Calumet found. Measuring too early, or framing AI as a cost cut, may scare staff off the tools before the gains show.",
+          "also": [],
+          "image": "/figs/2026-12-14-6.jpg",
+          "imageAlt": "Picture tiles: where's the AI return. Innovaccer moved to small models, about $25m a year cut to $5m-$7m; 30% of worried executives cite proving AI's return; Anthropic found reading Claude's output eats heavy staff time; Wharton found workflow redesign beats job cuts.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Jobs & careers"
+          ],
+          "emailHead": "AI adoption, missing payoff",
+          "emailTeaser": "One firm cut its AI bill with small models",
+          "imageW": 1280,
+          "imageH": 1791
+        },
+        {
+          "category": "Export controls",
+          "tag": "",
+          "title": "Congress weighs a speed-of-light test to track Nvidia chips",
+          "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+          "url2": "",
+          "points": [
+            "Rep. Bill Foster, Congress's only physics PhD, wants servers to ping Nvidia's top chips: a reply within one millisecond proves a chip is within 93 miles, so delay or silence flags it for investigation.",
+            "The bipartisan Chip Security Act, which lawmakers hope to fold into the annual defence bill, would have Commerce require tracking tech but stops short of this test. A think tank estimates smuggled chips supply 22% of Chinese AI computing. Nvidia, once dismissive, now says it welcomes anti-diversion rules."
+          ],
+          "numbers": [],
+          "why": "Export controls only work if chips stay where they were sold. A check rooted in physics is harder to fake than location software, which could make enforcement cheaper and more credible.",
+          "other": "A ping flags a chip only after it has gone missing, so it won't stop smuggling, an analyst notes. Nvidia argues its own tracking tool and keeping ownership of overseas systems can do the job without new hardware rules.",
+          "also": [],
+          "image": "/figs/2026-12-14-7.jpg",
+          "imageAlt": "Diagram: the one-millisecond test. A central server pings chips; a reply within one millisecond means within 93 miles; no reply triggers an investigation. Smuggled chips supply an estimated 22% of Chinese AI computing.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "A roll call for AI chips",
+          "emailTeaser": "A one-millisecond ping could catch smuggled chips",
+          "imageW": 1280,
+          "imageH": 1709
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Trade bets got sturdier.",
+    "b": "Tech bets got shakier.",
+    "line": "India is locking in rule-bound deals with the West, while AI's money machine runs on borrowed chips and returns that have yet to show up."
+  },
+  "cover": "/figs/2026-12-14-cover.jpg",
+  "coverAlt": "India goes West. 2027 has 8 risks. Chips pawned: $232bn. SoftBank sinks 60%. China sulks. AI ROI: no ping yet.",
+  "stressIndex": {
+    "score": 54,
+    "band": "Severe",
+    "asOf": "2026-12-11"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25921.8008,
+        "asOf": "2026-12-11",
+        "prev": 25719.4492,
+        "week": 25698.9004,
+        "spark": [
+          22936.75,
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7066.1699,
+        "asOf": "2026-12-11",
+        "prev": 7046.5698,
+        "week": 7297.0698,
+        "spark": [
+          7580.0698,
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.883,
+        "asOf": "2026-12-11",
+        "prev": 4.929,
+        "week": 5.022,
+        "spark": [
+          4.929,
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 84.77,
+        "asOf": "2026-12-11",
+        "prev": 90.18,
+        "week": 91.63,
+        "spark": [
+          104.77,
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3743.7,
+        "asOf": "2026-12-11",
+        "prev": 3745.8,
+        "week": 3783.3,
+        "spark": [
+          3969.6001,
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.42,
+        "asOf": "2026-12-12",
+        "prev": 92.746,
+        "week": 92.98,
+        "spark": [
+          93.903,
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42
+        ]
+      }
+    ]
+  }
+}
