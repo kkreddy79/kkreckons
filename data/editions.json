@@ -1,5 +1,68 @@
 [
   {
+    "date": "2026-12-15",
+    "slice": "Oracle's $638bn tightrope. India opens, customs grabs Scotch. Trade outlives its obit. Hackers go hands-free.",
+    "artifact": "https://claude.ai/artifact/Pr4Pm1xnvtM11P8F6MYyvH",
+    "readingMinutes": 5,
+    "image": "/figs/2026-12-15-1.jpg",
+    "cover": "/figs/2026-12-15-cover.jpg",
+    "coverAlt": "Oracle's $638bn tightrope. India opens, customs grabs Scotch. Trade outlives its obit. Hackers go hands-free.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Oracle earnings: $638bn AI backlog, but can it fund the build-out?",
+        "category": "AI finance",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Markets"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "India's trade deals open doors abroad; customs jams them at home",
+        "category": "Trade",
+        "tag": "Opinion",
+        "url": "https://indianexpress.com/article/opinion/columns/trade-agreements-us-europe-canada-closed-at-home-open-abroad-11006541/",
+        "src": "The Indian Express",
+        "pay": false,
+        "themes": [
+          "India",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Vance says globalism is over. Global trade is still growing",
+        "category": "Global trade",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/657eaceb-9323-43a6-9e97-bd1751f9f22f?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Geopolitics",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "AI hacking tools blamed for a global wave of cyber attacks",
+        "category": "Cyber security",
+        "tag": "",
+        "url": "https://www.ft.com/content/29b48eba-6d9b-4665-bdaa-8bc01fe40808?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "slice": "India goes West. 2027 has 8 risks. Chips pawned: $232bn. SoftBank sinks 60%. China sulks. AI ROI: no ping yet.",
     "artifact": "https://claude.ai/artifact/BseR2FJQMUKxVUgNY8t9CS",

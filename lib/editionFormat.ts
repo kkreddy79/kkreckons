@@ -173,6 +173,8 @@ const PUBLISHERS: Record<string, string> = {
   "wccftech.com": "Wccftech",
   "arstechnica.com": "Ars Technica",
   "blogs.microsoft.com": "Microsoft",
+  "fool.com": "The Motley Fool",
+  "indianexpress.com": "The Indian Express",
 };
 
 /** "https://www.livemint.com/…" → "Mint" (falls back to the domain) */
