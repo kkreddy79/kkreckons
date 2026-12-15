@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-15",
+  "slice": "Oracle's $638bn tightrope. India opens, customs grabs Scotch. Trade outlives its obit. Hackers go hands-free.",
+  "artifact": "https://claude.ai/artifact/Pr4Pm1xnvtM11P8F6MYyvH",
+  "readingMinutes": 5,
+  "callouts": [
+    {
+      "num": "$638bn",
+      "text": "Oracle's contracted backlog is huge. Now it has to build, power and fund it.",
+      "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc"
+    },
+    {
+      "num": "₹55k cr",
+      "text": "India's overdue customs demands have more than tripled in a decade.",
+      "url": "https://indianexpress.com/article/opinion/columns/trade-agreements-us-europe-canada-closed-at-home-open-abroad-11006541/"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "AI finance",
+          "tag": "Opinion",
+          "title": "Oracle earnings: $638bn AI backlog, but can it fund the build-out?",
+          "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc",
+          "url2": "",
+          "points": [
+            "Oracle reported quarterly revenue of $22.1bn on Monday, up 38%, and a $638bn backlog of signed contracts. It says the current build-out needs no new money through 2030, refinancing aside.",
+            "The Wall Street Journal's Asa Fitch counts what still has to go right: a New Mexico site stuck on power and permits, Nvidia's willingness to help with financing, customers bringing their own chips, and OpenAI paying what it promised.",
+            "Lenders are nervous. The price of insuring Oracle's debt recently implied a 29% chance of default within five years."
+          ],
+          "numbers": [
+            [
+              "$638bn",
+              "backlog of signed contracts"
+            ],
+            [
+              "$22.1bn",
+              "quarterly revenue, up 38%"
+            ],
+            [
+              "29%",
+              "implied default risk, five years"
+            ]
+          ],
+          "why": "Oracle is the clearest test of whether AI contracts turn into cash. It commits to the data centres before customers pay for the computing, so one late site or one shaky customer lands on its own balance sheet, and on the funds holding its shares and bonds.",
+          "other": "The price of default insurance is a market mood, not a forecast, and it can overshoot. The shares are cheap by their own history, the core software business is a cushion, and unwanted leases might find other takers.",
+          "also": [],
+          "image": "/figs/2026-12-15-1.jpg",
+          "imageAlt": "Two sides: Oracle walks an AI knife-edge. The promise: $638bn backlog, $22.1bn quarterly revenue up 38%, build-out said to be funded through 2030. The peril: New Mexico site stuck on power and permits, reliance on Nvidia financing and customers' chips, OpenAI's payments. Default insurance recently implied a 29% chance of default within five years.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "freeUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/",
+          "freeSrc": "The Motley Fool",
+          "themes": [
+            "AI",
+            "Markets"
+          ],
+          "emailHead": "Oracle's AI bet, on a blade",
+          "emailTeaser": "Record promises, nervous lenders, and a 29% warning light",
+          "cite": "Oracle reported quarterly revenue of $22.1 billion on 14 December 2026, with a contract backlog of $638 billion.",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 1687
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Trade",
+          "tag": "Opinion",
+          "title": "India's trade deals open doors abroad; customs jams them at home",
+          "url": "https://indianexpress.com/article/opinion/columns/trade-agreements-us-europe-canada-closed-at-home-open-abroad-11006541/",
+          "url2": "https://indianexpress.com/article/opinion/columns/c-raja-mohan-pm-modi-brussels-eu-trade-low-countries-11006730/",
+          "points": [
+            "Shoumitro Chatterjee argues the EU pact, due to be signed on Wednesday, erodes a tariff edge of about 10 percentage points held by rivals such as Vietnam and Bangladesh. The US deal mostly restores India's pre-April 2025 position.",
+            "The trouble is at home: customs impounded bulk Scotch within months of the UK deal. Overdue customs demands grew from ₹15,546 crore in FY15 to ₹55,122 crore in FY25, nearly three-quarters of them disputed.",
+            "C Raja Mohan draws two lessons from the old trading towns near Brussels: lower tariffs alone don't create exports, and commerce needs predictable rules. India's share of world goods exports was 2.2% in 1948, 0.5% in 1973 and 1.7% in 2025."
+          ],
+          "numbers": [
+            [
+              "1.7%",
+              "of world goods exports, 2025"
+            ],
+            [
+              "3.5x",
+              "rise in overdue customs demands, FY15 to FY25"
+            ],
+            [
+              "38",
+              "rich economies, Goyal's March 2027 goal"
+            ]
+          ],
+          "why": "An exporter meets the customs officer and the quality inspector long before meeting a European buyer. For a company choosing where to build a factory, a surprise tax demand years later can outweigh any tariff cut won in Brussels.",
+          "other": "Customs officers exist to catch misclassified goods, and the Bombay High Court has just rejected Volkswagen's challenge to one such demand. Reform is moving too: customs warehousing is shifting to electronic self-declaration. And quicker opening could hurt small producers who aren't ready.",
+          "also": [],
+          "image": "/figs/2026-12-15-2.jpg",
+          "imageAlt": "Chart: India's share of world goods exports was 2.2% in 1948, 0.5% in 1973 and 1.7% in 2025. Overdue customs demands reached ₹55,122 crore in FY25, from ₹15,546 crore in FY15, nearly three-quarters in dispute. Rivals' tariff edge in the EU of about 10 points is eroding.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Indian Express",
+          "pay": false,
+          "themes": [
+            "India",
+            "Geopolitics"
+          ],
+          "emailHead": "Open abroad, stuck at customs",
+          "emailTeaser": "Impounded Scotch, a ₹55,122 crore pile, and a Bruges lesson",
+          "imageW": 1280,
+          "imageH": 1863
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Global trade",
+          "tag": "Opinion",
+          "title": "Vance says globalism is over. Global trade is still growing",
+          "url": "https://www.ft.com/content/657eaceb-9323-43a6-9e97-bd1751f9f22f?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Before the G20 in Miami, JD Vance declared the era of globalism over. The FT's editorial board agrees the politics has turned: G20 nations have announced a record number of harmful trade measures this year.",
+            "Commerce hasn't followed. DHL's index of cross-border flows is at a record high, and the WTO expects trade volumes to grow 3.7% this year, faster than the world economy.",
+            "AI does much of the pulling. An Nvidia chip combines American design, Dutch lithography machines, Taiwanese fabrication and South Korean memory."
+          ],
+          "numbers": [
+            [
+              "3.7%",
+              "WTO forecast for trade growth, 2026"
+            ],
+            [
+              "4",
+              "countries behind one Nvidia chip"
+            ]
+          ],
+          "why": "The slogan and the supply chain are heading in opposite directions. While the two biggest economies spar, others are signing deals with each other, which is the gap India is trying to fill.",
+          "other": "The grievance is real: the gains from trade and AI are unevenly shared, as the FT concedes. The AI boom may also flatter the numbers, so a chip slowdown would be the true test of this resilience.",
+          "also": [],
+          "image": "/figs/2026-12-15-3.jpg",
+          "imageAlt": "Diagram: one Nvidia chip, four countries. The United States designs it, the Netherlands builds the lithography machines, Taiwan fabricates it, South Korea supplies the memory. The WTO forecasts 3.7% growth in trade volumes this year, while G20 nations announce a record number of harmful trade measures.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Geopolitics",
+            "Markets"
+          ],
+          "emailHead": "Someone forgot to tell trade",
+          "emailTeaser": "One AI chip still needs four countries",
+          "imageW": 1280,
+          "imageH": 1885
+        },
+        {
+          "category": "Cyber security",
+          "tag": "",
+          "title": "AI hacking tools blamed for a global wave of cyber attacks",
+          "url": "https://www.ft.com/content/29b48eba-6d9b-4665-bdaa-8bc01fe40808?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Security chiefs tell the FT that automated AI tools are behind a wave of breaches since November. Organisations hit include Nestlé, Changi airport and the US Treasury, though only some victims have confirmed AI was used. SentinelOne's chief says this is not the peak.",
+            "Earlier this year attackers mostly used chatbots for research and phishing. Last week, hours after Microsoft disclosed a flaw, tools were attacking thousands of organisations unaided.",
+            "One favourite is Artex, a free security-testing tool that criminals have used since August, says the FBI. Experts had forecast a surge since April, when Anthropic unveiled Claude Mythos and restricted access to it."
+          ],
+          "numbers": [
+            [
+              "2 sec",
+              "between Artex attacks in a lab test"
+            ],
+            [
+              "+50%",
+              "attacks on Palo Alto clients in two months, its estimate"
+            ]
+          ],
+          "why": "The safe gap between a flaw being announced and being exploited has shrunk to hours. Turn on automatic updates and two-step login, and judge the companies holding your data by how fast they patch.",
+          "other": "The people raising the alarm sell the defences, so treat their estimates with care. Artex was built to help security teams find holes first, and the same automation could speed up the fixing.",
+          "also": [],
+          "image": "/figs/2026-12-15-4.jpg",
+          "imageAlt": "Timeline: hackers now have autopilot. Earlier in 2026, chatbots used for research and phishing; April, Claude Mythos unveiled with restricted access; August, criminals adopt Artex; since November, a wave of breaches blamed on AI tools; next, not the peak, warns SentinelOne's chief. Artex attacked every two seconds in a lab test; Palo Alto clients saw about 50% more attacks.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "Meet the robot burglars",
+          "emailTeaser": "A new attack every two seconds, no human needed",
+          "imageW": 1280,
+          "imageH": 2147
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Headlines are signed.",
+    "b": "Results are shipped.",
+    "line": "Backlogs, treaties and speeches grab the attention. Cash, customs clearance and quick patches decide who was right."
+  },
+  "cover": "/figs/2026-12-15-cover.jpg",
+  "coverAlt": "Oracle's $638bn tightrope. India opens, customs grabs Scotch. Trade outlives its obit. Hackers go hands-free.",
+  "stressIndex": {
+    "score": 57,
+    "band": "Severe",
+    "asOf": "2026-12-14"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25931.5,
+        "asOf": "2026-12-14",
+        "prev": 25921.8008,
+        "week": 25921.1992,
+        "spark": [
+          23053.0996,
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 6984.5801,
+        "asOf": "2026-12-14",
+        "prev": 7066.1699,
+        "week": 7222.54,
+        "spark": [
+          7541.3999,
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.859,
+        "asOf": "2026-12-14",
+        "prev": 4.883,
+        "week": 5.004,
+        "spark": [
+          4.894,
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 84.78,
+        "asOf": "2026-12-14",
+        "prev": 84.77,
+        "week": 89.89,
+        "spark": [
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3689.6001,
+        "asOf": "2026-12-14",
+        "prev": 3743.7,
+        "week": 3784.8,
+        "spark": [
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.381,
+        "asOf": "2026-12-14",
+        "prev": 92.42,
+        "week": 92.973,
+        "spark": [
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381
+        ]
+      }
+    ]
+  }
+}

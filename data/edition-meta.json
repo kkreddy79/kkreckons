@@ -901,5 +901,13 @@
         "update": "Ottawa set a $50bn trade goal for 2030 on Modi's visit; the EU pact is due to be signed next."
       }
     }
+  },
+  "2026-12-15": {
+    "artifact": "https://claude.ai/artifact/Pr4Pm1xnvtM11P8F6MYyvH",
+    "stressIndex": {
+      "score": 57,
+      "band": "Severe",
+      "asOf": "2026-12-14"
+    }
   }
 }
