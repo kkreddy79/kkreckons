@@ -1,5 +1,118 @@
 [
   {
+    "date": "2026-12-16",
+    "slice": "Hiring stalls. 1 cloud trips 287 flights. Muck, magnets, bubbles, bosses, tears. No humans? Gemini clocks in.",
+    "artifact": "https://claude.ai/artifact/SVMSKEGpUYAoH9Uckte5Kj",
+    "readingMinutes": 9,
+    "image": "/figs/2026-12-16-1.jpg",
+    "cover": "/figs/2026-12-16-cover.jpg",
+    "coverAlt": "Hiring stalls. 1 cloud trips 287 flights. Muck, magnets, bubbles, bosses, tears. No humans? Gemini clocks in.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "AI's real job threat: a silent hiring freeze, not mass layoffs",
+        "category": "Jobs & AI",
+        "tag": "",
+        "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Jobs & careers",
+          "AI"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "IndiGo outage: can India's vital services rely on one cloud?",
+        "category": "Cloud outage",
+        "tag": "",
+        "url": "https://m.economictimes.com/prime/can-india-afford-to-let-critical-services-depend-on-one-cloud/primearticleshow/136752690.cms",
+        "src": "The Economic Times",
+        "pay": true,
+        "themes": [
+          "India"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Can India's fertiliser waste supply rare earths for EV magnets?",
+        "category": "Critical minerals",
+        "tag": "",
+        "url": "https://m.economictimes.com/prime/is-there-a-rare-earth-mine-behind-indias-fertiliser-factories/primearticleshow/136696077.cms",
+        "src": "The Economic Times",
+        "pay": true,
+        "themes": [
+          "India",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Lex: if the AI boom must unravel, better now than later",
+        "category": "AI finance",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Raghuram Rajan: Nvidia's weak governance is a warning for AI",
+        "category": "Governance",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/0310604e-8473-45c9-a5a6-9ad4ee3adf57",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Reviewer's tears over a Chinese SUV sum up Europe's car crisis",
+        "category": "Carmakers",
+        "tag": "",
+        "url": "https://www.wsj.com/business/autos/how-a-tearful-chinese-suv-review-became-a-symbol-of-europes-auto-industry-crisis-86f44f72",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Geopolitics",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Anthropic's next test is the market, not doomsday, columnist says",
+        "category": "AI debate",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Humans vanish in an AI test; only Gemini keeps working unasked",
+        "category": "AI behaviour",
+        "tag": "",
+        "url": "https://octopus-os.si/experiments/silent-earth/",
+        "src": "Octopus OS",
+        "pay": false,
+        "themes": [
+          "AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "slice": "Oracle's $638bn tightrope. India opens, customs grabs Scotch. Trade outlives its obit. Hackers go hands-free.",
     "artifact": "https://claude.ai/artifact/Pr4Pm1xnvtM11P8F6MYyvH",

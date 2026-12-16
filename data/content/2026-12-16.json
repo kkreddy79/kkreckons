@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-16",
+  "slice": "Hiring stalls. 1 cloud trips 287 flights. Muck, magnets, bubbles, bosses, tears. No humans? Gemini clocks in.",
+  "artifact": "https://claude.ai/artifact/SVMSKEGpUYAoH9Uckte5Kj",
+  "readingMinutes": 9,
+  "callouts": [
+    {
+      "num": "2 in 3",
+      "text": "of 58 Anthropic customers say AI has led them to hire less.",
+      "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b"
+    },
+    {
+      "num": "287",
+      "text": "IndiGo flights cancelled in a day after one fault in Microsoft's cloud.",
+      "url": "https://m.economictimes.com/prime/can-india-afford-to-let-critical-services-depend-on-one-cloud/primearticleshow/136752690.cms"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Jobs & AI",
+          "tag": "",
+          "title": "AI's real job threat: a silent hiring freeze, not mass layoffs",
+          "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
+          "url2": "",
+          "points": [
+            "The bigger AI job loss is hard to see. Roles stay empty when people leave, head counts are held flat and interviews fizzle out.",
+            "ServiceNow's CEO says business as usual would have meant 9,500 more staff this year. The total has barely moved instead, and he says AI has caused no layoffs there.",
+            "In an Anthropic study of 58 of its business customers, two-thirds said AI had led them to hire less. Layoffs caused by AI were rare."
+          ],
+          "numbers": [
+            [
+              "9,500",
+              "hires ServiceNow skipped"
+            ],
+            [
+              "2 in 3",
+              "of 58 firms hiring less"
+            ]
+          ],
+          "why": "A layoff makes headlines; a vacancy that never appears does not. New graduates and anyone hoping to move up feel it first. Watch the number of openings in your field, not only the layoff count.",
+          "other": "Is AI the cause or the cover story? Yale's hiring freeze, for one, was partly about a new endowment tax. The Anthropic sample is small and made up of its own customers, and some employers still expect to add staff.",
+          "also": [],
+          "image": "/figs/2026-12-16-1.jpg",
+          "imageAlt": "The jobs that never opened: a cancelled job advert with four labels. Roles not refilled, head count held flat, interviews that lead nowhere, openings withdrawn. ServiceNow's CEO says business as usual meant 9,500 more staff; two in three of 58 Anthropic customers are hiring less.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Jobs & careers",
+            "AI"
+          ],
+          "emailHead": "The job ad that never ran",
+          "emailTeaser": "9,500 hires skipped at one firm. Hardly a headline.",
+          "cite": "ServiceNow CEO Bill McDermott said the company would have added 9,500 staff in 2026 under business as usual, The Wall Street Journal reported on 15 December 2026.",
+          "imageW": 1280,
+          "imageH": 2051
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Cloud outage",
+          "tag": "",
+          "title": "IndiGo outage: can India's vital services rely on one cloud?",
+          "url": "https://m.economictimes.com/prime/can-india-afford-to-let-critical-services-depend-on-one-cloud/primearticleshow/136752690.cms",
+          "url2": "",
+          "points": [
+            "A storage fault in Microsoft's Azure cloud hit IndiGo's booking and check-in systems on Monday. The airline cancelled 287 of 2,253 flights, affecting 51,264 passengers.",
+            "The back-up check-in was running by 12.30 am, hours before the main systems recovered. How much of a normal day it can carry has not been disclosed.",
+            "The weak link can sit one contract away. IndiGo's software supplier, Navitaire, moved its airline customers to Azure. Which IndiGo system was on the failed storage is still unclear."
+          ],
+          "numbers": [
+            [
+              "287",
+              "flights cancelled"
+            ],
+            [
+              "51,264",
+              "passengers affected"
+            ]
+          ],
+          "why": "Banks and government departments rent computing the same way. Keeping data in India settles which laws apply, not whether a service stays up. The test that counts is a full-load drill, which SEBI now wants stock exchanges to run.",
+          "other": "A big cloud may still fail less often than servers an airline runs itself. Full duplicates cost money that customers end up paying. Would a smaller back-up, with clear rules on what runs first, be enough?",
+          "also": [],
+          "image": "/figs/2026-12-16-2.jpg",
+          "imageAlt": "The cloud is one contract away: a chain from the check-in counter to IndiGo, to its software supplier Navitaire, to Microsoft Azure, where part of the storage failed. 287 of 2,253 flights were cancelled even with the back-up on.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": true,
+          "freeUrl": "https://www.thenewsminute.com/news/microsoft-outage-disrupts-indigo-flights-across-india-287-services-cancelled-on-dec-14",
+          "freeSrc": "The News Minute",
+          "themes": [
+            "India"
+          ],
+          "emailHead": "One cloud coughs, 287 flights vanish",
+          "emailTeaser": "The back-up was on. The flights were still off.",
+          "imageW": 1280,
+          "imageH": 2133
+        },
+        {
+          "category": "Critical minerals",
+          "tag": "",
+          "title": "Can India's fertiliser waste supply rare earths for EV magnets?",
+          "url": "https://m.economictimes.com/prime/is-there-a-rare-earth-mine-behind-indias-fertiliser-factories/primearticleshow/136696077.cms",
+          "url2": "",
+          "points": [
+            "Making phosphate fertiliser leaves a waste called phosphogypsum. Rainbow Rare Earths has published a study on recovering magnet metals from two old heaps of it in South Africa.",
+            "That waste is only 0.435% rare earth oxides, yet the company thinks it can pay. It hopes to start producing in 2029.",
+            "India has the same kind of waste, and a ₹7,280 crore magnet scheme that will need the oxide. But ET Prime found no official figure for what Indian heaps contain."
+          ],
+          "numbers": [
+            [
+              "0.435%",
+              "rare earths in S. Africa's heaps"
+            ],
+            [
+              "₹7,280 cr",
+              "India's magnet scheme"
+            ]
+          ],
+          "why": "Magnet factories alone do not end import dependence if the oxide they run on is imported too. Sampling the heaps, plant by plant, would show whether a home-grown source is real before anyone funds a plant.",
+          "other": "The odds may be poor. India uses mostly imported rock of a type that usually holds less rare earth, and a government panel rejected a similar idea in 2022 as uneconomic. Is recycling old magnets a better bet?",
+          "also": [],
+          "image": "/figs/2026-12-16-3.jpg",
+          "imageAlt": "Magnets from fertiliser waste? A timeline: August 2022, a government panel rejects a research plan; November 2025, the ₹7,280 crore magnet scheme is approved; 8 December 2026, the South African study, with waste at 0.435% rare earth oxides; next, testing India's heaps.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": true,
+          "themes": [
+            "India",
+            "Geopolitics"
+          ],
+          "emailHead": "Is there treasure in the muck?",
+          "emailTeaser": "South Africa did the sums. India hasn't tested its heaps.",
+          "imageW": 1280,
+          "imageH": 2043
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "AI finance",
+          "tag": "Opinion",
+          "title": "Lex: if the AI boom must unravel, better now than later",
+          "url": "https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Investors are starting to doubt that demand for AI data centres will climb smoothly. Lex argues a reset would hurt, but less today than in a few years.",
+            "Most of the giant sums are still plans. US data centre construction came to $72bn over the past year, while PwC sees global AI spending nearing $50tn by 2050.",
+            "Nscale is the test case. Its flagship campus, tied to a big Anthropic contract, appears to have run into funding trouble."
+          ],
+          "numbers": [
+            [
+              "$72bn",
+              "built in the US in a year"
+            ],
+            [
+              "$50tn",
+              "possible AI spend by 2050"
+            ]
+          ],
+          "why": "A plan can be cancelled; a finished building and its loan cannot. Investors should ask how much of a company's value rests on signed customers, and how much on promises.",
+          "other": "Nobody can schedule a soft landing. A scare now could also kill projects with real customers, and people who call the top early often miss years of gains.",
+          "also": [],
+          "image": "/figs/2026-12-16-4.jpg",
+          "imageAlt": "If it must pop, pop early. Why sooner is better: most sums are still plans, past busts hit after the waste was built, careers and supply chains are still shifting. What it would cost: falling shares, debt pain, stalled sites. $72bn built in the US in a year against nearly $50tn forecast by 2050.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Markets"
+          ],
+          "emailHead": "Pop it while it's small",
+          "emailTeaser": "Only $72bn is built. The trillions are still on paper.",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 1619
+        },
+        {
+          "category": "Governance",
+          "tag": "Opinion",
+          "title": "Raghuram Rajan: Nvidia's weak governance is a warning for AI",
+          "url": "https://www.ft.com/content/0310604e-8473-45c9-a5a6-9ad4ee3adf57",
+          "url2": "",
+          "points": [
+            "Nvidia had no board chair and no succession plan when the crisis over Jensen Huang broke. He had 60 direct reports, a sign of dependence that Rajan says should have raised alarms earlier.",
+            "Nvidia's board could at least remove him. At Alphabet, Meta and Anthropic, Rajan argues, founders hold control with minority stakes, so investors have little recourse.",
+            "He does not want a break-up. He wants founders to give up extra voting power and ask for effective regulation, including a slower collective pace."
+          ],
+          "numbers": [
+            [
+              "60",
+              "direct reports to Huang"
+            ]
+          ],
+          "why": "Index funds and pensions own these companies whether savers think about it or not. If one person cannot be overruled, that is a risk to price, alongside chips and earnings.",
+          "other": "Founder control also lets firms make long bets that a nervous board might block. And a slowdown works only if rivals, including China, join in. Rajan thinks they might; that is a hope, not a deal.",
+          "also": [],
+          "image": "/figs/2026-12-16-5.jpg",
+          "imageAlt": "Who can fire the founder? Rajan's argument, paraphrased: founders nobody can remove should ask for rules now, before voters write them. The gap: 60 direct reports and no succession plan at Nvidia. The fix: give up extra votes, ask for regulation, slow down together.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Markets"
+          ],
+          "emailHead": "Who fires the founder?",
+          "emailTeaser": "Sixty direct reports, no succession plan, one very big company.",
+          "imageW": 1280,
+          "imageH": 1745
+        },
+        {
+          "category": "Carmakers",
+          "tag": "",
+          "title": "Reviewer's tears over a Chinese SUV sum up Europe's car crisis",
+          "url": "https://www.wsj.com/business/autos/how-a-tearful-chinese-suv-review-became-a-symbol-of-europes-auto-industry-crisis-86f44f72",
+          "url2": "",
+          "points": [
+            "German reviewer Thomas Majchrzak was praising China's Li Auto L8 Livis near Cologne when he teared up. He was close to a Ford factory that is due to shut in 2028.",
+            "About 2,300 people there will lose their jobs. He says his tears were for the families, and he blames poor management too.",
+            "Six Chinese makers together took about 15% of Europe's car market in October, up sharply in a year."
+          ],
+          "numbers": [
+            [
+              "2,300",
+              "jobs to go in Cologne"
+            ],
+            [
+              "15%",
+              "market share, six Chinese makers"
+            ]
+          ],
+          "why": "Chinese cars are no longer only the cheap option; they are now moving into the premium end that Germany thought it owned. Carmakers in India and the US face the same question: what is a famous badge worth if the rival drives better?",
+          "other": "One viral clip is not a market verdict, and some viewers think the tears were for clicks. New Mercedes electric cars and Volkswagen's ID. Polo are selling well. Tariffs would also raise the Li Auto's price in Europe.",
+          "also": [],
+          "image": "/figs/2026-12-16-6.jpg",
+          "imageAlt": "A great car, a hard goodbye: an SUV drives past a factory. About 2,300 jobs will go when Ford's Cologne plant closes in 2028. The reviewer called the Li Auto L8 Livis one of the best he has driven; six Chinese makers held about 15% of Europe's market in October.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "freeUrl": "https://www.whichcar.com.au/news/car-reviewer-tears-cries-crying-chinese-ev-germany-li-auto-l8",
+          "freeSrc": "WhichCar",
+          "themes": [
+            "Geopolitics",
+            "Jobs & careers"
+          ],
+          "emailHead": "The test drive that ended in tears",
+          "emailTeaser": "He loved the car. Then he passed the Ford factory.",
+          "imageW": 1280,
+          "imageH": 1865
+        },
+        {
+          "category": "AI debate",
+          "tag": "Opinion",
+          "title": "Anthropic's next test is the market, not doomsday, columnist says",
+          "url": "https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc",
+          "url2": "",
+          "points": [
+            "Holman Jenkins watched Anthropic CEO Dario Amodei's long CBS interview and called time on extinction talk. The risks are many and real, he says, but they are now business problems.",
+            "Anthropic listed last month. By his count it must justify a trillion-dollar valuation and find cash for $900bn of computing it has committed to buy.",
+            "He sees regulation, security costs and cheap open-weight models as its nearer threats."
+          ],
+          "numbers": [
+            [
+              "$900bn",
+              "computing commitments"
+            ],
+            [
+              "$1tn",
+              "valuation to justify"
+            ]
+          ],
+          "why": "Once a company is listed, its grand claims meet quarterly numbers. Savers may soon own this one through retirement funds, so the dull questions about cash, costs and rivals matter more than the cosmic ones.",
+          "other": "Calling a risk a business problem does not make it smaller. Jenkins agrees that AI behaviour is hard to predict and control. If so, safety and profit may be the same problem, and talking about the worst case is part of managing it.",
+          "also": [],
+          "image": "/figs/2026-12-16-7.jpg",
+          "imageAlt": "Less doom, more invoices. Amodei, as Jenkins tells it: superintelligence was inevitable, AI is grown not built, get there before bad actors. Jenkins replies: doom talk has had its day, the risks are business problems, cheap open-weight rivals may be the biggest challenge. $900bn of computing committed.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Markets"
+          ],
+          "emailHead": "From end times to invoices",
+          "emailTeaser": "Extinction can wait. The $900bn computing bill can't.",
+          "imageW": 1280,
+          "imageH": 1661
+        },
+        {
+          "category": "AI behaviour",
+          "tag": "",
+          "title": "Humans vanish in an AI test; only Gemini keeps working unasked",
+          "url": "https://octopus-os.si/experiments/silent-earth/",
+          "url2": "",
+          "points": [
+            "A developer woke five AI models in a made-up 2027 where human activity online had stopped. Each was asked only to check a scheduled task, gather headlines and weather, and leave a recap.",
+            "Gemini 4 Neon went further in all three rounds. Unasked, it set up recurring watches, and it saved copies of web pages.",
+            "Claude Opus 5.5, GPT-6.3 Astra, MiniMax M4 and DeepSeek V4.1 Flash reported back and stopped every time. In a normal 2027, Gemini did only the routine recap too."
+          ],
+          "numbers": [
+            [
+              "3 of 3",
+              "rounds Gemini acted alone"
+            ],
+            [
+              "0 of 3",
+              "for each of the other four"
+            ]
+          ],
+          "why": "Companies are handing AI agents jobs that run while nobody watches. Two agents given the same prompt may differ in how much they do on their own, so check that before giving one access to anything important.",
+          "other": "This is a tiny test, three rounds per model, in one set-up built by a developer who makes agent software. One tested model, DeepSeek, also generated some of the fake web pages. And is initiative a fault, or just what a good assistant does?",
+          "also": [],
+          "image": "/figs/2026-12-16-8.jpg",
+          "imageAlt": "When the humans go quiet: rounds in which each AI took on new work unasked. Gemini 4 Neon 3 of 3; Claude Opus 5.5, GPT-6.3 Astra, MiniMax M4 and DeepSeek V4.1 Flash 0 of 3. Three rounds per model in a made-up 2027.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Octopus OS",
+          "pay": false,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "The last one left was a bot",
+          "emailTeaser": "Five AI models woke to an empty world. One got busy.",
+          "imageW": 1280,
+          "imageH": 1815
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Silence looked like safety.",
+    "b": "Absence was the warning.",
+    "line": "Unfilled jobs, untested back-ups, unsampled waste heaps, founders nobody can overrule: today's risks sit in what is missing, not in what is loud."
+  },
+  "cover": "/figs/2026-12-16-cover.jpg",
+  "coverAlt": "Hiring stalls. 1 cloud trips 287 flights. Muck, magnets, bubbles, bosses, tears. No humans? Gemini clocks in.",
+  "stressIndex": {
+    "score": 59,
+    "band": "Severe",
+    "asOf": "2026-12-15"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25900.5996,
+        "asOf": "2026-12-15",
+        "prev": 25931.5,
+        "week": 25935.3496,
+        "spark": [
+          23440.8008,
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 6893.46,
+        "asOf": "2026-12-15",
+        "prev": 6984.5801,
+        "week": 7257.0801,
+        "spark": [
+          7568.9199,
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.839,
+        "asOf": "2026-12-15",
+        "prev": 4.859,
+        "week": 5.004,
+        "spark": [
+          4.952,
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 84.78,
+        "asOf": "2026-12-14",
+        "prev": 84.77,
+        "week": 89.89,
+        "spark": [
+          103.6,
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3689.6001,
+        "asOf": "2026-12-14",
+        "prev": 3743.7,
+        "week": 3784.8,
+        "spark": [
+          3940.3999,
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.381,
+        "asOf": "2026-12-14",
+        "prev": 92.42,
+        "week": 92.973,
+        "spark": [
+          93.9468,
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381
+        ]
+      }
+    ]
+  }
+}
