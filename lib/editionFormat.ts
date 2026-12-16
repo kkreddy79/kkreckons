@@ -27,6 +27,9 @@ export type Edition = {
 
 const PUBLISHERS: Record<string, string> = {
   "darioamodei.com": "Dario Amodei",
+  "thenewsminute.com": "The News Minute",
+  "whichcar.com.au": "WhichCar",
+  "octopus-os.si": "Octopus OS",
   "businesstoday.in": "Business Today",
   "bankofengland.co.uk": "Bank of England",
   "scottaaronson.blog": "Shtetl-Optimized (Scott Aaronson)",
