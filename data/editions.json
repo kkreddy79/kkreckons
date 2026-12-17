@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-17",
+    "slice": "EU opens to 99.5% of India's exports. Trust pays. The Fed feuds. Trees drink the savings. Bots as parents? No.",
+    "artifact": "https://claude.ai/artifact/9dJJ2RvKEyU5X5TFL1xbfR",
+    "readingMinutes": 7,
+    "image": "/figs/2026-12-17-1.jpg",
+    "cover": "/figs/2026-12-17-cover.jpg",
+    "coverAlt": "EU opens to 99.5% of India's exports. Trust pays. The Fed feuds. Trees drink the savings. Bots as parents? No.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "India and EU sign free trade deal covering 99.5% of Indian exports",
+        "category": "Trade",
+        "tag": "",
+        "url": "https://www.livemint.com/news/india-signs-landmark-eu-trade-pact-as-new-delhi-accelerates-global-trade-push-11797410091962.html",
+        "src": "Mint, The Economic Times and Bloomberg",
+        "pay": true,
+        "themes": [
+          "India",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Why trust at work belongs on the finance chief's desk",
+        "category": "Workplace",
+        "tag": "Opinion",
+        "url": "https://www.livemint.com/mint-lounge/ideas/people-strategy-employee-retention-experience-workplace-trust-business-performance-11797231433071.html",
+        "src": "Mint",
+        "pay": false,
+        "themes": [
+          "Jobs & careers",
+          "India"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Fed officials split on US jobs as most expect rate hikes in 2027",
+        "category": "US economy",
+        "tag": "",
+        "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams",
+        "src": "Axios",
+        "pay": false,
+        "themes": [
+          "Markets",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "China's great tree-planting drive is draining its deep water",
+        "category": "Climate",
+        "tag": "",
+        "url": "https://www.ft.com/content/28ebc3ff-3ac8-452a-9825-90651757c501",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Health & science",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "New ads put AI chatbots' worst replies in parents' mouths",
+        "category": "AI & children",
+        "tag": "",
+        "url": "https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html",
+        "src": "The New York Times",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "slice": "Hiring stalls. 1 cloud trips 287 flights. Muck, magnets, bubbles, bosses, tears. No humans? Gemini clocks in.",
     "artifact": "https://claude.ai/artifact/SVMSKEGpUYAoH9Uckte5Kj",
