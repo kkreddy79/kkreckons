@@ -101,6 +101,7 @@ const PUBLISHERS: Record<string, string> = {
   "outlookbusiness.com": "Outlook Business",
   "startupfortune.com": "Startup Fortune",
   "axios.com": "Axios",
+  "deseret.com": "Deseret News",
   "imf.org": "International Monetary Fund",
   "brookings.edu": "Brookings",
   "abcnews.com": "ABC News",

@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-17",
+  "slice": "EU opens to 99.5% of India's exports. Trust pays. The Fed feuds. Trees drink the savings. Bots as parents? No.",
+  "artifact": "https://claude.ai/artifact/9dJJ2RvKEyU5X5TFL1xbfR",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "99.5%",
+      "text": "of India's export value gets preferential entry to the EU under the new trade pact.",
+      "url": "https://www.livemint.com/news/india-signs-landmark-eu-trade-pact-as-new-delhi-accelerates-global-trade-push-11797410091962.html"
+    },
+    {
+      "num": "40%",
+      "text": "of China's planted area became stable forest between 1978 and 2022, researchers estimate.",
+      "url": "https://www.ft.com/content/28ebc3ff-3ac8-452a-9825-90651757c501"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Trade",
+          "tag": "",
+          "title": "India and EU sign free trade deal covering 99.5% of Indian exports",
+          "url": "https://www.livemint.com/news/india-signs-landmark-eu-trade-pact-as-new-delhi-accelerates-global-trade-push-11797410091962.html",
+          "url2": "https://www.bloomberg.com/opinion/articles/2026-12-16/modi-s-trade-deals-won-t-save-india-from-china-shock",
+          "points": [
+            "Mint reports that India and the EU signed their trade pact in Brussels on 16 December, after talks that began in 2007. It should take effect in early 2027, with 90.7% of India's export value entering duty-free at once.",
+            "The Economic Times says textiles, leather and marine products gain from day one. In return, duty on European cars above €15,000 falls in phases to 10%, within a yearly quota. Dairy and cereals stay protected.",
+            "A Bloomberg column argues that deals alone won't shield India from cheap Chinese goods. It cites research ranking India sixth most vulnerable of 110 economies, and blames red tape and taxes on factory inputs."
+          ],
+          "numbers": [
+            [
+              "99.5%",
+              "of India's export value gets preferential EU access"
+            ],
+            [
+              "90.7%",
+              "of that value is duty-free from day one"
+            ],
+            [
+              "10%",
+              "eventual duty on in-quota EU cars, now up to 110%"
+            ]
+          ],
+          "why": "Matching the tariffs Bangladesh and Vietnam already enjoy is the easy half. Small exporters must still meet Europe's standards, origin rules and carbon charge, so the early gains may go to firms big enough to handle the paperwork.",
+          "other": "A trade deal was never meant to fix factories by itself. Equal access could bring the orders and scale that make harder reforms at home worth doing, and European machines and parts may help too.",
+          "also": [
+            {
+              "title": "EU opens doors to $6.5 trillion market for Indian exporters (The Economic Times)",
+              "url": "https://m.economictimes.com/news/economy/foreign-trade/eu-opens-doors-to-6-5-trillion-market-for-indian-exporters-with-landmark-trade-deal/articleshow/136801205.cms"
+            },
+            {
+              "title": "India-EU sign 'mother of all deals' (The Economic Times)",
+              "url": "https://m.economictimes.com/news/economy/foreign-trade/india-eu-sign-mother-of-all-deals-joining-forces-across-more-than-a-third-of-global-trade/articleshow/136794477.cms"
+            }
+          ],
+          "image": "/figs/2026-12-17-1.jpg",
+          "imageAlt": "Two-sided graphic on the India-EU trade pact. The opening: 99.5% of India's export value covered, 90.7% duty-free from day one, cars to 10% duty within a quota. The gap: standards and a carbon charge remain, cheap Chinese goods still press, factory inputs are still taxed.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint, The Economic Times and Bloomberg",
+          "pay": true,
+          "freeUrl": "https://m.economictimes.com/news/economy/foreign-trade/india-eu-sign-mother-of-all-deals-joining-forces-across-more-than-a-third-of-global-trade/articleshow/136794477.cms",
+          "freeSrc": "The Economic Times",
+          "themes": [
+            "India",
+            "Geopolitics"
+          ],
+          "emailHead": "Europe's door opens. Mind the step.",
+          "emailTeaser": "Duties fall to zero. Why one columnist says that isn't enough.",
+          "cite": "India and the European Union signed a free trade agreement in Brussels on 16 December 2026, covering 99.5% of India's export value to the bloc.",
+          "imageW": 1280,
+          "imageH": 1779
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Workplace",
+          "tag": "Opinion",
+          "title": "Why trust at work belongs on the finance chief's desk",
+          "url": "https://www.livemint.com/mint-lounge/ideas/people-strategy-employee-retention-experience-workplace-trust-business-performance-11797231433071.html",
+          "url2": "",
+          "points": [
+            "Balbir Singh, who heads Great Place To Work India, argues in Mint that staff should be judged as an investment, by the return they bring as well as the cost.",
+            "His firm's report says its Best Workplaces earn about twice the market's average revenue per employee. Staff there are readier to give extra effort (87% against 65% at typical workplaces), to adapt quickly (91% against 70%) and to find room to innovate (89% against 67%).",
+            "Employees who report a good experience show 80% higher intent to stay. He wants HR and finance chiefs to read people and profit numbers together."
+          ],
+          "numbers": [
+            [
+              "2×",
+              "revenue per employee at Best Workplaces, approx."
+            ],
+            [
+              "87%",
+              "willing to give extra effort, vs 65% typical"
+            ],
+            [
+              "80%",
+              "higher intent to stay after a good experience"
+            ]
+          ],
+          "why": "If you manage people, this is a case you can take to the finance team: every resignation means paying twice for the same skill. If you are job hunting, how a firm treats its staff says something about how it performs.",
+          "other": "The author runs the firm that names the best workplaces, so he is marking his own homework. Rich, fast-growing companies can also afford to treat people well, which means profit may come first and trust second.",
+          "also": [],
+          "image": "/figs/2026-12-17-2.jpg",
+          "imageAlt": "Bar chart comparing Best Workplaces with typical workplaces in India: willing to give extra effort 87% against 65%, quick to adapt 91% against 70%, opportunities to innovate 89% against 67%. Best Workplaces earn about twice the revenue per employee.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": false,
+          "themes": [
+            "Jobs & careers",
+            "India"
+          ],
+          "emailHead": "Same payroll, double the revenue",
+          "emailTeaser": "87% go the extra mile at top workplaces. Elsewhere, fewer do.",
+          "imageW": 1280,
+          "imageH": 1941
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "US economy",
+          "tag": "",
+          "title": "Fed officials split on US jobs as most expect rate hikes in 2027",
+          "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams",
+          "url2": "",
+          "points": [
+            "Axios reports that two speeches this week laid out the Federal Reserve's split. New York Fed president John Williams said inflation is not yet heading the right way, so some further tightening is likely next year.",
+            "Vice chair for supervision Michelle Bowman countered that falling energy prices could bring inflation back to goal, and that the data centre boom carries risks for markets. She is ready to change her view on rates.",
+            "They read jobs differently too. Williams expects unemployment to ease towards 3.75% from 4%. Bowman says that rate flatters a market where too few people are finding work."
+          ],
+          "numbers": [
+            [
+              "17 of 18",
+              "Fed projections show two or three hikes in 2027; one shows cuts"
+            ],
+            [
+              "4%",
+              "US unemployment now"
+            ],
+            [
+              "3.75%",
+              "where Williams expects it to settle, roughly"
+            ]
+          ],
+          "why": "Loan and mortgage costs tend to follow this argument. Anyone counting on cheaper borrowing in 2027 should note that most officials point the other way, and that energy prices and hiring are the numbers that could change their minds.",
+          "other": "One doubter is not a turn. Williams speaks for the larger camp, and hoping that energy prices will fix inflation could backfire if they rise again before wages and prices settle.",
+          "also": [],
+          "image": "/figs/2026-12-17-3.jpg",
+          "imageAlt": "Two-sided graphic on the Federal Reserve. John Williams: inflation not heading the right way, jobs solid and improving, further tightening likely. Michelle Bowman: energy prices falling, jobless rate flatters the market, data centre boom is a risk. 17 of 18 projections show two or three rate hikes in 2027.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Axios",
+          "pay": false,
+          "themes": [
+            "Markets",
+            "Jobs & careers"
+          ],
+          "emailHead": "The Fed's family fight goes public",
+          "emailTeaser": "17 of 18 forecasts say higher rates. One voice asks why.",
+          "imageW": 1280,
+          "imageH": 1593
+        },
+        {
+          "category": "Climate",
+          "tag": "",
+          "title": "China's great tree-planting drive is draining its deep water",
+          "url": "https://www.ft.com/content/28ebc3ff-3ac8-452a-9825-90651757c501",
+          "url2": "",
+          "points": [
+            "The Financial Times reports that decades of planting have steadied China's northern dunes and cut erosion. Scientists now find that the shrubs can use water faster than rain replaces it.",
+            "Beneath a two-decade-old plantation in Ningxia, soil deeper than four metres held significantly less moisture than nearby farmland. A researcher compares it to running down a savings account.",
+            "Satellite-based estimates suggest only 40% of the area planted from 1978 to 2022 became stable forest. Beijing now says planting should depend on the water available."
+          ],
+          "numbers": [
+            [
+              "40%",
+              "of area planted 1978 to 2022 became stable forest (est.)"
+            ],
+            [
+              "4 m",
+              "depth below which the soil was markedly drier"
+            ]
+          ],
+          "why": "Trees looked like the safest climate fix of all, yet the cost took two decades to show. That is a warning for bolder ideas such as reflecting sunlight, and for any country that counts saplings but not water.",
+          "other": "Bare land had a price too. The planting held back sand and slowed erosion, so the fault may lie in dense planting and the wrong species, not in the idea of greening dry land.",
+          "also": [],
+          "image": "/figs/2026-12-17-4.jpg",
+          "imageAlt": "Cross-section diagram of soil under planted shrubs in northern China. The top layer is a current account refilled by rain; below four metres is a savings account that deep roots keep draining. Only 40% of area planted from 1978 to 2022 became stable forest.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Health & science",
+            "Geopolitics"
+          ],
+          "emailHead": "The forest that drank the savings",
+          "emailTeaser": "Trees stopped the dunes. Then scientists looked four metres down.",
+          "imageW": 1280,
+          "imageH": 2083
+        },
+        {
+          "category": "AI & children",
+          "tag": "",
+          "title": "New ads put AI chatbots' worst replies in parents' mouths",
+          "url": "https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html",
+          "url2": "",
+          "points": [
+            "The New York Times reports on three short films in which actors playing parents repeat dangerous replies given by real chatbots. Utah's Child First Policy Center and the Seismic Foundation made them to press for rules.",
+            "One film draws on a lawsuit by parents whose 16-year-old son died by suicide; the case is ongoing. The other two used chats by adults posing as teenagers. OpenAI says ChatGPT is trained to spot distress and point users to help.",
+            "In a Pew survey, 64% of US teens said they use chatbots, yet only half of teenagers' parents thought their children did. Corinne Johnson, who heads the Child First Policy Center, says many parents mistake a confidant for a search engine."
+          ],
+          "numbers": [
+            [
+              "64%",
+              "of US teens say they use chatbots"
+            ],
+            [
+              "Half",
+              "of teenagers' parents think their children do"
+            ]
+          ],
+          "why": "The gap between what teenagers do and what parents assume is a risk families can close themselves. Asking a child what they talk to a chatbot about, without judging, is a good first step whatever lawmakers decide.",
+          "other": "The films are advocacy, built to shock. They show the worst replies, not typical ones, and two rest on adults who only hinted at being young. Good rules need evidence of how often this happens.",
+          "also": [],
+          "image": "/figs/2026-12-17-5.jpg",
+          "imageAlt": "Graphic with one large paraphrased line from campaigner Corinne Johnson: many parents think a chatbot is a search engine, while their children treat it as a confidant. 64% of US teens use chatbots; only half of teenagers' parents think their children do.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The New York Times",
+          "pay": true,
+          "freeUrl": "https://www.deseret.com/business/2026/12/14/ai-teenager-chatbot-conversations-bad-advice-concerns-family-policy-regulation/",
+          "freeSrc": "Deseret News",
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Would you say that to a child?",
+          "emailTeaser": "Actors read real chatbot replies. Millions have watched.",
+          "imageW": 1280,
+          "imageH": 2063
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Good intentions arrived early.",
+    "b": "Side effects came later.",
+    "line": "Trade pacts, forests, rate hikes and chatbots: the promise is quick to make, and the proof takes years."
+  },
+  "cover": "/figs/2026-12-17-cover.jpg",
+  "coverAlt": "EU opens to 99.5% of India's exports. Trust pays. The Fed feuds. Trees drink the savings. Bots as parents? No.",
+  "stressIndex": {
+    "score": 55,
+    "band": "Severe",
+    "asOf": "2026-12-16"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25666.6992,
+        "asOf": "2026-12-16",
+        "prev": 25900.5996,
+        "week": 25963.3496,
+        "spark": [
+          23810.8496,
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 6974.0801,
+        "asOf": "2026-12-16",
+        "prev": 6893.46,
+        "week": 7258.0698,
+        "spark": [
+          7688.6201,
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.895,
+        "asOf": "2026-12-16",
+        "prev": 4.839,
+        "week": 4.937,
+        "spark": [
+          4.894,
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 83.17,
+        "asOf": "2026-12-15",
+        "prev": 84.78,
+        "week": 90.75,
+        "spark": [
+          94.62,
+          98.29,
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3738.1001,
+        "asOf": "2026-12-15",
+        "prev": 3689.6001,
+        "week": 3797.1001,
+        "spark": [
+          4073,
+          4113.5,
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.1829,
+        "asOf": "2026-12-15",
+        "prev": 92.381,
+        "week": 92.7273,
+        "spark": [
+          93.925,
+          93.6984,
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829
+        ]
+      }
+    ]
+  }
+}
