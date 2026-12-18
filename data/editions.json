@@ -1,5 +1,81 @@
 [
   {
+    "date": "2026-12-18",
+    "slice": "Bank hackers bring AI. Fridges need licences. Australia sheds 36t gold. Robots clock in. Next: state-owned AI?",
+    "artifact": "https://claude.ai/artifact/XoWuWFHfGE367XwCNNs8rj",
+    "readingMinutes": 6,
+    "image": "/figs/2026-12-18-1.jpg",
+    "cover": "/figs/2026-12-18-cover.jpg",
+    "coverAlt": "Bank hackers bring AI. Fridges need licences. Australia sheds 36t gold. Robots clock in. Next: state-owned AI?",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "US banks face AI-fuelled cyberattacks suspected from China",
+        "category": "Cyber security",
+        "tag": "",
+        "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+        "src": "The Wall Street Journal and Financial Times",
+        "pay": true,
+        "themes": [
+          "Banking",
+          "AI"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Why a US export rule on quantum fridges matters for India",
+        "category": "Quantum tech",
+        "tag": "Explainer",
+        "url": "https://m.economictimes.com/prime/what-does-a-refrigerator-have-to-do-with-building-a-code-breaking-computer/primearticleshow/136820895.cms",
+        "src": "The Economic Times",
+        "pay": true,
+        "themes": [
+          "India",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Australia sells gold as China keeps buying: what it means",
+        "category": "Gold",
+        "tag": "Explainer",
+        "url": "https://m.economictimes.com/prime/australia-sells-china-buys-what-central-bank-moves-mean-for-gold/primearticleshow/136786199.cms",
+        "src": "The Economic Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Personal finance"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "AI's next frontier is the factory floor, the FT argues",
+        "category": "Robotics",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Stephen Roach: nationalise America's AI industry, for now",
+        "category": "AI policy",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "slice": "EU opens to 99.5% of India's exports. Trust pays. The Fed feuds. Trees drink the savings. Bots as parents? No.",
     "artifact": "https://claude.ai/artifact/9dJJ2RvKEyU5X5TFL1xbfR",
