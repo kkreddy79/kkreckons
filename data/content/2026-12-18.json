@@ -1,0 +1,471 @@
+{
+  "date": "2026-12-18",
+  "slice": "Bank hackers bring AI. Fridges need licences. Australia sheds 36t gold. Robots clock in. Next: state-owned AI?",
+  "artifact": "https://claude.ai/artifact/XoWuWFHfGE367XwCNNs8rj",
+  "readingMinutes": 6,
+  "callouts": [
+    {
+      "num": "36 t",
+      "text": "Australia's central bank sold nearly half its gold, its first sale since 1997.",
+      "url": "https://m.economictimes.com/prime/australia-sells-china-buys-what-central-bank-moves-mean-for-gold/primearticleshow/136786199.cms"
+    },
+    {
+      "num": "1,500 W",
+      "text": "Helium coolers this big now need a US licence, amid code-breaking quantum fears.",
+      "url": "https://m.economictimes.com/prime/what-does-a-refrigerator-have-to-do-with-building-a-code-breaking-computer/primearticleshow/136820895.cms"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Cyber security",
+          "tag": "",
+          "title": "US banks face AI-fuelled cyberattacks suspected from China",
+          "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+          "url2": "https://www.ft.com/content/76e1fe0b-338c-4afb-9da8-17d5bc9f2f33?syn-25a6b1a6=1",
+          "points": [
+            "The Wall Street Journal reports that several big US banks have concluded, with high probability, that China and other state actors are behind much of a recent wave of AI-accelerated attacks, apparently seeking intelligence on the financial system. China's embassy says it does not condone hacking.",
+            "Regulators told senators banking is among the most fortified sectors, yet executives admit nonstop AI-driven patching can itself cause outages, and security spending has weighed on bank shares.",
+            "In an FT column, John Thornhill argues AI labs break windows and then sell the glass: high-risk software flaws disclosed each month rose from 131 to 350 this year."
+          ],
+          "numbers": [
+            [
+              "131→350",
+              "high-risk flaws disclosed a month, Jan to Aug"
+            ]
+          ],
+          "why": "Your deposits are insured, but the bill for AI-era defence lands somewhere: in fees, outages or thinner shareholder returns. Tools sold as productivity boosters are forcing everyone to spend just to stand still.",
+          "other": "Defenders get the same AI. Banks have deep budgets, examiners on site and frontier models of their own, and newer cloud-based security may tip the balance back. Today's spending surge could look like Y2K in hindsight: costly, then forgotten.",
+          "also": [],
+          "image": "/figs/2026-12-18-1.jpg",
+          "imageAlt": "Two sides graphic: Banks face AI-speed attacks. The worry: big banks link attacks to China and other states, patching causes outages, defence acts as a tax on AI's gains. The defence: banking is heavily fortified, banks use their own frontier AI, deposits are insured. High-risk flaws disclosed a month rose from 131 to 350, January to August 2026.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal and Financial Times",
+          "pay": true,
+          "themes": [
+            "Banking",
+            "AI"
+          ],
+          "emailHead": "Extinguishers, sold by the arsonists",
+          "emailTeaser": "Banks blame state hackers; a columnist blames the AI labs.",
+          "imageW": 1280,
+          "imageH": 1849
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Quantum tech",
+          "tag": "Explainer",
+          "title": "Why a US export rule on quantum fridges matters for India",
+          "url": "https://m.economictimes.com/prime/what-does-a-refrigerator-have-to-do-with-building-a-code-breaking-computer/primearticleshow/136820895.cms",
+          "url2": "",
+          "points": [
+            "From 15 December the US requires a licence to export closed-loop helium refrigeration plants that remove at least 1,500 watts of heat at 4.5 kelvin, arguing code-breaking quantum computers will need millions of qubits and cooling on that scale.",
+            "The rule can reach foreign-made plants with enough controlled US content or technology, but not a European plant built without either. Physics projects such as CERN use systems this size too.",
+            "India can use an exception for these big plants, but a 2024 US rule on lab cryogenic refrigerators still needs individual licences, which is one reason DRDO is backing Rajasthan start-up Zero mK India to build one at home."
+          ],
+          "numbers": [
+            [
+              "1,500 W",
+              "cooling at 4.5 K that triggers a licence"
+            ],
+            [
+              "20 mK",
+              "target for DRDO's home-built fridge"
+            ]
+          ],
+          "why": "Quantum ambitions can stall on unglamorous kit. India's National Quantum Mission relies on cooling hardware it mostly imports, so a home-built dilution refrigerator matters as much as any chip.",
+          "other": "The reach is limited: suppliers with no US content sit outside the rule, and India keeps an exception for the large plants. Rivals may simply buy elsewhere, so the heaviest cost could land on legitimate labs rather than adversaries.",
+          "also": [],
+          "image": "/figs/2026-12-18-2.jpg",
+          "imageAlt": "Diagram: The fridge that guards secrets. A large helium plant (1,500 W at 4.5 K, now licensed) feeds a dilution refrigerator that cools a quantum chip. US-made plants: yes; plants with enough US parts: often; no US input: outside the rule. India: DRDO backs Zero mK India to build a 20 mK fridge.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": true,
+          "freeUrl": "https://bis.gov/node/7383",
+          "freeSrc": "Bureau of Industry and Security",
+          "themes": [
+            "India",
+            "Geopolitics"
+          ],
+          "emailHead": "The fridge that guards secrets",
+          "emailTeaser": "Why a 1,500-watt helium cooler now needs a US licence.",
+          "imageW": 1280,
+          "imageH": 2327
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Gold",
+          "tag": "Explainer",
+          "title": "Australia sells gold as China keeps buying: what it means",
+          "url": "https://m.economictimes.com/prime/australia-sells-china-buys-what-central-bank-moves-mean-for-gold/primearticleshow/136786199.cms",
+          "url2": "",
+          "points": [
+            "The Reserve Bank of Australia sold about 36 of its 80 tonnes of gold, its first sale since 1997, because the rally had swollen gold's share of its reserves. It says the sale was not a call on prices; gold now has a 10% benchmark.",
+            "Ghana, Azerbaijan's oil fund and Kazakhstan also trimmed holdings to stay within their own limits, while Türkiye and Russia sold because they needed cash.",
+            "Buyers returned as prices fell from the January peak: China has bought for 25 straight months and Poland hit its 700-tonne target. Much official buying is never announced."
+          ],
+          "numbers": [
+            [
+              "36 t",
+              "sold by Australia, first since 1997"
+            ],
+            [
+              "US$4,140",
+              "average price it got per ounce"
+            ]
+          ],
+          "why": "For anyone holding gold, the sellers are following rules rather than fleeing, and the biggest buyers buy for strategy, not next month's price. That makes central banks more of a cushion than a trapdoor.",
+          "other": "Rule-based selling cuts both ways: if prices jump again, Australia and others will trim again, and nobody yet knows whether this makes gold calmer or jumpier. Interest rates, the dollar and fund flows may matter more than any central bank.",
+          "also": [],
+          "image": "/figs/2026-12-18-3.jpg",
+          "imageAlt": "Chart: Australia sells, China shops. Reserve Bank of Australia gold: 80 tonnes held since 1997, 36 sold, about 44 left. New 10% benchmark, average price US$4,140 an ounce, previous sale 1997. China has bought for 25 months; Poland reached its 700-tonne target.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": true,
+          "freeUrl": "https://www.kitco.com/news/article/2026-12-15/rba-sells-nearly-half-its-gold-reserves-maintains-10-position",
+          "freeSrc": "Kitco",
+          "themes": [
+            "Markets",
+            "Personal finance"
+          ],
+          "emailHead": "Australia sells, China shops",
+          "emailTeaser": "Why 36 tonnes left Australia's vault, and who bought.",
+          "imageW": 1280,
+          "imageH": 2013
+        },
+        {
+          "category": "Robotics",
+          "tag": "Opinion",
+          "title": "AI's next frontier is the factory floor, the FT argues",
+          "url": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "An FT editorial argues the biggest gains from smart robots will come in factories, where controlled settings let firms build specialised machines that outdo people on speed and precision, rather than humanoids.",
+            "Early results are promising: Foxconn's self-adjusting robot arms cut assembly cycle times by up to 30%, and Siemens more than doubled productivity on one packaging line.",
+            "The board says such robots could ease labour shortages in ageing rich countries and bring strategic production home, but models, data, hardware and worker anxiety all need work first."
+          ],
+          "numbers": [],
+          "why": "Office AI gets the headlines, but most of the world's working time still goes into moving physical things. Cheaper small-batch factories would reshape where goods are made, which matters for India's manufacturing push as much as for Europe's.",
+          "other": "Dark factories have been promised for decades. Retooling is slow and costly, investment is still small, and automation that eases shortages in Germany or Japan could squeeze jobs in countries that compete on cheap labour.",
+          "also": [],
+          "image": "/figs/2026-12-18-4.jpg",
+          "imageAlt": "One big line: AI gets a spanner. The FT editorial board's argument, paraphrased: the richest prize for smart robots is the factory floor. Early gains: Foxconn cut assembly time by up to 30%, Siemens more than doubled output on a packaging line. Still needed: models and data, hardware at scale, retooled plants and answers for workers.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Jobs & careers"
+          ],
+          "emailHead": "Robots swap chatbots for spanners",
+          "emailTeaser": "Up to 30% faster assembly at Foxconn, says the FT.",
+          "imageW": 1280,
+          "imageH": 1907
+        },
+        {
+          "category": "AI policy",
+          "tag": "Opinion",
+          "title": "Stephen Roach: nationalise America's AI industry, for now",
+          "url": "https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25",
+          "url2": "",
+          "points": [
+            "Yale's Stephen Roach, a former Morgan Stanley Asia chair who has never backed nationalisation before, says US frontier AI labs and the Nvidia-centred supply chain should be taken over, or held through golden shares or dual-class stakes.",
+            "His case: a data-centre build-out he puts at 3.6% of GDP over 2025-32, about triple past tech booms, plus governance failures, weak export-control enforcement and the labs' own extinction warnings.",
+            "He concedes it would likely trigger a market plunge and recession, calls it a temporary way to buy time, and invokes the 1955 Russell-Einstein manifesto."
+          ],
+          "numbers": [],
+          "why": "When a lifelong believer in markets calls for state ownership, worry about AI's money and safety has moved from the fringe to the FT's opinion pages. Investors heavy in AI stocks should note how mainstream the argument has become.",
+          "other": "Governments rarely run fast-moving technology well, and Roach himself doubts the current administration. State control could slow innovation and hand ground to China without making AI any safer.",
+          "also": [],
+          "image": "/figs/2026-12-18-5.jpg",
+          "imageAlt": "Picture tiles: Roach: nationalise AI. Economy: data-centre build-out at 3.6% of GDP over 2025-32. Markets: hyperscaler cash flow turning negative. Governance: weak export controls. Existential: labs warn of extinction. Remedy: nationalisation or golden shares, with an expected market plunge.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "A free-marketeer wants the state in",
+          "emailTeaser": "Roach makes AI his one case for nationalisation.",
+          "imageW": 1280,
+          "imageH": 2175
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Locks got smarter.",
+    "b": "Burglars got there first.",
+    "line": "From bank vaults to gold vaults to quantum fridges, today is about who controls the tools of safety, and what that control quietly costs."
+  },
+  "cover": "/figs/2026-12-18-cover.jpg",
+  "coverAlt": "Bank hackers bring AI. Fridges need licences. Australia sheds 36t gold. Robots clock in. Next: state-owned AI?",
+  "stressIndex": {
+    "score": 49,
+    "band": "Elevated",
+    "asOf": "2026-12-17"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25660.25,
+        "asOf": "2026-12-17",
+        "prev": 25666.6992,
+        "week": 25719.4492,
+        "spark": [
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7196.6001,
+        "asOf": "2026-12-17",
+        "prev": 6974.0801,
+        "week": 7046.5698,
+        "spark": [
+          7353.73,
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.971,
+        "asOf": "2026-12-17",
+        "prev": 4.895,
+        "week": 4.929,
+        "spark": [
+          4.837,
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 89.66,
+        "asOf": "2026-12-17",
+        "prev": 86.18,
+        "week": 90.18,
+        "spark": [
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3734.6001,
+        "asOf": "2026-12-17",
+        "prev": 3638.8,
+        "week": 3745.8,
+        "spark": [
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.0952,
+        "asOf": "2026-12-17",
+        "prev": 92.01,
+        "week": 92.4976,
+        "spark": [
+          94.0338,
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952
+        ]
+      }
+    ]
+  }
+}
