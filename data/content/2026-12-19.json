@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-19",
+  "slice": "AI's 1% sprints. India's ₹12.2tn must pay. Hacks up 91x, doctors coach AI, bills clog repo. Scare: arrived.",
+  "artifact": "https://claude.ai/artifact/JaCW9NhRNYeU7bpiYfm2r2",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "₹17.1tn",
+      "text": "India's effective capex for FY27, or 4.4% of GDP once support to states is counted.",
+      "url": "https://www.livemint.com/opinion/online-views/india-infrastructure-assets-capital-expenditure-highways-airports-metro-lines-ports-logistics-11796908880418.html"
+    },
+    {
+      "num": "25%",
+      "text": "Rail's share of India's freight in FY26, against a 45% goal for 2030.",
+      "url": "https://www.livemint.com/opinion/online-views/indian-railways-has-spent-big-now-it-must-deliver-better-trains-faster-freight-11796893656699.html"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "AI outlook",
+          "tag": "Opinion",
+          "title": "Elad Gil predicts a 10x AI acceleration in 2027",
+          "url": "https://x.com/eladgil/status/2133665154470683001?a=cKYCSrYdzJz8ycnYMZY&s=46",
+          "url2": "",
+          "points": [
+            "Investor Elad Gil argues AI capability compounds while public understanding and adoption grow only linearly, opening an understanding gap and a deployment gap. By his reckoning the labs run about six months ahead of the rest of Bay Area AI.",
+            "He sees people splitting into a 99% who use chatbots, a 1% who go AI-native and move exponentially, and a 0.0001% inside frontier labs who see new models first. He expects agent swarms, more AI-driven cyber attacks and whole fields that suddenly flip in 2027.",
+            "His investing rule: pay exponential prices only for exponential companies. Startups that don't grow fast should give up quickly."
+          ],
+          "numbers": [
+            [
+              "6 months",
+              "labs' lead over the rest of Bay Area AI"
+            ],
+            [
+              "1%",
+              "AI natives he expects to race ahead"
+            ]
+          ],
+          "why": "If Gil is right, the gap that matters next year is not between countries or companies but between people who rebuild how they work around AI and those who wait for it to arrive.",
+          "other": "Gil calls these random musings, many probably wrong, and he invests in AI. A reply on X pointed out that some winners, Cognition among them, stuck with one idea for years instead of pivoting fast.",
+          "also": [],
+          "image": "/figs/2026-12-19-1.jpg",
+          "imageAlt": "Picture tiles: AI's 2027 runs at 10x speed, for a few. 99% use chatbots, 1% go AI-native, 0.0001% are frontier-lab insiders, and labs lead the rest of Bay Area AI by about six months.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Elad Gil on X",
+          "pay": false,
+          "themes": [
+            "AI",
+            "Jobs & careers"
+          ],
+          "emailHead": "AI's 99% and its 1%",
+          "emailTeaser": "Elad Gil says 2027 splits people into fast and slow",
+          "imageW": 1280,
+          "imageH": 1957
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Infrastructure",
+          "tag": "",
+          "title": "India's ₹12.2tn infrastructure push now has to pay off",
+          "url": "https://www.livemint.com/opinion/online-views/india-infrastructure-assets-capital-expenditure-highways-airports-metro-lines-ports-logistics-11796908880418.html",
+          "url2": "https://www.livemint.com/opinion/online-views/indian-railways-has-spent-big-now-it-must-deliver-better-trains-faster-freight-11796893656699.html",
+          "points": [
+            "Mint columnist Anshuman Magazine of CBRE notes the Centre's capex rose from about ₹2 trillion in FY15 to ₹12.2 trillion budgeted for FY27, and operational airports from 74 to 165; the test now is use, with only 32 of 111 national waterways running.",
+            "Vande Bharat project lead Sudhanshu Mani writes that Railways capex is nearly six times its 2014 level, yet rail's freight share slipped to about 25%.",
+            "Mint also reports the Adani Group, which runs eight airports, wants an airline. SpiceJet, a possible shortcut, hasn't flown since 3 December and has six aircraft left, and airport deals cap airline links at 10%."
+          ],
+          "numbers": [
+            [
+              "₹12.2tn",
+              "Centre's capex budgeted for FY27"
+            ],
+            [
+              "32 of 111",
+              "national waterways operating"
+            ]
+          ],
+          "why": "All three pieces ask the same question: India can now build airports, track and terminals, but returns hinge on operations, pricing and competition, the unglamorous work that follows the ribbon-cutting.",
+          "other": "Use often trails construction by years, Railways cut accident deaths to record lows in 2026, and an Adani airline could add capacity, though IndiGo's founder warns that an airport owner running a carrier could tilt access.",
+          "also": [
+            {
+              "title": "Adani's airline ambitions, SpiceJet's survival battle: Indian aviation braces for a turbulent 2027",
+              "url": "https://www.livemint.com/companies/news/indian-aviation-adani-spicejet-airline-business-2027-11796923331545.html"
+            }
+          ],
+          "image": "/figs/2026-12-19-2.jpg",
+          "imageAlt": "Chart: India built big, now it must make it pay. Centre's capex ₹2tn in FY15, ₹12.2tn budgeted for FY27, ₹17.1tn with support to states. Airports 74 to 165; SpiceJet has six aircraft left as Adani eyes an airline; rail freight share 25% against a 45% goal.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": false,
+          "themes": [
+            "India",
+            "Markets"
+          ],
+          "emailHead": "Built big. Now make it work.",
+          "emailTeaser": "Rail, roads and an Adani airline bid face the payoff test",
+          "imageW": 1280,
+          "imageH": 1851
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Cybersecurity",
+          "tag": "",
+          "title": "AI-assisted cyberattacks spread as US insurance claims hit a record",
+          "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131",
+          "url2": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94?syn-25a6b1a6=1",
+          "points": [
+            "The Wall Street Journal reports CEOs at the Yale CEO Summit swapping notes on a wave of hacks, many AI-assisted: some keep cyber negotiators on retainer, print key records on paper and plan for payroll outages. CrowdStrike saw AI-assisted intrusions rise 91-fold from July to November.",
+            "The Financial Times reports Marsh logged 141 US cyber insurance claims in one week, a record, and reinsurers have signalled higher rates and possibly less cover at January renewals.",
+            "Victims named include Visa, JPMorgan, Ryanair, Nestlé and DoorDash; specialist lawyers and response firms are stretched thin."
+          ],
+          "numbers": [
+            [
+              "91x",
+              "AI-assisted intrusions, Nov vs Jul (CrowdStrike)"
+            ]
+          ],
+          "why": "When insurers, lawyers and response teams all run short at once, a breach costs more for everyone, and cyber readiness moves from the IT budget to the board's list of operating risks.",
+          "other": "Tallies from firms that sell protection can amplify the alarm, and defenders, insurers among them, are now turning AI agents on the problem too; preparation, not panic, decides who stays open.",
+          "also": [],
+          "image": "/figs/2026-12-19-3.jpg",
+          "imageAlt": "Diagram: the hacking wave reaches the insurers. AI-assisted attackers hit companies and states, Marsh logs a record 141 US claims in a week, reinsurers signal higher rates; CEOs keep negotiators on retainer and print records; CrowdStrike saw a 91-fold rise in AI-assisted intrusions.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal and Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Markets"
+          ],
+          "emailHead": "Hackers everywhere, insurers stretched",
+          "emailTeaser": "AI-assisted attacks rattle CEOs and push claims to records",
+          "imageW": 1280,
+          "imageH": 2241
+        },
+        {
+          "category": "Health AI",
+          "tag": "",
+          "title": "Doctors fear AI could hurt patients but are training it anyway",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+          "url2": "",
+          "points": [
+            "Physician Jeffrey Huang spends about 20 hours a week teaching AI to read CT scans and MRIs, at $400 an hour. Platforms such as Micro1, which says it has signed up over 200,000 medical professionals, and Mercor supply doctors to AI developers.",
+            "Doctors interviewed fear errors \"no physician would make\" and a loss of skills; physicians at a Minnesota hospital named AI a top concern in a September strike.",
+            "Supporters point to AI already flagging possible strokes and sepsis in the background, and hope it widens access to care."
+          ],
+          "numbers": [
+            [
+              "$400",
+              "an hour for training medical AI"
+            ],
+            [
+              "200,000+",
+              "medical professionals on Micro1"
+            ]
+          ],
+          "why": "The people best placed to judge medical AI are being paid to build it, which may make the tools safer, but also speeds the automation many of them fear will deskill their profession.",
+          "other": "Training work gives doctors a say in safeguards, and the platforms say the aim is support, not replacement; the harder question is who checks the AI once it runs without a physician in the loop.",
+          "also": [],
+          "image": "/figs/2026-12-19-4.jpg",
+          "imageAlt": "Scene: doctors train the AI they fear. Physician Jeffrey Huang earns $400 an hour teaching AI to read scans; doctors sign up for a say in safety, but worry about errors no physician would make, deskilling, and a Minnesota strike over AI.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Guardian",
+          "pay": false,
+          "themes": [
+            "Health & science",
+            "AI"
+          ],
+          "emailHead": "Doctors coach the AI",
+          "emailTeaser": "Physicians earn $400 an hour teaching AI they distrust",
+          "imageW": 1280,
+          "imageH": 1851
+        },
+        {
+          "category": "US Treasury",
+          "tag": "Opinion",
+          "title": "US Treasury's bill binge is rattling short-term funding",
+          "url": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
+          "url2": "",
+          "points": [
+            "FT Alphaville's Robin Wigglesworth says Scott Bessent's Treasury leans even harder than Janet Yellen's on short-term bills, though he thinks the stealth QE label is overdone: the tilt mainly follows yields and demand.",
+            "Money market funds that buy bills also lend in repo, so a glut of bills leaves less cash for repo. Funding rates have turned choppy, and the Fed's standing repo facility was tapped for almost $65bn at the end of November.",
+            "The Fed has restarted small bill purchases, and banks expect bill sales to approach $1tn in 2027."
+          ],
+          "numbers": [],
+          "why": "Repo is the plumbing under the Treasury market and the leveraged hedge fund trades that support it; if funding gets pricier, a strategy meant to keep borrowing cheap could push costs up instead.",
+          "other": "Bills have made up a bigger share of US debt before, rollover risk for Washington is tiny, and JPMorgan expects the Fed's purchases to keep year-end funding orderly.",
+          "also": [],
+          "image": "/figs/2026-12-19-5.jpg",
+          "imageAlt": "Timeline: Washington's T-bill habit squeezes repo. From the 2024 stealth QE paper to the Fed's August pause, heavy repo facility use at end-November ($65bn), last week's restart of bill buying, and about $1tn of bills expected in 2027.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Markets"
+          ],
+          "emailHead": "Too many T-bills?",
+          "emailTeaser": "Washington's short-debt habit jolts the money markets",
+          "imageW": 1280,
+          "imageH": 2061
+        },
+        {
+          "category": "AI geopolitics",
+          "tag": "Opinion",
+          "title": "Gillian Tett: a small AI scare may be what unites Xi and Trump",
+          "url": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Citing Kevin Rudd, Gillian Tett writes that Xi Jinping's New Quality Productive Forces push bets AI can let state planning beat markets, while Donald Trump's team reads AI's boom as proof that capital markets win.",
+            "That ideological split makes joint safety work harder: Trump refused one-sided curbs on US AI at the recent G20, and Beijing already steers its own AI development.",
+            "She suggests only a shock may change this, as 2008 gave the G20 teeth, and hopes any cyber scare is frightening enough to unite leaders but not destructive."
+          ],
+          "numbers": [],
+          "why": "Investors tend to price the AI race as chips and tariffs; Tett's point is that a clash of economic systems makes a safety pact, and so the path of regulation, much harder to forecast.",
+          "other": "Kishore Mahbubani reads Xi's AI embrace as tactical rather than ideological, and China's fierce price wars, as in electric vehicles, suggest markets still do much of the allocating there.",
+          "also": [],
+          "image": "/figs/2026-12-19-6.jpg",
+          "imageAlt": "Two sides: bots or bureaucrats, AI's ideology clash. Beijing bets AI-driven planning beats markets under party control; Washington reads AI's boom as proof capital markets win and resists curbs. 2008 gave the G20 teeth.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "Bots versus bureaucrats",
+          "emailTeaser": "Why only a small AI scare might unite Xi and Trump",
+          "imageW": 1280,
+          "imageH": 1851
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Capacity got built.",
+    "b": "Payoff is still pending.",
+    "line": "From AI tools to railways, airports and hospitals, 2027 rewards those who put what exists to work and guard it, not those who announce the most."
+  },
+  "cover": "/figs/2026-12-19-cover.jpg",
+  "coverAlt": "AI's 1% sprints. India's ₹12.2tn must pay. Hacks up 91x, doctors coach AI, bills clog repo. Scare: arrived.",
+  "stressIndex": {
+    "score": 43,
+    "band": "Elevated",
+    "asOf": "2026-12-18"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25660.25,
+        "asOf": "2026-12-17",
+        "prev": 25666.6992,
+        "week": 25719.4492,
+        "spark": [
+          23960.5996,
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7301.3301,
+        "asOf": "2026-12-18",
+        "prev": 7196.6001,
+        "week": 7066.1699,
+        "spark": [
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.979,
+        "asOf": "2026-12-18",
+        "prev": 4.971,
+        "week": 4.883,
+        "spark": [
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 89.66,
+        "asOf": "2026-12-17",
+        "prev": 86.18,
+        "week": 90.18,
+        "spark": [
+          98.32,
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3734.6001,
+        "asOf": "2026-12-17",
+        "prev": 3638.8,
+        "week": 3745.8,
+        "spark": [
+          4074.8999,
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.2951,
+        "asOf": "2026-12-18",
+        "prev": 92.0952,
+        "week": 92.746,
+        "spark": [
+          94.24,
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951
+        ]
+      }
+    ]
+  }
+}
