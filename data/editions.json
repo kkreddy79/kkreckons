@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-19",
+    "slice": "AI's 1% sprints. India's ₹12.2tn must pay. Hacks up 91x, doctors coach AI, bills clog repo. Scare: arrived.",
+    "artifact": "https://claude.ai/artifact/JaCW9NhRNYeU7bpiYfm2r2",
+    "readingMinutes": 7,
+    "image": "/figs/2026-12-19-1.jpg",
+    "cover": "/figs/2026-12-19-cover.jpg",
+    "coverAlt": "AI's 1% sprints. India's ₹12.2tn must pay. Hacks up 91x, doctors coach AI, bills clog repo. Scare: arrived.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Elad Gil predicts a 10x AI acceleration in 2027",
+        "category": "AI outlook",
+        "tag": "Opinion",
+        "url": "https://x.com/eladgil/status/2133665154470683001?a=cKYCSrYdzJz8ycnYMZY&s=46",
+        "src": "Elad Gil on X",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "India's ₹12.2tn infrastructure push now has to pay off",
+        "category": "Infrastructure",
+        "tag": "",
+        "url": "https://www.livemint.com/opinion/online-views/india-infrastructure-assets-capital-expenditure-highways-airports-metro-lines-ports-logistics-11796908880418.html",
+        "src": "Mint",
+        "pay": false,
+        "themes": [
+          "India",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "AI-assisted cyberattacks spread as US insurance claims hit a record",
+        "category": "Cybersecurity",
+        "tag": "",
+        "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131",
+        "src": "The Wall Street Journal and Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Doctors fear AI could hurt patients but are training it anyway",
+        "category": "Health AI",
+        "tag": "",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+        "src": "The Guardian",
+        "pay": false,
+        "themes": [
+          "Health & science",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "US Treasury's bill binge is rattling short-term funding",
+        "category": "US Treasury",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Gillian Tett: a small AI scare may be what unites Xi and Trump",
+        "category": "AI geopolitics",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "slice": "Bank hackers bring AI. Fridges need licences. Australia sheds 36t gold. Robots clock in. Next: state-owned AI?",
     "artifact": "https://claude.ai/artifact/XoWuWFHfGE367XwCNNs8rj",
