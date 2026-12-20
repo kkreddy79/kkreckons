@@ -1,5 +1,104 @@
 [
   {
+    "date": "2026-12-20",
+    "slice": "AI guesses 4 of 5 PINs. Shells get 21 days. Shelves bare. Safety quits, AI whispers. Bills loom. Hold forever.",
+    "artifact": "https://claude.ai/artifact/6U3FEm4kCByL7NFGfJzxWE",
+    "readingMinutes": 9,
+    "image": "/figs/2026-12-20-1.jpg",
+    "cover": "/figs/2026-12-20-cover.jpg",
+    "coverAlt": "AI guesses 4 of 5 PINs. Shells get 21 days. Shelves bare. Safety quits, AI whispers. Bills loom. Hold forever.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "OpenAI's GPT-6.3 Astra rebuilds shredded files; Skydive acts as you",
+        "category": "AI and privacy",
+        "tag": "",
+        "url": "https://www.wsj.com/tech/ai/the-latest-privacy-nightmare-ai-can-read-shredded-documents-and-decode-passwords-ee95cd91",
+        "src": "The Wall Street Journal and Axios",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "A new rule to weed out listed shell companies: will it work this time?",
+        "category": "Market regulation",
+        "tag": "Opinion",
+        "url": "https://m.economictimes.com/prime/a-rule-to-weed-out-listed-shell-companies-will-it-work-this-time/primearticleshow/136866812.cms",
+        "src": "The Economic Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "India"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Hackers empty Woolworths shelves and leave farmers dumping milk",
+        "category": "Cyber security",
+        "tag": "",
+        "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "About two dozen AI safety leaders have quit top labs since June",
+        "category": "AI safety",
+        "tag": "",
+        "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+        "src": "Axios",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "2027 reckoning: shaky private firms and AI labs' cash gap",
+        "category": "Credit and AI finance",
+        "tag": "Opinion",
+        "url": "https://www.semafor.com/article/12/18/2026/the-year-the-can-kicking-will-stop",
+        "src": "Semafor",
+        "pay": false,
+        "themes": [
+          "Markets",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Talking to AI without a sound: a tooth sensor and silent speech",
+        "category": "Gadgets",
+        "tag": "Opinion",
+        "url": "https://www.livemint.com/ai/your-next-conversation-with-ai-could-be-silent-11797473675725.html",
+        "src": "Mint",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Health & science"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Be a Buffett of ideas: lasting change is rarer than trends suggest",
+        "category": "Ideas",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "slice": "AI's 1% sprints. India's ₹12.2tn must pay. Hacks up 91x, doctors coach AI, bills clog repo. Scare: arrived.",
     "artifact": "https://claude.ai/artifact/JaCW9NhRNYeU7bpiYfm2r2",
