@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-20",
+  "slice": "AI guesses 4 of 5 PINs. Shells get 21 days. Shelves bare. Safety quits, AI whispers. Bills loom. Hold forever.",
+  "artifact": "https://claude.ai/artifact/6U3FEm4kCByL7NFGfJzxWE",
+  "readingMinutes": 9,
+  "callouts": [
+    {
+      "num": "A$180m",
+      "text": "Woolworths' lost sales from 8 to 13 December after twin cyberattacks.",
+      "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535"
+    },
+    {
+      "num": "24",
+      "text": "Senior AI safety leavers at OpenAI, Anthropic and Google since June, per Axios.",
+      "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "AI and privacy",
+          "tag": "",
+          "title": "OpenAI's GPT-6.3 Astra rebuilds shredded files; Skydive acts as you",
+          "url": "https://www.wsj.com/tech/ai/the-latest-privacy-nightmare-ai-can-read-shredded-documents-and-decode-passwords-ee95cd91",
+          "url2": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+          "points": [
+            "The WSJ reports that OpenAI's GPT-6.3 Astra, out since 11 December, went viral as users showed it piecing shredded pages together, including snippets from the Epstein files. In one evaluator's test it guessed four of five phone passcodes from low-resolution thumb videos; at lip reading it got about a third of words right.",
+            "Axios tried OpenAI's Skydive, an agent that takes over your computer and acts as you. It moved through a bank portal, shopped on Amazon and opened news sites that block bots, though it asked users to log in to the bank themselves.",
+            "Researchers showed audio on a video call could make it open a website unbidden; OpenAI says it pauses before sensitive steps."
+          ],
+          "numbers": [
+            [
+              "4 of 5",
+              "passcodes guessed in one test"
+            ],
+            [
+              "~1/3",
+              "words right at lip reading"
+            ]
+          ],
+          "why": "Two old assumptions are failing together: that shredded paper is unreadable, and that whoever is logged in is a person. Banks, employers and households will need checks built for software that sees and acts like us.",
+          "other": "Many viral demos don't replicate: lip reading was far from usable, and rival models did worse on passcodes. Skydive's own guardrails held in Axios's tests. The risk is real but early, and security tends to adapt as each new threat appears.",
+          "also": [],
+          "image": "/figs/2026-12-20-1.jpg",
+          "imageAlt": "Two sides card: AI that sees and acts like you. What it can do: rebuilt shredded pages, guessed 4 of 5 passcodes from thumb videos, Skydive acts as the user on bank and shopping sites. Reality check: lip reading about a third of words right, Skydive pauses before sensitive steps, researchers urge caution on demos.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal and Axios",
+          "pay": true,
+          "freeUrl": "https://cryptobriefing.com/openai-gpt-63-astra-shredded-documents-privacy/",
+          "freeSrc": "Crypto Briefing",
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Your shredder just lost",
+          "emailTeaser": "AI pieced torn pages and guessed 4 of 5 passcodes",
+          "imageW": 1280,
+          "imageH": 1615
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Market regulation",
+          "tag": "Opinion",
+          "title": "A new rule to weed out listed shell companies: will it work this time?",
+          "url": "https://m.economictimes.com/prime/a-rule-to-weed-out-listed-shell-companies-will-it-work-this-time/primearticleshow/136866812.cms",
+          "url2": "",
+          "points": [
+            "Under circulars dated 14 December, NSE and BSE can suspend trading in a listed company and freeze its promoters' shares if its office, promoters, ownership, assets or business can't be verified. A notice puts new-share approvals on hold; the company gets 21 days to reply.",
+            "ET Prime tests the rule on Dhenu Buildcon, whose Mumbai office a SEBI site visit found inactive, after loans became shares leaving six allottees with about 99.7% of it. SEBI's prima facie view: the loans were round-tripped.",
+            "It argues the rule doesn't say how exchanges choose whom to check, and suggests surprise visits, independent auditors and checks before preferential issues, lessons from the 2017 drive against 331 suspected shells."
+          ],
+          "numbers": [
+            [
+              "21 days",
+              "to reply to a notice"
+            ],
+            [
+              "99.7%",
+              "Dhenu held by six allottees"
+            ]
+          ],
+          "why": "Small investors usually learn a stock was a shell only after the price collapses. Freezing promoters and pausing new-share approvals moves the cost back to insiders, provided exchanges go looking before the shares change hands.",
+          "other": "A genuine small company with a modest office and thin business is not a shell, and loose triggers could become a tool to harass it. Exchanges also lack search powers, so much still rests on SEBI acting fast.",
+          "also": [],
+          "image": "/figs/2026-12-20-2.jpg",
+          "imageAlt": "Timeline card: a rule to catch shells. From SEBI's 2017 curbs on 331 suspected shells, through BSE's December 2025 approval of Dhenu Buildcon's new shares, to the 14 December 2026 NSE and BSE rule; next question, who picks firms to check. Tiles: 21 days to reply, 99.7% held by six allottees.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": true,
+          "freeUrl": "https://taxguru.in/sebi/nse-issues-sop-trading-suspension-non-compliant-listed-companies.html",
+          "freeSrc": "NSE circular via Taxguru",
+          "themes": [
+            "Markets",
+            "India"
+          ],
+          "emailHead": "Ghost offices, frozen promoters",
+          "emailTeaser": "Exchanges get 21 days to test if a company is real",
+          "imageW": 1280,
+          "imageH": 1981
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Cyber security",
+          "tag": "",
+          "title": "Hackers empty Woolworths shelves and leave farmers dumping milk",
+          "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+          "url2": "",
+          "points": [
+            "Hackers breached a Woolworths database of about 14 million customer accounts on 4 December, then hit internal systems on 8 December, knocking out ordering and distribution at Australia's biggest grocer. Fresh-food shelves emptied; online shopping is off until the new year.",
+            "The FT finds farmers bearing the cost: one dairy poured 10,000 litres of milk away, pork suppliers were told to halve deliveries and poultry group Inghams warned of a profit hit. Woolworths is trucking milk, eggs and poultry straight to stores.",
+            "Woolworths puts lost sales at A$180 million for 8 to 13 December. Bunnings, Australia Post and NSW Police were also hit this month."
+          ],
+          "numbers": [
+            [
+              "14m",
+              "customer accounts breached"
+            ],
+            [
+              "A$180m",
+              "sales lost, 8 to 13 Dec"
+            ]
+          ],
+          "why": "When two chains take most grocery spending, one hacked system becomes a national food problem. Concentration that looks efficient in normal times leaves farmers with nowhere else to sell stock that won't keep.",
+          "other": "Rivals Aldi and Coles have taken some diverted produce, and email and direct-trucking workarounds are running. A Senate inquiry into supermarket order cancellations may help farmers, but the culprits are the attackers, who are still unnamed.",
+          "also": [],
+          "image": "/figs/2026-12-20-3.jpg",
+          "imageAlt": "Diagram card: one hack, empty shelves for Christmas. Farms (one dairy poured 10,000 litres of milk) feed distribution centres knocked out by the 8 December attack, leaving store shelves bare; workaround trucks milk, eggs and poultry direct. A$180m sales lost 8 to 13 December.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "freeUrl": "https://kuwaittimes.com/article/55655/world/australias-christmas-harvest-in-chaos-after-woolworths-cyberattack/",
+          "freeSrc": "AFP",
+          "themes": [
+            "Geopolitics"
+          ],
+          "emailHead": "Hackers stole Australia's Christmas",
+          "emailTeaser": "A$180m in lost sales, and farmers pour away milk",
+          "imageW": 1280,
+          "imageH": 1933
+        },
+        {
+          "category": "AI safety",
+          "tag": "",
+          "title": "About two dozen AI safety leaders have quit top labs since June",
+          "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+          "url2": "",
+          "points": [
+            "Axios counts at least 24 senior safety, security and ethics staff who have left OpenAI, Anthropic and Google since June. The latest, Google DeepMind interpretability lead Neel Nanda, warned of an \"AI Chernobyl\" and urged slowing AI down.",
+            "Of those tracked, 10 cited safety or governance worries, 8 left for independent safety work, 3 OpenAI staff were fired in disputed exits (OpenAI says they mishandled sensitive information) and 3 gave no reason.",
+            "Nanda says he isn't leaving over misconduct at Google, rejects the \"doomer\" label and plans to join an outside evaluator."
+          ],
+          "numbers": [
+            [
+              "24",
+              "senior safety leavers since June"
+            ],
+            [
+              "10",
+              "cited safety or governance worries"
+            ]
+          ],
+          "why": "The people paid to find a model's failures are the public's earliest warning system. When many walk out at once, outsiders lose a window into how close the frontier is to what labs can still control.",
+          "other": "Exits also follow hot job markets and personal convictions, and many leavers kept doing safety work outside the labs. Their warnings are forecasts, not findings, and three of the cases are disputed firings rather than protests.",
+          "also": [],
+          "image": "/figs/2026-12-20-4.jpg",
+          "imageAlt": "Chart card: AI's safety staff head for the exit. Of 24 senior leavers since June: 10 cited safety or governance concerns, 8 left for independent safety work, 3 fired by OpenAI in disputed exits, 3 gave no public reason.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Axios",
+          "pay": false,
+          "themes": [
+            "AI",
+            "Jobs & careers"
+          ],
+          "emailHead": "The safety people are leaving",
+          "emailTeaser": "24 senior exits; 10 cited safety or governance worries",
+          "imageW": 1280,
+          "imageH": 1833
+        },
+        {
+          "category": "Credit and AI finance",
+          "tag": "Opinion",
+          "title": "2027 reckoning: shaky private firms and AI labs' cash gap",
+          "url": "https://www.semafor.com/article/12/18/2026/the-year-the-can-kicking-will-stop",
+          "url2": "https://www.semafor.com/article/12/18/2026/dc-needs-a-playbook-for-frontier-ai-lab-financial-distress",
+          "points": [
+            "In a Semafor View, Marblegate Asset Management's chief investment officer says the US economy's story has outrun the facts: in its study of 1,200+ private mid-sized firms, earnings are down 42% since 2019 while public peers are up 31%, and leverage has tripled.",
+            "Over 6% of subprime car loans are 60 days late, more than in 2008, and the View says 2027 is when the problems stop being pushed off.",
+            "A second View warns AI labs carry hundreds of billions in multiyear compute bills against short-term usage revenue, and urges Washington to plan for a lab in distress now."
+          ],
+          "numbers": [
+            [
+              "-42%",
+              "private mid-market earnings since 2019"
+            ],
+            [
+              "6%+",
+              "subprime car loans 60 days late"
+            ]
+          ],
+          "why": "Both pieces point at the same weak spot: long, fixed bills paid with income that can vanish quickly. If one big borrower or lab stumbles, the strain travels through private credit, chip orders and data-centre debt into public markets.",
+          "other": "Markets may keep funding these gaps for years, as the AI piece itself concedes, and predicted reckonings often arrive late. A single fund manager's sample of private firms may not reflect the whole economy.",
+          "also": [],
+          "image": "/figs/2026-12-20-5.jpg",
+          "imageAlt": "Big line card: 2027, the bills come due. Paraphrased argument: the trouble America kept kicking down the road catches up in 2027. Private firms: earnings down 42% since 2019 vs public peers up 31%, leverage tripled, over 6% of subprime car loans 60 days late. AI labs: multiyear compute bills against short-term revenue.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Semafor",
+          "pay": false,
+          "themes": [
+            "Markets",
+            "AI"
+          ],
+          "emailHead": "The can stops rolling",
+          "emailTeaser": "Private firms' earnings down 42% since 2019, says one investor",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 1751
+        },
+        {
+          "category": "Gadgets",
+          "tag": "Opinion",
+          "title": "Talking to AI without a sound: a tooth sensor and silent speech",
+          "url": "https://www.livemint.com/ai/your-next-conversation-with-ai-could-be-silent-11797473675725.html",
+          "url2": "",
+          "points": [
+            "Mint's Mala Bhargava looks at InvisiSpeech, an ETH Zurich sensor attached to a molar that picks up silent speech and sends it to a phone app, where AI turns it into commands. It handles a preset list of 50 commands and isn't fully accurate yet.",
+            "MIT's AlterEgo, in the works since 2018, goes further: a non-invasive device reads unspoken speech, replies through bone conduction and lets two users message each other silently.",
+            "She finds it impressive but worries about hidden conversations in meetings and interviews."
+          ],
+          "numbers": [
+            [
+              "50",
+              "preset commands for now"
+            ]
+          ],
+          "why": "Voice made AI hands-free; silent speech would make it invisible. The etiquette question shifts from phones at the table to whether the person you're talking to is quietly consulting a machine.",
+          "other": "Earpieces and smartwatches once looked odd too. In places that demand quiet, such as a library, silent input could be a genuine help rather than a trick for winning arguments.",
+          "also": [],
+          "image": "/figs/2026-12-20-6.jpg",
+          "imageAlt": "Show the object card: talk to AI without a sound. A molar with a small sensor (InvisiSpeech, ETH Zurich) picks up silent speech and sends it to a phone app that turns it into commands; MIT's AlterEgo lets two users message silently. 50 preset commands for now.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": false,
+          "themes": [
+            "AI",
+            "Health & science"
+          ],
+          "emailHead": "Whisper to your molar",
+          "emailTeaser": "A tooth sensor that handles 50 silent commands",
+          "imageW": 1280,
+          "imageH": 1719
+        },
+        {
+          "category": "Ideas",
+          "tag": "Opinion",
+          "title": "Be a Buffett of ideas: lasting change is rarer than trends suggest",
+          "url": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "FT columnist Janan Ganesh borrows the late Warren Buffett's long-termism for thinking: if an idea predicts a big, lasting change in human behaviour, it is probably wrong. Most of Berkshire's top holdings, he notes, were founded last century or earlier.",
+            "He lists fads that faded, from lockdown forecasts that tourism would shrink for good to a political realignment that lasted two years, and admits the rule can miss real shifts, such as 1970s attitudes to race.",
+            "His verdict: liberalism is the value stock of ideologies."
+          ],
+          "numbers": [],
+          "why": "Readers are sold a new everything-has-changed story most weeks, about AI, jobs or politics. A default of doubt about permanent shifts is a cheap filter, for portfolios and for opinions alike.",
+          "other": "Buffett himself shunned Amazon and bought IBM as late as 2011, as Ganesh concedes, and some of today's shifts may prove real. A stick-in-the-mud rule can become an excuse to ignore change that has already arrived.",
+          "also": [],
+          "image": "/figs/2026-12-20-7.jpg",
+          "imageAlt": "Scene card: be a Buffett of ideas. A tree and bench at sunset; Forever, Buffett's favourite holding period, applied to ideas. Fads that faded: tourism shrinking for good, a lasting realignment. When doubt was wrong: Buffett shunned Amazon, bought IBM in 2011, 1970s shift on race was real.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Markets"
+          ],
+          "emailHead": "Hold your ideas forever",
+          "emailTeaser": "Janan Ganesh applies Buffett's patience to fads",
+          "imageW": 1280,
+          "imageH": 1735
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Old defences looked solid.",
+    "b": "New tools walked right past.",
+    "line": "Shredders, site visits, supermarket systems and safety teams were built for a slower world; the habit that ages best is still patience."
+  },
+  "cover": "/figs/2026-12-20-cover.jpg",
+  "coverAlt": "AI guesses 4 of 5 PINs. Shells get 21 days. Shelves bare. Safety quits, AI whispers. Bills loom. Hold forever.",
+  "stressIndex": {
+    "score": 42,
+    "band": "Elevated",
+    "asOf": "2026-12-18"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25728.5508,
+        "asOf": "2026-12-18",
+        "prev": 25660.25,
+        "week": 25921.8008,
+        "spark": [
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25,
+          25728.5508
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7301.3301,
+        "asOf": "2026-12-18",
+        "prev": 7196.6001,
+        "week": 7066.1699,
+        "spark": [
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.979,
+        "asOf": "2026-12-18",
+        "prev": 4.971,
+        "week": 4.883,
+        "spark": [
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 90.02,
+        "asOf": "2026-12-18",
+        "prev": 89.66,
+        "week": 84.77,
+        "spark": [
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66,
+          90.02
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3677.8999,
+        "asOf": "2026-12-18",
+        "prev": 3734.6001,
+        "week": 3743.7,
+        "spark": [
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001,
+          3677.8999
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.31,
+        "asOf": "2026-12-19",
+        "prev": 92.2951,
+        "week": 92.42,
+        "spark": [
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951,
+          92.31
+        ]
+      }
+    ]
+  }
+}
