@@ -1,0 +1,538 @@
+{
+  "date": "2026-12-21",
+  "slice": "Arsonists sell hoses. India's deals skip Asia. Book shut; doom 20%. China AI: -80%. Faster mess. Matches: 1¢.",
+  "artifact": "https://claude.ai/artifact/Ra71RB4dV7vYpXsed4Hyrn",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "1 week",
+      "text": "to test a critical patch is what firms once had. It may now be minutes, says Nadella",
+      "url": "https://x.com/satyanadella/status/2134674194805731805"
+    },
+    {
+      "num": "80%",
+      "text": "fall from this year's peaks, roughly, for shares in China's Zhipu AI and MiniMax (FT)",
+      "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "AI and cyber risk",
+          "tag": "",
+          "title": "“Buying a fire extinguisher from the arsonists”",
+          "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+          "url2": "https://x.com/satyanadella/status/2134674194805731805",
+          "points": [
+            "The FT reports that JPMorgan's Jamie Dimon used that line about relying on frontier AI for cyber defence. Two other big-bank bosses resent paying AI firms to patch flaws AI exposed. BCG puts the industry's bill for a faster security overhaul at $25bn.",
+            "Satya Nadella responded on X: attackers need one gap, defenders must close them all, and each stronger model risks adding a “permanent tax”. He wants trusted defenders to get early access to top models, and cheaper protection.",
+            "AI firms defend their record. Anthropic cites costly safety steps, including delaying its Mythos model to allow more work on cyber defences."
+          ],
+          "numbers": [
+            [
+              "$25bn",
+              "BCG's estimate for banks"
+            ],
+            [
+              "1 week",
+              "once to test a patch; now perhaps minutes"
+            ],
+            [
+              "1 gap",
+              "is all an attacker needs"
+            ]
+          ],
+          "why": "Security starts to look like a subscription to the firms whose tools raise the danger. Money meant for better services drifts to patching, and customers tend to pay for that in the end.",
+          "other": "The models exposed flaws that were already there, and it is better that a defender finds them first. Microsoft also sells to defenders, so Nadella's plea for cheaper protection isn't a neutral one.",
+          "also": [],
+          "image": "/figs/2026-12-21-1.jpg",
+          "imageAlt": "Diagram of a four-step loop: a stronger AI model arrives, flaws surface, banks pay to patch, the bill resets. BCG estimates a $25bn bill for banks. Nadella warns of a permanent tax.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times and Satya Nadella on X",
+          "pay": true,
+          "freeUrl": "https://finance.yahoo.com/technology/ai/articles/jamie-dimon-says-buying-fire-103514930.html",
+          "freeSrc": "24/7 Wall St. on Yahoo Finance",
+          "themes": [
+            "AI",
+            "Banking"
+          ],
+          "emailHead": "Banks are fed up with AI's repair bill",
+          "emailTeaser": "Nadella answers Dimon: a week to patch may now be minutes.",
+          "cite": "JPMorgan's Jamie Dimon likened using frontier AI for cyber defence to “buying a fire extinguisher from the arsonists”, the Financial Times reported on 5 December 2026.",
+          "imageW": 1280,
+          "imageH": 2001
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "India trade",
+          "tag": "Opinion",
+          "title": "India's three trade deals: a big step up, with Asia still missing",
+          "url": "https://www.firstpost.com/opinion/three-trade-deals-push-india-from-middle-power-to-aspiring-great-power-14067872.html",
+          "url2": "https://www.firstpost.com/opinion/indias-global-trade-story-is-missing-an-asian-chapter-14067926.html",
+          "points": [
+            "India has concluded trade agreements with Canada, the EU and, on an interim basis, the US. One Firstpost column says they lift India from middle power to aspiring great power, as others look beyond Washington and Beijing.",
+            "Gulshan Sachdeva of Jawaharlal Nehru University calls the strategy incomplete without Asia. India pulled out of the RCEP talks; he wants it to reconsider, and to warm to the CPTPP.",
+            "A third column says minerals are where the Canada deal can deliver. The two countries list 23 critical minerals in common, but both lag in processing, which China dominates. It urges them to build that capacity together."
+          ],
+          "numbers": [
+            [
+              "$60tn",
+              "markets opened by ten deals since 2021, says Piyush Goyal"
+            ],
+            [
+              "23",
+              "critical minerals on both India's and Canada's lists"
+            ]
+          ],
+          "why": "Easier access to rich markets can bring orders and jobs, but only if Indian firms can compete on quality and price. Without Asian supply chains and mineral processing, factories may still lean on China for key inputs.",
+          "other": "Joining RCEP could expose Indian makers to more Chinese competition, and India's earlier Asian deals were seen as bringing limited gains. The US pact is still interim, so talk of great-power status may be early.",
+          "also": [
+            {
+              "title": "India and Canada have the minerals; now they need the muscle to process them",
+              "url": "https://www.firstpost.com/opinion/india-and-canada-have-the-minerals-now-they-need-the-muscle-to-process-them-14067810.html"
+            }
+          ],
+          "image": "/figs/2026-12-21-2.jpg",
+          "imageAlt": "Four tiles: India's deals with Canada, the EU and the US, plus Asia as the gap after India left the RCEP talks. Ten deals since 2021 opened markets worth $60tn, says Piyush Goyal. India and Canada share 23 critical minerals.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Firstpost",
+          "pay": false,
+          "themes": [
+            "India",
+            "Geopolitics"
+          ],
+          "emailHead": "Three deals down, Asia to go",
+          "emailTeaser": "$60tn of markets opened, but one chapter is missing.",
+          "imageW": 1280,
+          "imageH": 1935
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "AI risk",
+          "tag": "Opinion",
+          "title": "Michael Nielsen pulls his free AI textbook in protest at the labs",
+          "url": "https://neuralnetworksanddeeplearning.com/",
+          "url2": "",
+          "points": [
+            "Michael Nielsen wrote Neural Networks and Deep Learning between 2011 and 2015. He has taken it down, saying he won't help train people for frontier labs he believes are endangering humanity.",
+            "His fear is pace. A one-cent match already takes hundreds of billions of dollars a year to guard against. He expects superintelligence to unlock worse, faster than society can adapt.",
+            "Labs argue that AI is coming anyway, careful builders should lead, and holding back costs people the benefits. Nielsen says every lab has fed the race, cites Anthropic's dropped 2023 pledge to pause, criticises OpenAI too, and puts the burden of proof on them."
+          ],
+          "numbers": [
+            [
+              "1 cent",
+              "a match, his picture of cheap danger"
+            ],
+            [
+              "100x",
+              "the technology speed-up he asks readers to imagine"
+            ]
+          ],
+          "why": "When a teacher withdraws the textbook, the argument has moved from how to build AI to whether to help at all. Students and engineers weighing lab jobs now face that question directly.",
+          "other": "One missing book won't slow the labs, and it shuts a door on learners who might have worked on safety. Nielsen himself says AI's overall impact so far is net positive, and hopes he is wrong.",
+          "also": [],
+          "image": "/figs/2026-12-21-3.jpg",
+          "imageAlt": "Two sides: the labs say AI is coming anyway and careful builders should lead; Michael Nielsen replies that every lab has fed the race and must prove its case. A match costs 1 cent; guarding against fire costs hundreds of billions a year.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Michael Nielsen",
+          "pay": false,
+          "themes": [
+            "AI",
+            "Jobs & careers"
+          ],
+          "emailHead": "The AI teacher who closed his book",
+          "emailTeaser": "A one-cent match explains why he walked away.",
+          "imageW": 1280,
+          "imageH": 1673
+        },
+        {
+          "category": "Word of the year",
+          "tag": "Opinion",
+          "title": "P(doom): the year AI dread got its own number",
+          "url": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "The FT's Year in a word column picks P(doom): a personal estimate, from 0 to 100, of the odds that AI ends in catastrophe.",
+            "The figure is slippery. Few forecasters fix a deadline, and investor Jaan Tallinn's own range runs from 10 to 90 per cent, depending on how people and politicians respond.",
+            "Writer Tim Bradshaw, close to zero a few years ago, says his worry is growing. AI pioneer Yoshua Bengio's 20 per cent now strikes him as reasonable after months of hacks and outages."
+          ],
+          "numbers": [
+            [
+              "20%",
+              "Yoshua Bengio's P(doom)"
+            ],
+            [
+              "10-90%",
+              "Jaan Tallinn's range"
+            ]
+          ],
+          "why": "A number travels further than an argument. Once doom has a percentage, it can sway rules, insurance and career choices, however shaky the sum behind it.",
+          "other": "A guess with a percent sign is still a guess, with no track record to test it against. Yet declining to give a number doesn't make the risk zero; it only hides what people assume.",
+          "also": [],
+          "image": "/figs/2026-12-21-4.jpg",
+          "imageAlt": "One big line, paraphrasing Tim Bradshaw: his AI worry was close to zero and is growing. P(doom) is a 0 to 100 estimate of AI catastrophe. Yoshua Bengio puts it at 20 per cent; Jaan Tallinn's range is 10 to 90.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "What's your P(doom)?",
+          "emailTeaser": "One investor's answer: somewhere between 10 and 90.",
+          "imageW": 1280,
+          "imageH": 1793
+        },
+        {
+          "category": "China AI",
+          "tag": "Opinion",
+          "title": "China's AI labs lose ground as the US chip squeeze tightens",
+          "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "The confidence of January 2025's “DeepSeek moment” has faded, writes the FT's Eleanor Olcott. Last month the US moved to cut Chinese firms off from Nvidia chips in overseas data centres.",
+            "Zhipu AI and MiniMax shares are down about 80 per cent from this year's peaks, and Huawei has raised chip prices. A Chinese government think-tank put one home model in its top 10.",
+            "Shanghai party chief Chen Jining, who backed the city's AI start-ups, was caught in the anti-corruption drive. Huawei expects a DeepSeek model fully trained on its chips in the coming months; there is none yet."
+          ],
+          "numbers": [
+            [
+              "80%",
+              "rough fall in two labs' shares"
+            ],
+            [
+              "1 in 10",
+              "Chinese models in a home think-tank's top 10"
+            ]
+          ],
+          "why": "If the chip rules hold, the race narrows to a few American labs. That means less choice and less price pressure for everyone who buys AI, including companies in India.",
+          "other": "Scarcity can teach. DeepSeek surprised the world once, and a strong model trained on Huawei chips would weaken America's main lever. A falling share price also isn't proof of failing technology.",
+          "also": [],
+          "image": "/figs/2026-12-21-5.jpg",
+          "imageAlt": "Timeline: the DeepSeek moment in January 2025, sliding shares and dearer Huawei chips this year, a Shanghai backer's fall and a US chip cut-off last month, and a Huawei-trained DeepSeek model still awaited. Shares down about 80 per cent.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "China's AI party goes quiet",
+          "emailTeaser": "Two star labs are down about 80 per cent.",
+          "imageW": 1280,
+          "imageH": 2113
+        },
+        {
+          "category": "AI at work",
+          "tag": "Opinion",
+          "title": "HBR: stop automating old processes, design new ones for AI",
+          "url": "https://economictimes.indiatimes.com/hbr/leadership-managing-people/stop-automating-old-processes-design-new-ones-instead-/articleshow/136883673.cms",
+          "url2": "",
+          "points": [
+            "AI spending is climbing, but PwC finds only 12% of chief executives report both revenue and cost benefits. Masha Shunko and Serguei Netessine blame a habit of speeding up single tasks instead of redesigning the whole workflow.",
+            "They offer four levels of human control: assist, approve, audit and automate. The choice rests on who gets hurt if AI errs and whether the mistake can be undone. Actions that can't be reversed should normally need a person's approval.",
+            "Plan for the messy cases first, they say: how the system spots doubt, who steps in, and how to stop or reverse it."
+          ],
+          "numbers": [
+            [
+              "12%",
+              "of CEOs see both revenue and cost gains (PwC)"
+            ],
+            [
+              "4",
+              "levels of human control"
+            ]
+          ],
+          "why": "The useful skill at work shifts from doing a task faster to knowing which tasks should exist, and where a person must still sign off. Managers who can redraw a process become harder to replace.",
+          "other": "Redesign is slow, costly and easy to get wrong. For small, low-risk jobs, simply automating the task may be enough, and quick wins can fund the bigger rethink.",
+          "also": [],
+          "image": "/figs/2026-12-21-6.jpg",
+          "imageAlt": "Four tiles on human control of AI: assist, approve, audit, automate. The test is who gets hurt and whether it can be undone. PwC finds 12% of chief executives report both revenue and cost benefits from AI.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Harvard Business Review via The Economic Times",
+          "pay": false,
+          "themes": [
+            "AI",
+            "Jobs & careers"
+          ],
+          "emailHead": "Don't automate the mess",
+          "emailTeaser": "Only 12% of CEOs say AI lifts revenue and cuts costs.",
+          "imageW": 1280,
+          "imageH": 2061
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Speed belongs to a few.",
+    "b": "Everyone else gets the invoice.",
+    "line": "Banks fund the patches, a teacher withdraws his lessons and China scrambles for chips, all at a pace that a handful of labs set."
+  },
+  "cover": "/figs/2026-12-21-cover.jpg",
+  "coverAlt": "Arsonists sell hoses. India's deals skip Asia. Book shut; doom 20%. China AI: -80%. Faster mess. Matches: 1¢.",
+  "stressIndex": {
+    "score": 42,
+    "band": "Elevated",
+    "asOf": "2026-12-18"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25728.5508,
+        "asOf": "2026-12-18",
+        "prev": 25660.25,
+        "week": 25921.8008,
+        "spark": [
+          24536.5996,
+          25030.3496,
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25,
+          25728.5508
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7301.3301,
+        "asOf": "2026-12-18",
+        "prev": 7196.6001,
+        "week": 7066.1699,
+        "spark": [
+          7376.8599,
+          7549.9399,
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 4.979,
+        "asOf": "2026-12-18",
+        "prev": 4.971,
+        "week": 4.883,
+        "spark": [
+          4.859,
+          4.864,
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 90.02,
+        "asOf": "2026-12-18",
+        "prev": 89.66,
+        "week": 84.77,
+        "spark": [
+          92.57,
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66,
+          90.02
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3677.8999,
+        "asOf": "2026-12-18",
+        "prev": 3734.6001,
+        "week": 3743.7,
+        "spark": [
+          4114.5,
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001,
+          3677.8999
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.31,
+        "asOf": "2026-12-19",
+        "prev": 92.2951,
+        "week": 92.42,
+        "spark": [
+          94.238,
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951,
+          92.31
+        ]
+      }
+    ]
+  }
+}

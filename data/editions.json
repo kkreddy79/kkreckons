@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-21",
+    "slice": "Arsonists sell hoses. India's deals skip Asia. Book shut; doom 20%. China AI: -80%. Faster mess. Matches: 1¢.",
+    "artifact": "https://claude.ai/artifact/Ra71RB4dV7vYpXsed4Hyrn",
+    "readingMinutes": 7,
+    "image": "/figs/2026-12-21-1.jpg",
+    "cover": "/figs/2026-12-21-cover.jpg",
+    "coverAlt": "Arsonists sell hoses. India's deals skip Asia. Book shut; doom 20%. China AI: -80%. Faster mess. Matches: 1¢.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "“Buying a fire extinguisher from the arsonists”",
+        "category": "AI and cyber risk",
+        "tag": "",
+        "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+        "src": "Financial Times and Satya Nadella on X",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Banking"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "India's three trade deals: a big step up, with Asia still missing",
+        "category": "India trade",
+        "tag": "Opinion",
+        "url": "https://www.firstpost.com/opinion/three-trade-deals-push-india-from-middle-power-to-aspiring-great-power-14067872.html",
+        "src": "Firstpost",
+        "pay": false,
+        "themes": [
+          "India",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Michael Nielsen pulls his free AI textbook in protest at the labs",
+        "category": "AI risk",
+        "tag": "Opinion",
+        "url": "https://neuralnetworksanddeeplearning.com/",
+        "src": "Michael Nielsen",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "P(doom): the year AI dread got its own number",
+        "category": "Word of the year",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "China's AI labs lose ground as the US chip squeeze tightens",
+        "category": "China AI",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "HBR: stop automating old processes, design new ones for AI",
+        "category": "AI at work",
+        "tag": "Opinion",
+        "url": "https://economictimes.indiatimes.com/hbr/leadership-managing-people/stop-automating-old-processes-design-new-ones-instead-/articleshow/136883673.cms",
+        "src": "Harvard Business Review via The Economic Times",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Jobs & careers"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "slice": "AI guesses 4 of 5 PINs. Shells get 21 days. Shelves bare. Safety quits, AI whispers. Bills loom. Hold forever.",
     "artifact": "https://claude.ai/artifact/6U3FEm4kCByL7NFGfJzxWE",
