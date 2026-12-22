@@ -169,6 +169,8 @@ const PUBLISHERS: Record<string, string> = {
   "ares.com": "Ares",
   "india.com": "India.com",
   "investing.com": "Investing.com",
+  "in.investing.com": "Investing.com",
+  "openai.com": "OpenAI",
   "investor.atmeta.com": "Meta",
   "independent.co.uk": "The Independent",
   "documents1.worldbank.org": "World Bank",
