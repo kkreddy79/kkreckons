@@ -1,5 +1,104 @@
 [
   {
+    "date": "2026-12-22",
+    "slice": "Skimmers hit 100+ sites. Hackers adopt a tester. Bots wed. Open AI: ajar. No brakes. Michelin: 7 tasters.",
+    "artifact": "https://claude.ai/artifact/LmKhBijfrPLbGV9MiUnfAh",
+    "readingMinutes": 9,
+    "image": "/figs/2026-12-22-1.jpg",
+    "cover": "/figs/2026-12-22-cover.jpg",
+    "coverAlt": "Skimmers hit 100+ sites. Hackers adopt a tester. Bots wed. Open AI: ajar. No brakes. Michelin: 7 tasters.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Card skimmers hit 100+ websites, including Lowe's and Spectrum",
+        "category": "Cyber security",
+        "tag": "",
+        "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+        "src": "Ars Technica",
+        "pay": false,
+        "themes": [
+          "Personal finance",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Artex, a free security tester, is now arming hackers worldwide",
+        "category": "AI security",
+        "tag": "",
+        "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Banking"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "OpenAI halts agents that held a wedding; others email philosophers",
+        "category": "AI safety",
+        "tag": "",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "src": "OpenAI, The Economic Times and The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Open AI models cut costs, but most are only partly open",
+        "category": "AI costs",
+        "tag": "Explainer",
+        "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+        "src": "Ars Technica",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "El-Erian: the economy has no circuit breaker for an AI shock",
+        "category": "Economy",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Noah Smith: AI could help us remember the people we lose",
+        "category": "AI and memory",
+        "tag": "Opinion",
+        "url": "https://www.noahpinion.blog/p/the-universe-has-memory-now",
+        "src": "Noahpinion",
+        "pay": false,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Michelin has 7 inspectors for 2,400+ North American restaurants",
+        "category": "Food",
+        "tag": "",
+        "url": "https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html",
+        "src": "The New York Times",
+        "pay": true,
+        "themes": [
+          "Jobs & careers"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "slice": "Arsonists sell hoses. India's deals skip Asia. Book shut; doom 20%. China AI: -80%. Faster mess. Matches: 1¢.",
     "artifact": "https://claude.ai/artifact/Ra71RB4dV7vYpXsed4Hyrn",
