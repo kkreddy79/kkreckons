@@ -1,5 +1,94 @@
 [
   {
+    "date": "2026-12-23",
+    "slice": "Science aced it. India eyes $58tn. AI tutor: ₹20. China builds, Oracle rents. Britain and France owe homework.",
+    "artifact": "https://claude.ai/artifact/9cQbvRWEKkW9GHZpntQ3Ra",
+    "readingMinutes": 8,
+    "image": "/figs/2026-12-23-1.jpg",
+    "cover": "/figs/2026-12-23-cover.jpg",
+    "coverAlt": "Science aced it. India eyes $58tn. AI tutor: ₹20. China builds, Oracle rents. Britain and France owe homework.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Best science of 2026 and what to watch in 2027, from genes to the Moon",
+        "category": "Science",
+        "tag": "",
+        "url": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
+        "src": "The New York Times and Nature",
+        "pay": true,
+        "themes": [
+          "Health & science",
+          "AI"
+        ]
+      },
+      {
+        "section": "Pick of the day",
+        "title": "India's trade deals reach $58tn of GDP. Now for the hard part",
+        "category": "India trade",
+        "tag": "Opinion",
+        "url": "https://m.economictimes.com/opinion/et-commentary/india-must-turn-trade-deals-into-fresh-manufacturing-investments/articleshow/136929559.cms",
+        "src": "The Economic Times",
+        "pay": false,
+        "themes": [
+          "India",
+          "Markets"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "AI could make good tutors, doctors and advisers affordable in India",
+        "category": "AI and services",
+        "tag": "Opinion",
+        "url": "https://www.livemint.com/opinion/online-views/ai-is-the-next-big-equalizer-making-expert-services-affordable-11797826484564.html",
+        "src": "Mint",
+        "pay": true,
+        "themes": [
+          "AI",
+          "India"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "China builds factories abroad and lays pipes for a global renminbi",
+        "category": "China's reach",
+        "tag": "",
+        "url": "https://www.ft.com/content/825e2460-83eb-4091-ad58-23ea8f1a6c26?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Geopolitics",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Oracle takes on $263bn in leases for AI, and staff feel the squeeze",
+        "category": "AI infrastructure",
+        "tag": "",
+        "url": "https://www.businessinsider.com/inside-oracle-feverish-ai-bet-ellison-data-centers-2026-12",
+        "src": "Business Insider",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "FT's 2026 report card: economies that acted early came out ahead",
+        "category": "World economy",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/4d9f40d8-ef93-4d9e-a6ae-c96d62836ba7?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Geopolitics"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "slice": "Skimmers hit 100+ sites. Hackers adopt a tester. Bots wed. Open AI: ajar. No brakes. Michelin: 7 tasters.",
     "artifact": "https://claude.ai/artifact/LmKhBijfrPLbGV9MiUnfAh",
