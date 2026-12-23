@@ -1,0 +1,540 @@
+{
+  "date": "2026-12-23",
+  "slice": "Science aced it. India eyes $58tn. AI tutor: ₹20. China builds, Oracle rents. Britain and France owe homework.",
+  "artifact": "https://claude.ai/artifact/9cQbvRWEKkW9GHZpntQ3Ra",
+  "readingMinutes": 8,
+  "callouts": [
+    {
+      "num": "252,756",
+      "text": "miles from Earth, the Artemis II crew's record this year (NYT)",
+      "url": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html"
+    },
+    {
+      "num": "$58tn",
+      "text": "combined GDP of the US, EU and Canada, India's three recent deal partners (ET)",
+      "url": "https://m.economictimes.com/opinion/et-commentary/reforms-first-deals-later-why-a-decade-of-domestic-reforms-paved-the-way-for-global-market-access/articleshow/136904496.cms"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Science",
+          "tag": "",
+          "title": "Best science of 2026 and what to watch in 2027, from genes to the Moon",
+          "url": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
+          "url2": "https://www.nature.com/articles/d41586-026-03975-3",
+          "points": [
+            "The New York Times's 2026 highlights include a pill that doubled survival time in pancreatic cancer, gene therapy that gave deaf children hearing, and the Artemis II crew, first around the Moon since 1972 and 252,756 miles from Earth, a record.",
+            "AI made the list too. A mathematician at Anthropic announced a proof of the Riemann hypothesis made with its Claude model. The Times calls it solved; Nature speaks of claims.",
+            "Nature's 2027 list: US verdicts on in-body CRISPR editing (March) and a Huntington's gene therapy (May), a possible ruling on a personalised melanoma vaccine, a US attempt to land on the Moon's far side, AI in theoretical physics, and a total solar eclipse on 2 August."
+          ],
+          "numbers": [
+            [
+              "1st",
+              "crew around the Moon since 1972"
+            ],
+            [
+              "March",
+              "US verdict due on in-body gene editing"
+            ],
+            [
+              "May",
+              "US verdict due on a Huntington's therapy"
+            ]
+          ],
+          "why": "The two lists read as one story. 2026 showed these treatments can work in people. In 2027 regulators start deciding which ones patients can actually get, so there are real dates to follow, not just hopes.",
+          "other": "Year-end lists favour wins. Regulators can say no or ask for more data, Moon missions slip, and approval says nothing about who can afford a one-time gene therapy.",
+          "also": [],
+          "image": "/figs/2026-12-23-1.jpg",
+          "imageAlt": "Four tiles pairing 2026 with 2027. Cancer: pancreatic pill, then a melanoma vaccine ruling. Genes: hearing restored, then CRISPR and Huntington's verdicts. Moon: Artemis II record of 252,756 miles, then a far-side landing. AI: a Riemann proof announced, then physics.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The New York Times and Nature",
+          "pay": true,
+          "themes": [
+            "Health & science",
+            "AI"
+          ],
+          "emailHead": "Science had a year. Next, the sequel",
+          "emailTeaser": "New hearing, a Moon record, and two gene verdicts to come.",
+          "cite": "NASA's Artemis II crew travelled 252,756 miles from Earth in 2026, the farthest any human has been, according to The New York Times.",
+          "imageW": 1280,
+          "imageH": 2109
+        },
+        {
+          "category": "India trade",
+          "tag": "Opinion",
+          "title": "India's trade deals reach $58tn of GDP. Now for the hard part",
+          "url": "https://m.economictimes.com/opinion/et-commentary/india-must-turn-trade-deals-into-fresh-manufacturing-investments/articleshow/136929559.cms",
+          "url2": "https://m.economictimes.com/opinion/et-commentary/reforms-first-deals-later-why-a-decade-of-domestic-reforms-paved-the-way-for-global-market-access/articleshow/136904496.cms",
+          "points": [
+            "The upbeat case: Ajay Sahai, who heads the exporters' federation FIEO, says a decade of reform, from GST to factory incentives, let India bargain from strength with the US, EU and Canada.",
+            "The snags at home: one ET column says firms will add factories only if new orders look lasting, and wants quicker land, power and approvals. Amitabh Kant says cleared cargo still waits at seaports, and wants paperless customs and credit against orders for small exporters.",
+            "The money: another column says RBI rules treat infrastructure holding companies as finance firms, adding cost and approvals. Canadian pension funds alone have put $107bn into India's hard assets over 25 years."
+          ],
+          "numbers": [
+            [
+              "0%",
+              "EU duty on Indian cotton garments once the pact starts, from up to 12%"
+            ],
+            [
+              "17%",
+              "US tariff on Indian goods, against 18 to 20% for rivals"
+            ],
+            [
+              "90%+",
+              "of Canada's farm and processed-food lines at zero duty"
+            ]
+          ],
+          "why": "A lower tariff is a discount coupon, not an order. Whether factories and jobs follow now depends on things India controls itself: land, ports, credit and how it treats long-term investors.",
+          "other": "Sahai's job is to cheer for exporters, but he has a point: reform came before the deals, not after. And firms may be waiting for another reason. A tariff promise can change faster than a factory can be built.",
+          "also": [
+            {
+              "title": "In for a dime, in for a dollar: why the trade deals should also help global capital thrive in India",
+              "url": "https://m.economictimes.com/opinion/et-commentary/in-for-a-dime-in-for-a-dollar-why-the-recent-trade-deals-should-also-help-global-capital-thrive-in-india/articleshow/136959447.cms"
+            },
+            {
+              "title": "Amitabh Kant: why trade facilitation must be India's next big economic reform (ET)",
+              "url": "https://m.economictimes.com/opinion/et-commentary/clear-runway-for-msmes-why-trade-facilitation-must-be-indias-next-big-economic-reform/articleshow/136959994.cms"
+            }
+          ],
+          "image": "/figs/2026-12-23-2.jpg",
+          "imageAlt": "Diagram: India's deals are signed, now the hard part. EU garment duty 12% to zero, US tariff 17%, Canada 90%+ of farm lines at zero. Three stops from deal to shipped goods: build the factory, get it out of port, let the money in.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": false,
+          "themes": [
+            "India",
+            "Markets"
+          ],
+          "emailHead": "The deals were the easy bit",
+          "emailTeaser": "Duties fall. Factories, ports and RBI rules still stand in the way.",
+          "cite": "The US, EU and Canada account for about 45% of world output, close to $58 trillion in combined GDP, FIEO chief Ajay Sahai wrote on 21 December 2026.",
+          "imageW": 1280,
+          "imageH": 2187
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "AI and services",
+          "tag": "Opinion",
+          "title": "AI could make good tutors, doctors and advisers affordable in India",
+          "url": "https://www.livemint.com/opinion/online-views/ai-is-the-next-big-equalizer-making-expert-services-affordable-11797826484564.html",
+          "url2": "",
+          "points": [
+            "Mohit Bhatnagar and Rishen Kapoor of the venture firm Peak XV argue that AI labs are doing to expert help what Jio and Airtel did to mobile data: making the raw material cheap enough for others to build on.",
+            "Their example is a text tutor used for half an hour a day. They estimate its AI model cost has dropped from about ₹5,000 a month to around ₹20.",
+            "Voice is the catch. Many children would rather talk, in their own language, and speech still costs far more than text. The authors also see room for health and money help."
+          ],
+          "numbers": [
+            [
+              "₹20",
+              "a month: estimated AI model cost of a text tutor, down from about ₹5,000"
+            ]
+          ],
+          "why": "India is short of trained people, not phones. If a useful first answer costs a few rupees, serving a small town starts to make business sense, not just serving people who can pay city fees.",
+          "other": "The authors fund startups, so they gain if founders believe them. And a cheap answer is not a qualified one: bad health or money advice hurts the user, so trust and accountability have to be earned.",
+          "also": [],
+          "image": "/figs/2026-12-23-3.jpg",
+          "imageAlt": "Big line, paraphrased: cheap data put the internet in every hand, cheap AI could do the same for good advice. A text tutor's AI model cost fell from ₹5,000 to ₹20 a month. Voice still costs more.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": true,
+          "themes": [
+            "AI",
+            "India"
+          ],
+          "emailHead": "A tutor for ₹20 a month?",
+          "emailTeaser": "Cheap data changed India. Cheap AI may go further.",
+          "imageW": 1280,
+          "imageH": 1757
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "China's reach",
+          "tag": "",
+          "title": "China builds factories abroad and lays pipes for a global renminbi",
+          "url": "https://www.ft.com/content/825e2460-83eb-4091-ad58-23ea8f1a6c26?syn-25a6b1a6=1",
+          "url2": "https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d",
+          "points": [
+            "The FT reports that China's approach to Africa is shifting from extracting raw materials to building factories, with private firms playing a bigger part. Its investment in African manufacturing reached almost $8bn in 2025.",
+            "Views on the ground are mixed. Young Nigerian workers say it beats farming, but an economist there says most jobs are informal and unskilled. In Morocco, trained recruits are moving up to lead production.",
+            "In an FT column, Gerard Lyons, a director of Bank of China (UK), says hubs in Hong Kong, London, Dubai and Singapore are taking the renminbi beyond trade into investment. Its share of global payments was still just 2.1% in October, leaving out flows inside the eurozone."
+          ],
+          "numbers": [
+            [
+              "$8bn",
+              "almost: value of China's investment in African manufacturing, 2025"
+            ],
+            [
+              "2.1%",
+              "renminbi share of global payments, October"
+            ]
+          ],
+          "why": "A factory creates workers, suppliers and customers who deal with China every day. If invoices and loans follow in renminbi, that influence is hard to undo. India's exporters will meet the same rival in the same markets.",
+          "other": "Goodwill is not control. China still limits money leaving the country, which holds its currency back. And countries that buy far more from China than they sell to it may tire of the bargain.",
+          "also": [],
+          "image": "/figs/2026-12-23-4.jpg",
+          "imageAlt": "Diagram of two pipes. Factories: investment in African manufacturing worth almost $8bn in 2025, moving from raw materials to local plants. Money: renminbi at 2.1% of global payments, with hubs growing in Hong Kong, London, Dubai and Singapore.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Geopolitics",
+            "Markets"
+          ],
+          "emailHead": "China now exports the factory too",
+          "emailTeaser": "Plants in Africa, pipes in London, a currency still catching up.",
+          "imageW": 1280,
+          "imageH": 2029
+        },
+        {
+          "category": "AI infrastructure",
+          "tag": "",
+          "title": "Oracle takes on $263bn in leases for AI, and staff feel the squeeze",
+          "url": "https://www.businessinsider.com/inside-oracle-feverish-ai-bet-ellison-data-centers-2026-12",
+          "url2": "",
+          "points": [
+            "Oracle has committed another $263bn to leases for data centres and other facilities, as Larry Ellison turns a database company into an AI landlord. Capital spending nearly tripled to $59.3bn in half a year.",
+            "Business Insider reports that some leaders want fewer than 100,000 staff, from 141,000 in May. Oracle has announced no such target. Insiders describe long hours and fear; others say co-CEO Clay Magouyrk's push is what the company needs.",
+            "Oracle says its funding is secured through fiscal 2030, not counting refinancing of old debt. It has $638bn in contracted future revenue, and OpenAI may be nearly half of it."
+          ],
+          "numbers": [
+            [
+              "$263bn",
+              "extra lease commitments"
+            ],
+            [
+              "$59.3bn",
+              "capital spending in half a year"
+            ],
+            [
+              "$638bn",
+              "contracted future revenue"
+            ]
+          ],
+          "why": "This is a landlord's risk. Oracle owes the rent whether or not the AI boom lasts, and with one tenant that large, OpenAI's health becomes Oracle's health too.",
+          "other": "The order book is signed and Oracle says the money is lined up. If demand for AI computing holds, today's scary leases become scarce capacity that rivals would envy.",
+          "also": [],
+          "image": "/figs/2026-12-23-5.jpg",
+          "imageAlt": "Two sides: Oracle signs up for $263bn of rent. The worry: staff cuts, reliance on OpenAI, fear inside. The defence: $638bn contracted revenue, funding secured to fiscal 2030. Capital spending $59.3bn in half a year.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Business Insider",
+          "pay": true,
+          "freeUrl": "https://www.freepressjournal.in/tech/some-oracle-leaders-want-to-cut-over-41000-jobs-report",
+          "freeSrc": "Free Press Journal",
+          "themes": [
+            "AI",
+            "Markets"
+          ],
+          "emailHead": "Oracle's very large rent bill",
+          "emailTeaser": "$263bn in leases, fewer people, one giant customer.",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 1637
+        },
+        {
+          "category": "World economy",
+          "tag": "Opinion",
+          "title": "FT's 2026 report card: economies that acted early came out ahead",
+          "url": "https://www.ft.com/content/4d9f40d8-ef93-4d9e-a6ae-c96d62836ba7?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "The FT's editorial board gives Canada credit for turning US tariff pressure into new trade deals and a push for investment. Poland, which outpaced much of Europe, also earns praise.",
+            "Others slipped or stalled. Argentina fell into recession after a much-praised 2025, and Britain and France are faulted for putting off hard budget choices.",
+            "The US and China are harder to grade. AI spending kept America growing while inflation stayed sticky. China had cushions against the year's shocks, but faces a growing trade backlash."
+          ],
+          "numbers": [],
+          "why": "The lesson for 2027 is timing. Hard choices cost less when a country picks the moment itself. Wait until bond investors insist, and the terms get worse.",
+          "other": "Marks can flatter the lucky. The FT itself notes that some success comes from global tides rather than policy: chip exporters rode an AI boom they did not start, and one year is a short test.",
+          "also": [],
+          "image": "/figs/2026-12-23-6.jpg",
+          "imageAlt": "A drawn report card for 2026 economies. Good year: Canada, Poland. Slipped: Argentina. Homework late: Britain, France. Hard to grade: US, China. Lesson: act early.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "Geopolitics"
+          ],
+          "emailHead": "Which economies passed 2026?",
+          "emailTeaser": "Canada gets a gold star. Argentina slips a grade.",
+          "imageW": 1280,
+          "imageH": 1905
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Breakthroughs make news.",
+    "b": "Follow-through makes history.",
+    "line": "New treatments, trade pacts and cheap AI all had their moment. Regulators, ports and trust decide who gets to use them."
+  },
+  "cover": "/figs/2026-12-23-cover.jpg",
+  "coverAlt": "Science aced it. India eyes $58tn. AI tutor: ₹20. China builds, Oracle rents. Britain and France owe homework.",
+  "stressIndex": {
+    "score": 43,
+    "band": "Elevated",
+    "asOf": "2026-12-22"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25465.1992,
+        "asOf": "2026-12-22",
+        "prev": 25562.5508,
+        "week": 25900.5996,
+        "spark": [
+          25044.6504,
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25,
+          25728.5508,
+          25562.5508,
+          25465.1992
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7318.0698,
+        "asOf": "2026-12-22",
+        "prev": 7349.1602,
+        "week": 6893.46,
+        "spark": [
+          7520.9302,
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301,
+          7349.1602,
+          7318.0698
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.011,
+        "asOf": "2026-12-22",
+        "prev": 5.01,
+        "week": 4.839,
+        "spark": [
+          4.983,
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979,
+          5.01,
+          5.011
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 90.61,
+        "asOf": "2026-12-21",
+        "prev": 90.02,
+        "week": 84.78,
+        "spark": [
+          91.49,
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66,
+          90.02,
+          90.61
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3635.8999,
+        "asOf": "2026-12-21",
+        "prev": 3677.8999,
+        "week": 3689.6001,
+        "spark": [
+          4030.2,
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001,
+          3677.8999,
+          3635.8999
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.303,
+        "asOf": "2026-12-21",
+        "prev": 92.31,
+        "week": 92.381,
+        "spark": [
+          93.9631,
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951,
+          92.31,
+          92.303
+        ]
+      }
+    ]
+  }
+}

@@ -29,6 +29,7 @@ const PUBLISHERS: Record<string, string> = {
   "neuralnetworksanddeeplearning.com": "Michael Nielsen",
   "darioamodei.com": "Dario Amodei",
   "thenewsminute.com": "The News Minute",
+  "freepressjournal.in": "Free Press Journal",
   "whichcar.com.au": "WhichCar",
   "octopus-os.si": "Octopus OS",
   "businesstoday.in": "Business Today",
