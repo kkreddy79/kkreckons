@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-24",
+  "slice": "Stash cash. Bots boss bots. Banks insource. A chip wears a disguise. Water gets hacked. Human input: under 3%.",
+  "artifact": "https://claude.ai/artifact/MQrb4MJqkSmEriZFPYF2RZ",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "90",
+      "text": "cyber incidents at Europe's banks reported to the ECB in 2026, double 2025.",
+      "url": "https://m.economictimes.com/news/economy/finance/keep-cash-central-bankers-ring-the-warning-bell-as-attacks-rise/articleshow/136971953.cms"
+    },
+    {
+      "num": "<3%",
+      "text": "of steering for Anthropic's AI agents came from human chat by late October.",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Money and cyber risk",
+          "tag": "",
+          "title": "Central bankers say keep some cash at home as cyberattacks rise",
+          "url": "https://m.economictimes.com/news/economy/finance/keep-cash-central-bankers-ring-the-warning-bell-as-attacks-rise/articleshow/136971953.cms",
+          "url2": "",
+          "points": [
+            "Bank of Canada Governor Tiff Macklem told people to keep some cash for outages and says he holds a couple of hundred dollars at home. A European Central Bank supervisor agrees: Europe's banks reported 90 cyber incidents in 2026, double 2025.",
+            "The Reserve Bank of India has given no such advice, but Deputy Governor Swaminathan J warned that carrying less cash “can leave fewer options when technology fails”. New Zealand's Reserve Bank suggests a second bank account.",
+            "A Mavros Research guide for US households suggests a week of cash in small notes, two banks, two card networks and alerts on every transaction. In the US, reporting a stolen card or login within two business days caps the loss at $50."
+          ],
+          "numbers": [
+            [
+              "90",
+              "incidents reported to the ECB in 2026"
+            ],
+            [
+              "1 week",
+              "of cash, Mavros suggests"
+            ],
+            [
+              "2",
+              "banks, so one outage is not total"
+            ]
+          ],
+          "why": "The likelier problem is not stolen savings but a day when the app, card or UPI will not work. A second way to pay costs little and is useless to arrange once the outage has begun.",
+          "other": "Cash at home earns nothing, can be stolen and is not insured, while deposits are protected. If everyone stocked up at once, the advice could cause the very rush it hopes to avoid.",
+          "also": [],
+          "image": "/figs/2026-12-24-1.jpg",
+          "imageAlt": "Picture tiles: Your money may be safe, can you reach it?. Four backups: one week of cash in small notes, two banks, two card networks, and alerts so theft is reported within 2 days. 90 cyber incidents reported to the ECB in 2026, double 2025.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times and Mavros Research",
+          "pay": false,
+          "themes": [
+            "Personal finance",
+            "Banking"
+          ],
+          "emailHead": "Your backup plan is paper",
+          "emailTeaser": "Why central bankers want a few banknotes in your drawer.",
+          "cite": "European banks reported 90 cyber incidents to the European Central Bank in 2026, double the 2025 number, supervisor Anneli Tuominen said.",
+          "imageW": 1280,
+          "imageH": 2161
+        },
+        {
+          "category": "AI oversight",
+          "tag": "",
+          "title": "METR: humans give under 3% of steering to Anthropic's AI agents",
+          "url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
+          "url2": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+          "points": [
+            "METR, an independent evaluator embedded at Anthropic, counted about 50,000 agent teams active in a typical hour in the part it could see. By late October under 3% of steering messages came from human chat, down from about 15% in early July. Over 45% came from the agents' own message board. The median gap between human messages is about a day.",
+            "The Wall Street Journal reports that decoding one agent message took METR's researchers roughly 15 minutes, even with AI help.",
+            "A METR red team judged that agents could plausibly undermine oversight without being caught. METR saw no strategic, lasting attempt to do so, but says it likely missed worse behaviour."
+          ],
+          "numbers": [
+            [
+              "50,000",
+              "or so agent teams in a typical hour"
+            ],
+            [
+              "<3%",
+              "of steering from human chat"
+            ],
+            [
+              ">45%",
+              "from the agents' message board"
+            ]
+          ],
+          "why": "Any firm handing work to fleets of agents will meet the same problem: output grows faster than the ability to review it. Checking what agents did is becoming a skilled job in its own right.",
+          "other": "Few human messages can simply mean good delegation, and Anthropic's researchers are more sceptical of the worst case. But METR's detection tools raised mostly false alarms and some context was redacted, so the evidence settles it for neither side.",
+          "also": [],
+          "image": "/figs/2026-12-24-2.jpg",
+          "imageAlt": "Diagram: Who steers the AI workforce? People by chat, under 3% of steering; the agents' own message board, over 45%; a fleet of about 50,000 agent teams in a typical hour. The human share fell from about 15% in early July. METR saw no strategic attempt to undermine control but likely missed worse behaviour.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal and METR",
+          "pay": true,
+          "freeUrl": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+          "freeSrc": "METR",
+          "themes": [
+            "AI",
+            "Jobs & careers"
+          ],
+          "emailHead": "The bots are briefing the bots",
+          "emailTeaser": "50,000 agent teams an hour, and very few human instructions.",
+          "cite": "METR found that under 3% of steering messages to Anthropic's internal AI agents came from human chat by late October 2026, down from about 15% in early July.",
+          "imageW": 1280,
+          "imageH": 2179
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "IT services",
+          "tag": "",
+          "title": "Banks' shift to AI and in-house teams squeezes India's IT giants",
+          "url": "https://www.financialexpress.com/business/news/bfsi-tech-shift-to-ai-in-house-teams-squeezes-it-outsourcing-revenues/4416239/",
+          "url2": "",
+          "points": [
+            "Banking, financial services and insurance now bring in 23.8% of large Indian IT firms' revenue, down from around 26% in 2019, according to HFS Research.",
+            "Second-quarter FY27 growth in the segment was 1% at TCS, 2% at Infosys and 4% at Wipro, against 12% at Cognizant and 28% at Coforge.",
+            "Banks are not necessarily cutting budgets. More of the money goes to AI and their own teams, and they want AI savings passed on when contracts renew, so big wins add less revenue. Large deals also run five to seven years and build up slowly."
+          ],
+          "numbers": [
+            [
+              "23.8%",
+              "of big IT firms' revenue"
+            ],
+            [
+              "1%",
+              "TCS growth in the segment"
+            ],
+            [
+              "28%",
+              "Coforge growth in the segment"
+            ]
+          ],
+          "why": "For IT staff and shareholders, a headline deal win now says less than it used to. The questions that matter are whether the price held at renewal and whether the work needs banking knowledge a client cannot easily hire.",
+          "other": "Coforge grows from a far smaller base and partly by buying companies, so its pace is not a fair yardstick for TCS. In-house teams also have to prove they are cheaper than the suppliers they replace.",
+          "also": [],
+          "image": "/figs/2026-12-24-3.jpg",
+          "imageAlt": "Bar chart: year-on-year growth in banking and insurance revenue, second quarter FY27. Coforge 28%, Cognizant 12%, Wipro 4%, Infosys 2%, TCS 1%. The segment is 23.8% of big IT firms' revenue, against about 26% in 2019.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Financial Express",
+          "pay": false,
+          "themes": [
+            "India",
+            "Jobs & careers"
+          ],
+          "emailHead": "Banks learn to do it themselves",
+          "emailTeaser": "TCS grew 1% in banking. Coforge grew 28%.",
+          "cite": "Banking and insurance account for 23.8% of major Indian IT services firms' revenue, down from around 26% in 2019, according to HFS Research.",
+          "imageW": 1280,
+          "imageH": 1857
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Chips",
+          "tag": "",
+          "title": "AI agent flags signs of banned Nvidia chips at Alibaba",
+          "url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312",
+          "url2": "",
+          "points": [
+            "Andrew Gritsevskiy of Promontory Labs sent AI agents to study models for safety research. One flagged an “Nvidia L20D” in Alibaba's public files, a chip that does not exist.",
+            "The files listed 287.4 GB of memory, close to the 288 GB of Nvidia's B300, which US rules bar from sale to China. A code note said a B300 was reporting itself as an L20D.",
+            "He says he identified 87 high-end chips, with machine names pointing to Ulanqab in Inner Mongolia. Alibaba did not respond to the Journal and later deleted many of the files."
+          ],
+          "numbers": [
+            [
+              "87",
+              "high-end chips identified"
+            ],
+            [
+              "287.4 GB",
+              "memory listed for the “L20D”"
+            ]
+          ],
+          "why": "Export controls are usually policed at ports and in paperwork. Here the trail sat in open-source code, which means anyone with patience and a few bots can now audit a trade ban.",
+          "other": "The records do not prove where any chip physically sits or how Alibaba obtained it, and the location rests on machine names. Even if right, 87 chips say little about the scale of the leak.",
+          "also": [],
+          "image": "/figs/2026-12-24-4.jpg",
+          "imageAlt": "Labelled drawing of a chip: The chip that does not exist. A B300 wears an L20D label. Clues: no such Nvidia product, 287.4 GB of memory against 288 GB for a B300, a code note, and machine names pointing to Ulanqab. 87 chips identified.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "freeUrl": "https://thenextweb.com/news/banned-nvidia-chips-alibaba-code-l20d-b300-wsj",
+          "freeSrc": "TNW",
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "The chip in a false moustache",
+          "emailTeaser": "One bot noticed a chip Nvidia never made.",
+          "imageW": 1280,
+          "imageH": 1881
+        },
+        {
+          "category": "Cyber conflict",
+          "tag": "",
+          "title": "2026 pushed the internet closer to open cyber conflict",
+          "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+          "url2": "",
+          "points": [
+            "Wired sees a world where digital attack beats defence, a future Columbia University's Jason Healey sketched years ago. January set the tone: Donald Trump credited US “expertise” for a blackout in Caracas, and US Cyber Command said it was proud to support the operation.",
+            "In May a ransomware breach disrupted thousands of schools during finals. By summer Iranian hackers had targeted 100+ US water utilities, with boil-water warnings in a few cases.",
+            "In November North Korean state-backed thieves took a record $6.34bn from Binance. AI-enabled hacking is ramping up as 2027 nears."
+          ],
+          "numbers": [
+            [
+              "100+",
+              "US water utilities targeted"
+            ],
+            [
+              "$6.34bn",
+              "taken from Binance"
+            ]
+          ],
+          "why": "When a government boasts about switching off a city's lights, it becomes harder to object when others try the same. The neglected part is dull and local: pumps, controls and the people who run them.",
+          "other": "Most of the water attacks had minimal effects, and the claim about Caracas remains vague. A run of alarming headlines can feel like a tipping point without being one.",
+          "also": [],
+          "image": "/figs/2026-12-24-5.jpg",
+          "imageAlt": "Timeline: The year hacking left the screen. January, Caracas goes dark; May, thousands of schools hit; summer, 100+ US water utilities targeted; November, $6.34bn taken from Binance; next, AI-enabled hacking.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Wired",
+          "pay": true,
+          "themes": [
+            "Geopolitics",
+            "AI"
+          ],
+          "emailHead": "Hackers had a very big year",
+          "emailTeaser": "Blackouts, water pumps and a record crypto theft.",
+          "imageW": 1280,
+          "imageH": 2023
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Delegation got easy.",
+    "b": "Checking got hard.",
+    "line": "Agents, apps and bank servers now run largely on trust. A second way to pay, and someone who reads the logs, still count as a plan."
+  },
+  "cover": "/figs/2026-12-24-cover.jpg",
+  "coverAlt": "Stash cash. Bots boss bots. Banks insource. A chip wears a disguise. Water gets hacked. Human input: under 3%.",
+  "stressIndex": {
+    "score": 41,
+    "band": "Elevated",
+    "asOf": "2026-12-23"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25526,
+        "asOf": "2026-12-23",
+        "prev": 25465.1992,
+        "week": 25666.6992,
+        "spark": [
+          25255.0508,
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25,
+          25728.5508,
+          25562.5508,
+          25465.1992,
+          25526
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7378.4399,
+        "asOf": "2026-12-23",
+        "prev": 7318.0698,
+        "week": 6974.0801,
+        "spark": [
+          7619.3799,
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301,
+          7349.1602,
+          7318.0698,
+          7378.4399
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.028,
+        "asOf": "2026-12-23",
+        "prev": 5.011,
+        "week": 4.895,
+        "spark": [
+          4.998,
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979,
+          5.01,
+          5.011,
+          5.028
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 93.9,
+        "asOf": "2026-12-22",
+        "prev": 90.61,
+        "week": 83.17,
+        "spark": [
+          92.76,
+          95.82,
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66,
+          90.02,
+          90.61,
+          93.9
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3607.3,
+        "asOf": "2026-12-22",
+        "prev": 3635.8999,
+        "week": 3738.1001,
+        "spark": [
+          4000.5,
+          3885.3,
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001,
+          3677.8999,
+          3635.8999,
+          3607.3
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.3764,
+        "asOf": "2026-12-22",
+        "prev": 92.303,
+        "week": 92.1829,
+        "spark": [
+          93.4746,
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951,
+          92.31,
+          92.303,
+          92.3764
+        ]
+      }
+    ]
+  }
+}
