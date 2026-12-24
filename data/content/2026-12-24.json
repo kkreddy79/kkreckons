@@ -48,7 +48,7 @@
           "other": "Cash at home earns nothing, can be stolen and is not insured, while deposits are protected. If everyone stocked up at once, the advice could cause the very rush it hopes to avoid.",
           "also": [],
           "image": "/figs/2026-12-24-1.jpg",
-          "imageAlt": "Picture tiles: Your money may be safe, can you reach it?. Four backups: one week of cash in small notes, two banks, two card networks, and alerts so theft is reported within 2 days. 90 cyber incidents reported to the ECB in 2026, double 2025.",
+          "imageAlt": "Checklist: Your money may be safe, can you reach it? Four backups: one week of cash in small notes, two banks, two card networks, and alerts so theft is reported within 2 days. 90 cyber incidents reported to the ECB in 2026, double 2025.",
           "imageCredit": "Original graphic: KKReckons",
           "src": "The Economic Times and Mavros Research",
           "pay": false,
@@ -60,7 +60,7 @@
           "emailTeaser": "Why central bankers want a few banknotes in your drawer.",
           "cite": "European banks reported 90 cyber incidents to the European Central Bank in 2026, double the 2025 number, supervisor Anneli Tuominen said.",
           "imageW": 1280,
-          "imageH": 2161
+          "imageH": 2095
         },
         {
           "category": "AI oversight",
@@ -91,7 +91,7 @@
           "other": "Few human messages can simply mean good delegation, and Anthropic's researchers are more sceptical of the worst case. But METR's detection tools raised mostly false alarms and some context was redacted, so the evidence settles it for neither side.",
           "also": [],
           "image": "/figs/2026-12-24-2.jpg",
-          "imageAlt": "Diagram: Who steers the AI workforce? People by chat, under 3% of steering; the agents' own message board, over 45%; a fleet of about 50,000 agent teams in a typical hour. The human share fell from about 15% in early July. METR saw no strategic attempt to undermine control but likely missed worse behaviour.",
+          "imageAlt": "Charts: Who steers the AI workforce? Mostly not people. Share of steering messages in late October: people by chat, under 3%; the agents' own message board, over 45%; the rest through other channels. The human share fell from about 15% in early July. About 50,000 agent teams in a typical hour. METR saw no strategic attempt to undermine control but likely missed worse behaviour.",
           "imageCredit": "Original graphic: KKReckons",
           "src": "The Wall Street Journal and METR",
           "pay": true,
@@ -105,7 +105,7 @@
           "emailTeaser": "50,000 agent teams an hour, and very few human instructions.",
           "cite": "METR found that under 3% of steering messages to Anthropic's internal AI agents came from human chat by late October 2026, down from about 15% in early July.",
           "imageW": 1280,
-          "imageH": 2179
+          "imageH": 2304
         }
       ]
     },
