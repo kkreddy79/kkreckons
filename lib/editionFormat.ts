@@ -26,6 +26,8 @@ export type Edition = {
 };
 
 const PUBLISHERS: Record<string, string> = {
+  "metr.org": "METR",
+  "financialexpress.com": "The Financial Express",
   "neuralnetworksanddeeplearning.com": "Michael Nielsen",
   "darioamodei.com": "Dario Amodei",
   "thenewsminute.com": "The News Minute",

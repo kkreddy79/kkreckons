@@ -1,5 +1,81 @@
 [
   {
+    "date": "2026-12-24",
+    "slice": "Stash cash. Bots boss bots. Banks insource. A chip wears a disguise. Water gets hacked. Human input: under 3%.",
+    "artifact": "https://claude.ai/artifact/MQrb4MJqkSmEriZFPYF2RZ",
+    "readingMinutes": 7,
+    "image": "/figs/2026-12-24-1.jpg",
+    "cover": "/figs/2026-12-24-cover.jpg",
+    "coverAlt": "Stash cash. Bots boss bots. Banks insource. A chip wears a disguise. Water gets hacked. Human input: under 3%.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Central bankers say keep some cash at home as cyberattacks rise",
+        "category": "Money and cyber risk",
+        "tag": "",
+        "url": "https://m.economictimes.com/news/economy/finance/keep-cash-central-bankers-ring-the-warning-bell-as-attacks-rise/articleshow/136971953.cms",
+        "src": "The Economic Times and Mavros Research",
+        "pay": false,
+        "themes": [
+          "Personal finance",
+          "Banking"
+        ]
+      },
+      {
+        "section": "Pick of the day",
+        "title": "METR: humans give under 3% of steering to Anthropic's AI agents",
+        "category": "AI oversight",
+        "tag": "",
+        "url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
+        "src": "The Wall Street Journal and METR",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Banks' shift to AI and in-house teams squeezes India's IT giants",
+        "category": "IT services",
+        "tag": "",
+        "url": "https://www.financialexpress.com/business/news/bfsi-tech-shift-to-ai-in-house-teams-squeezes-it-outsourcing-revenues/4416239/",
+        "src": "The Financial Express",
+        "pay": false,
+        "themes": [
+          "India",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "AI agent flags signs of banned Nvidia chips at Alibaba",
+        "category": "Chips",
+        "tag": "",
+        "url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "2026 pushed the internet closer to open cyber conflict",
+        "category": "Cyber conflict",
+        "tag": "",
+        "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+        "src": "Wired",
+        "pay": true,
+        "themes": [
+          "Geopolitics",
+          "AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "slice": "Science aced it. India eyes $58tn. AI tutor: ₹20. China builds, Oracle rents. Britain and France owe homework.",
     "artifact": "https://claude.ai/artifact/9cQbvRWEKkW9GHZpntQ3Ra",
