@@ -1,5 +1,105 @@
 [
   {
+    "date": "2026-12-25",
+    "slice": "AI fakes 100,000 citations. Snacks go red, MG Indian. Ads lose humans, jabs fit one. Gravel rocks. Be human.",
+    "artifact": "https://claude.ai/artifact/U9WTumZcq89VztKSEqT2kV",
+    "readingMinutes": 10,
+    "image": "/figs/2026-12-25-1.jpg",
+    "cover": "/figs/2026-12-25-cover.jpg",
+    "coverAlt": "AI fakes 100,000 citations. Snacks go red, MG Indian. Ads lose humans, jabs fit one. Gravel rocks. Be human.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "AI is speeding up science, but fake citations topped 100,000 in 2025",
+        "category": "AI and science",
+        "tag": "",
+        "url": "https://www.nature.com/articles/d41586-026-03980-6",
+        "src": "Nature",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Health & science"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Warning labels are coming to India's packaged food, likely in 2028",
+        "category": "Food labels",
+        "tag": "",
+        "url": "https://www.thecore.in/business/india-packaged-food-fssai-red-warning-labels-supreme-court-2026-875965",
+        "src": "The Core and PLOS Global Public Health",
+        "pay": false,
+        "themes": [
+          "India",
+          "Health & science"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "SAIC cuts MG Motor India stake to 38.7% as JSW takes control",
+        "category": "Cars and China",
+        "tag": "Opinion",
+        "url": "https://www.thecore.in/opinion/the-plinth/saic-jsw-mg-motor-india-press-note-3-china-fdi-licensing-875722",
+        "src": "The Core",
+        "pay": false,
+        "themes": [
+          "India",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Viral AI 'ads' made with Meta's tool top 10 million views on X",
+        "category": "AI advertising",
+        "tag": "Opinion",
+        "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+        "src": "404 Media",
+        "pay": false,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Moderna gears up to make a personal cancer vaccine for each patient",
+        "category": "Cancer vaccines",
+        "tag": "",
+        "url": "https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Health & science"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "AI could end Big Tech's golden age, argues FT's Robert Armstrong",
+        "category": "Big Tech and markets",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "AI is faster, but wisdom is still human, says the FT at Christmas",
+        "category": "AI and people",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Jobs & careers"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "slice": "Stash cash. Bots boss bots. Banks insource. A chip wears a disguise. Water gets hacked. Human input: under 3%.",
     "artifact": "https://claude.ai/artifact/MQrb4MJqkSmEriZFPYF2RZ",

@@ -26,6 +26,8 @@ export type Edition = {
 };
 
 const PUBLISHERS: Record<string, string> = {
+  "thecore.in": "The Core",
+  "pmc.ncbi.nlm.nih.gov": "PubMed Central",
   "metr.org": "METR",
   "financialexpress.com": "The Financial Express",
   "neuralnetworksanddeeplearning.com": "Michael Nielsen",
