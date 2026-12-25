@@ -1,0 +1,601 @@
+{
+  "date": "2026-12-25",
+  "slice": "AI fakes 100,000 citations. Snacks go red, MG Indian. Ads lose humans, jabs fit one. Gravel rocks. Be human.",
+  "artifact": "https://claude.ai/artifact/U9WTumZcq89VztKSEqT2kV",
+  "readingMinutes": 10,
+  "callouts": [
+    {
+      "num": "2 in 3",
+      "text": "say AI opens up questions once thought impractical or impossible: Google survey",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+    },
+    {
+      "num": "74%",
+      "text": "would skip a mock pack with two warning symbols, a 2023 Indian test found",
+      "url": "https://www.thecore.in/business/india-packaged-food-fssai-red-warning-labels-supreme-court-2026-875965"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "AI and science",
+          "tag": "",
+          "title": "AI is speeding up science, but fake citations topped 100,000 in 2025",
+          "url": "https://www.nature.com/articles/d41586-026-03980-6",
+          "url2": "https://www.nature.com/articles/d41586-026-04157-x",
+          "points": [
+            "The promise: Google Research head Yossi Matias pictures every scientist, students included, running a virtual lab. In Google's survey of 1,600+ scientists, two-thirds say they can now pursue questions once thought impractical or impossible.",
+            "The progress: an OpenAI chatbot cracked an 80-year-old Erdős maths challenge in May. Anthropic has opened 270 AI-found biology ideas for outside labs to test, with grants. Its co-founder Jared Kaplan expects AI in almost all important discoveries.",
+            "The gaps: a Nature study estimates 100,000+ made-up citations in 2025 alone. A Nature editorial says AI firms rarely submit findings to journals or reveal methods. Eight of the 270 biology ideas carry a patent filing note."
+          ],
+          "numbers": [
+            [
+              "2 in 3",
+              "say AI opens once-impractical questions (Google survey)"
+            ],
+            [
+              "100k+",
+              "made-up citations in 2025 (study estimate)"
+            ],
+            [
+              "8",
+              "of 270 biology ideas with a patent filing note"
+            ]
+          ],
+          "why": "When a student can run a virtual lab, a good question counts for more than a big budget. That could be a real opening for smaller labs, in India as much as in the US. The gains last only if checking keeps pace with discovery.",
+          "other": "The loudest optimists sell the tools: Google and Anthropic both benefit if labs adopt them. A survey records what scientists feel, not what holds up. If reviewers can't keep up, faster science may simply mean more noise.",
+          "also": [
+            {
+              "title": "Almost all important discoveries will involve AI, says Anthropic co-founder (Nature)",
+              "url": "https://www.nature.com/articles/d41586-026-04061-4"
+            },
+            {
+              "title": "The study: hallucinated citations in the scientific record (Nature)",
+              "url": "https://www.nature.com/articles/s41586-026-11457-9"
+            },
+            {
+              "title": "Anthropic's biology ideas and the patent question (Nature)",
+              "url": "https://www.nature.com/articles/d41586-026-04177-7"
+            },
+            {
+              "title": "Free: Google's data on how scientists use AI",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+            },
+            {
+              "title": "Free: earlier preprint of the citations study (arXiv)",
+              "url": "https://arxiv.org/abs/2605.07723"
+            }
+          ],
+          "image": "/figs/2026-12-25-1.jpg",
+          "imageAlt": "Two sides: AI gives science a faster engine. Gains: virtual labs for every scientist, an 80-year-old maths challenge solved, 270 biology ideas open for testing. Gaps: 100,000+ made-up citations in 2025, undisclosed methods, 8 patent filing notes. Main figure: 2 in 3 say AI opens once-impractical questions.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Nature",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Health & science"
+          ],
+          "emailHead": "Science gets a turbo and a warning",
+          "emailTeaser": "Virtual labs for all, if someone checks the footnotes.",
+          "cite": "More than 100,000 hallucinated citations entered the scientific record in 2025 alone, according to an estimate in a Nature study published on 23 December 2026.",
+          "imageW": 1280,
+          "imageH": 1923
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Food labels",
+          "tag": "",
+          "title": "Warning labels are coming to India's packaged food, likely in 2028",
+          "url": "https://www.thecore.in/business/india-packaged-food-fssai-red-warning-labels-supreme-court-2026-875965",
+          "url2": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13505920/",
+          "points": [
+            "On 13 August the Supreme Court gave food regulator FSSAI a \"last chance\", The Core reports. On 26 November it ordered a rework of FSSAI's plan: one red hexagon on foods high in two or more of added sugar, salt and added saturated fat.",
+            "New rules are due within four months, with a progress check around 4 February. Firms then get 365 days, so The Core sees labels as unlikely before 2028.",
+            "In a 2023 National Institute of Nutrition test, 74% said they would skip a mock pack with two warnings. A separate study of 112 grocery shoppers found low nutrition literacy; almost all wanted mandatory labels."
+          ],
+          "numbers": [
+            [
+              "74%",
+              "would skip a mock pack with two warnings"
+            ],
+            [
+              "365",
+              "days for firms to change packs"
+            ],
+            [
+              "112",
+              "shoppers in the label study"
+            ]
+          ],
+          "why": "Shoppers spend seconds at the shelf. A symbol on the front can reach people that small print on the back does not, especially those short of time or uneasy with numbers. For food companies, recipes and health claims now carry legal risk.",
+          "other": "Saying you would skip a snack is easier than skipping it: price, taste and habit still count. Firms could trim sugar to just under the limit and add sweeteners. And loose food and restaurant meals would carry no warning at all.",
+          "also": [],
+          "image": "/figs/2026-12-25-2.jpg",
+          "imageAlt": "Timeline of India's food warning labels: 13 August last chance from the Supreme Court; 26 November order to rework the plan; review around 4 February; rules due within four months; labels likely in 2028 at the earliest. 74% said they would skip a mock pack with two warnings.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Core and PLOS Global Public Health",
+          "pay": false,
+          "themes": [
+            "India",
+            "Health & science"
+          ],
+          "emailHead": "Your snack may soon wear red",
+          "emailTeaser": "74% would skip a pack with two warnings. In theory.",
+          "cite": "On 26 November 2026, India's Supreme Court directed food regulator FSSAI to rework its warning-label proposal for packaged food.",
+          "imageW": 1280,
+          "imageH": 2019
+        },
+        {
+          "category": "Cars and China",
+          "tag": "Opinion",
+          "title": "SAIC cuts MG Motor India stake to 38.7% as JSW takes control",
+          "url": "https://www.thecore.in/opinion/the-plinth/saic-jsw-mg-motor-india-press-note-3-china-fdi-licensing-875722",
+          "url2": "",
+          "points": [
+            "China's SAIC agreed on 10 December to cut its stake in JSW MG Motor India from 49% to 38.7%. Sajjan Jindal's JSW Group goes from 35% to 47.5%, with voting rights expected to reach about 60%.",
+            "Columnist Dev Chandrasekhar argues that Chinese carmakers now earn from India through licences and parts, not ownership. Nearly 70% of MG India's FY26 purchases came from SAIC and its associates, he notes, citing Mint.",
+            "Approval rules for Chinese investment left SAIC little room to add money, and MG India has lost money six years running. SAIC stays as technology and brand partner, for a fee."
+          ],
+          "numbers": [
+            [
+              "38.7%",
+              "SAIC's stake, down from 49%"
+            ],
+            [
+              "~60%",
+              "voting rights JSW is expected to hold"
+            ],
+            [
+              "~70%",
+              "of FY26 purchases from SAIC and associates"
+            ]
+          ],
+          "why": "Owning the company is not the same as owning the know-how. India gains control of the boardroom, but skills in platforms, software and battery cells stay elsewhere until local suppliers catch up. Local content is the number to watch.",
+          "other": "Renting technology can be a sensible first step. SAIC's royalty came to only about 1.5% of FY26 revenue, and control lets JSW push for more Indian suppliers. This is one columnist's reading, and the licence terms are not public.",
+          "also": [],
+          "image": "/figs/2026-12-25-3.jpg",
+          "imageAlt": "Bar chart of JSW MG Motor India stakes: SAIC falls from 49% to 38.7%, JSW Group rises from 35% to 47.5%. About 60% of votes expected for JSW, about 70% of FY26 purchases from SAIC and associates, royalty about 1.5% of revenue.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Core",
+          "pay": false,
+          "themes": [
+            "India",
+            "Geopolitics"
+          ],
+          "emailHead": "MG's new driver, same old parts bin",
+          "emailTeaser": "SAIC gives up votes and keeps the royalty.",
+          "cite": "On 10 December 2026, SAIC Motor agreed to cut its stake in JSW MG Motor India from 49% to 38.7%, The Core reports.",
+          "imageW": 1280,
+          "imageH": 2017
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "AI advertising",
+          "tag": "Opinion",
+          "title": "Viral AI 'ads' made with Meta's tool top 10 million views on X",
+          "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+          "url2": "",
+          "points": [
+            "On 17 December marketer Mukund Kapoor posted two hair-oil clips on X, 404 Media reports. The women, the rooms and the bottle were all generated, each ad from one text prompt in Meta's Muse Video 2.",
+            "Other accounts reposted the clips on Instagram as a warning about AI. An X user then shared four versions, with women of different ethnicities, as a suspected covert campaign. That post passed 10 million views.",
+            "Writer Jason Koebler argues Meta no longer just rewards AI slop but helps advertisers make it. Its Advantage+ tool can match slightly different versions of an ad to different audiences."
+          ],
+          "numbers": [
+            [
+              "10m+",
+              "views for the most viral post"
+            ],
+            [
+              "1",
+              "text prompt behind each ad"
+            ],
+            [
+              "100k+",
+              "views for the original post within a day"
+            ]
+          ],
+          "why": "When a convincing person takes one line of text, a friendly face in an ad proves nothing. Shoppers are safer judging the product and the seller. Small firms gain cheap adverts, while human creators gain a tireless rival.",
+          "other": "These clips weren't meant to fool anyone: Kapoor labelled them a test and wrote up how he made them. The confusion came when others dropped the context. And cheap tools can help a small shop compete with a big brand.",
+          "also": [],
+          "image": "/figs/2026-12-25-4.jpg",
+          "imageAlt": "Loop diagram: a marketer posts two AI hair-oil clips on X on 17 December; Instagram accounts repost them as a warning; an X user shares four versions as a suspected covert campaign, drawing over 10 million views. 404 Media argues Meta now helps advertisers make AI slop.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "404 Media",
+          "pay": false,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "The hair is fake. So is she",
+          "emailTeaser": "One prompt per ad, and 10 million views later.",
+          "cite": "An X post sharing AI-generated hair-oil ads made with Meta's Muse Video 2 drew more than 10 million views, 404 Media reported on 24 December 2026.",
+          "imageW": 1280,
+          "imageH": 1989
+        },
+        {
+          "category": "Cancer vaccines",
+          "tag": "",
+          "title": "Moderna gears up to make a personal cancer vaccine for each patient",
+          "url": "https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "The FT visited Moderna's plant near Boston, which is preparing to make a melanoma vaccine tailored to each patient's tumour. Developed with Merck, it is under review by the US regulator, with approval expected in late June 2027.",
+            "In a late-stage trial, adding it to Merck's Keytruda after surgery cut the risk of recurrence or death by 42% against Keytruda alone. Early bladder cancer results are encouraging; lung and kidney trials could be tougher.",
+            "Every batch is custom-made, and biopsy to injection takes about six weeks. Moderna gives no price yet. Rivals BioNTech and Roche dropped a colorectal vaccine in August. A separate preventive jab is on trial in Oxford."
+          ],
+          "numbers": [
+            [
+              "42%",
+              "lower risk of melanoma recurrence or death (AJMC)"
+            ],
+            [
+              "~6",
+              "weeks from biopsy to injection"
+            ]
+          ],
+          "why": "Most medicines are made for the average patient. This one is made for a single person. If costs fall, care after cancer surgery could change. If they don't, it may stay in the richest health systems, a question for India as much as the US.",
+          "other": "Melanoma may be the easy case, because its tumours give a vaccine more targets. Fewer relapses are not yet proof of longer lives. And making one patient's medicine at a time is a hard way to bring prices down.",
+          "also": [
+            {
+              "title": "Free: the melanoma trial results (AJMC)",
+              "url": "https://www.ajmc.com/view/merck-moderna-cancer-vaccine-cuts-melanoma-recurrence-risk-by-42-"
+            }
+          ],
+          "image": "/figs/2026-12-25-5.jpg",
+          "imageAlt": "Picture tiles on Moderna's cancer vaccine: melanoma, 42% lower risk of recurrence or death; bladder, encouraging early results; lung and kidney, trials running; prevention, a separate jab on trial in Oxford. About six weeks from biopsy to injection, no price yet.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Health & science"
+          ],
+          "emailHead": "A cancer jab with your name on it",
+          "emailTeaser": "It cut melanoma risk 42%. Now comes the factory test.",
+          "cite": "Adding intismeran to Keytruda cut the risk of melanoma recurrence or death by 42% against Keytruda alone, according to phase 3 results reported in October 2026.",
+          "imageW": 1280,
+          "imageH": 1855
+        },
+        {
+          "category": "Big Tech and markets",
+          "tag": "Opinion",
+          "title": "AI could end Big Tech's golden age, argues FT's Robert Armstrong",
+          "url": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Robert Armstrong argues that early 2026's slump in software shares was a first tremor, not a blip. The S&P 500 software index fell by a fifth in under four weeks on fears that AI would replace business software. It had recovered by summer.",
+            "Digital giants grew richer as they grew bigger. AI may not work that way, he says, so today's leaders could end up like IBM: still profitable, no longer untouchable.",
+            "One alternative is \"Halo\" firms, with heavy assets and low obsolescence. Gravel producer Vulcan Materials has returned 14% a year for a century. Slower population growth could cap demand for such firms."
+          ],
+          "numbers": [
+            [
+              "1/5",
+              "fall in the S&P 500 software index, early 2026"
+            ],
+            [
+              "14%",
+              "a year over 100 years at Vulcan Materials"
+            ]
+          ],
+          "why": "Anyone with a broad US index fund already leans on a few digital giants. The question is whether the next decade's profits will come from the same names. It is a prompt to know what you own, not a signal to trade.",
+          "other": "The software scare passed within months, which may mean the giants are sturdier than feared. Cash, data and loyal customers are hard to copy. Armstrong himself calls his view of future winners a guess.",
+          "also": [],
+          "image": "/figs/2026-12-25-6.jpg",
+          "imageAlt": "Two sides: digital giants that grew richer with scale but could end up like IBM, against Halo firms with heavy assets and low obsolescence, limited by slower population growth. Main figure: Vulcan Materials returned 14% a year for 100 years.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "AI"
+          ],
+          "emailHead": "Big Tech's moat meets a gravel pit",
+          "emailTeaser": "Why a columnist is looking at sand and stones.",
+          "imageW": 1280,
+          "imageH": 1795
+        },
+        {
+          "category": "AI and people",
+          "tag": "Opinion",
+          "title": "AI is faster, but wisdom is still human, says the FT at Christmas",
+          "url": "https://www.ft.com/content/8c1acb10-939b-471f-b482-449c331efdc6?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "The FT's Christmas editorial finds something useful in AI anxiety: it pushes people to ask what makes them human. On raw data skills, it says, bots are now hard to tell from us.",
+            "Consciousness splits the experts. AI pioneer Geoffrey Hinton thinks bots are likely to get there. Neuroscientist Anil Seth says it takes senses, a body and empathy.",
+            "Wisdom is where the FT sees our edge, because it grows from judgment and experience. It wants young workers to learn alongside people, and students to debate face to face. It notes that experienced workers now find jobs more easily than newcomers."
+          ],
+          "numbers": [],
+          "why": "Judgment needs practice, and practice needs a first job. If firms hire only the experienced, tomorrow's wise heads never get their start. For students and parents, arguing well, listening and working with others look like skills that last.",
+          "other": "People are not always wise, and a gut feeling can be plain bias. Machines may also pick up more judgment than the FT expects. If they do, the human edge will need a better defence than instinct.",
+          "also": [],
+          "image": "/figs/2026-12-25-7.jpg",
+          "imageAlt": "One big line, paraphrasing the FT View: machines can hold the facts, but knowing what is wise is still our job. Where it blurs: data skills and consciousness. Where people lead: wisdom built on judgment, experience, real work and debate.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Jobs & careers"
+          ],
+          "emailHead": "What robots can't unwrap",
+          "emailTeaser": "The FT's Christmas case for human judgment.",
+          "imageW": 1280,
+          "imageH": 1753
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Control is changing hands.",
+    "b": "Dependence is not.",
+    "line": "Labs lean on AI, shoppers on small print, MG on Chinese parts and portfolios on a few tech giants. Know what you rely on."
+  },
+  "cover": "/figs/2026-12-25-cover.jpg",
+  "coverAlt": "AI fakes 100,000 citations. Snacks go red, MG Indian. Ads lose humans, jabs fit one. Gravel rocks. Be human.",
+  "stressIndex": {
+    "score": 40,
+    "band": "Elevated",
+    "asOf": "2026-12-24"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25280.4004,
+        "asOf": "2026-12-24",
+        "prev": 25526,
+        "week": 25660.25,
+        "spark": [
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25,
+          25728.5508,
+          25562.5508,
+          25465.1992,
+          25526,
+          25280.4004
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7430.9302,
+        "asOf": "2026-12-24",
+        "prev": 7378.4399,
+        "week": 7196.6001,
+        "spark": [
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301,
+          7349.1602,
+          7318.0698,
+          7378.4399,
+          7430.9302
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.028,
+        "asOf": "2026-12-24",
+        "prev": 5.028,
+        "week": 4.971,
+        "spark": [
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979,
+          5.01,
+          5.011,
+          5.028,
+          5.028
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 88.22,
+        "asOf": "2026-12-24",
+        "prev": 90.65,
+        "week": 89.66,
+        "spark": [
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66,
+          90.02,
+          90.61,
+          93.9,
+          90.65,
+          88.22
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3646.7,
+        "asOf": "2026-12-24",
+        "prev": 3618.6001,
+        "week": 3734.6001,
+        "spark": [
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001,
+          3677.8999,
+          3635.8999,
+          3607.3,
+          3618.6001,
+          3646.7
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.7483,
+        "asOf": "2026-12-23",
+        "prev": 92.3764,
+        "week": 92.01,
+        "spark": [
+          93.4653,
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951,
+          92.31,
+          92.303,
+          92.3764,
+          92.7483
+        ]
+      }
+    ]
+  }
+}
