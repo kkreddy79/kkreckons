@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-26",
+  "slice": "Bots apply, bots deny. China runs the tap. We misread monkeys and Moderna. Banks get 1 day. Hackers hire bots.",
+  "artifact": "https://claude.ai/artifact/SrFR5WFSPJndXzhGhuSYpw",
+  "readingMinutes": 6,
+  "callouts": [
+    {
+      "num": "291",
+      "text": "Applications for every hire. It was about 100 in early 2021, says Ashby.",
+      "url": "https://www.ashbyhq.com/talent-trends-report/reports/2023-recruiter-productivity-trends-report"
+    },
+    {
+      "num": "+745%",
+      "text": "Moderna's 2026 gain. In 2025 it was the S&P 500's most shorted stock.",
+      "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Jobs & careers",
+          "tag": "",
+          "title": "AI hiring 'doom loop': 291 applications for every hire",
+          "url": "https://www.axios.com/2026/12/24/bots-hiring-application-slop",
+          "url2": "",
+          "points": [
+            "Axios describes a doom loop: job seekers use AI to fire off applications, employers use AI to filter them, and the rejected send more. Ashby counts 291 applications per hire, against roughly 100 in early 2021.",
+            "Trust is fraying. Axios says 90% of US employers have turned away real people whose applications looked fake, and 38% of job seekers have quit a process over an AI interview. Greenhouse is selling a fix.",
+            "SHRM reports that Workday must keep fighting a bias suit over its AI screening, whose claims it calls false. Goldman Sachs, Axios adds, sees AI slowing US job growth by about 5,000 a month, mostly through weaker hiring."
+          ],
+          "numbers": [
+            [
+              "291",
+              "applications per hire"
+            ],
+            [
+              "38%",
+              "quit over an AI interview"
+            ],
+            [
+              "5,000",
+              "fewer US jobs added a month"
+            ]
+          ],
+          "why": "When the front door jams, try a side door: a referral, a short work sample, a real conversation. Employers have the mirror problem, since the filter that saves time may also reject the right person.",
+          "other": "Much of the data comes from firms that sell hiring software. Goldman calls the overall drag relatively modest, and an AI interview that asks everyone the same questions may be fairer than a tired recruiter skimming CVs.",
+          "also": [
+            {
+              "title": "SHRM: The Workday AI lawsuit is a wake-up call for HR",
+              "url": "https://www.shrm.org/topics-tools/news/technology/workday-ai-lawsuit-wake-up-call-hr"
+            },
+            {
+              "title": "Axios: How AI's jobs toll is unfolding",
+              "url": "https://www.axios.com/2026/12/22/ai-jobs-layoffs-unemployment-labor"
+            },
+            {
+              "title": "Ashby: Recruiter Productivity, 2026 Talent Trends Report",
+              "url": "https://www.ashbyhq.com/talent-trends-report/reports/2023-recruiter-productivity-trends-report"
+            },
+            {
+              "title": "Greenhouse press release: its plan to break the doom loop",
+              "url": "https://www.greenhouse.com/newsroom/greenhouse-launches-the-orchestrated-hiring-ecosystem-to-break-ais-hiring-doom-loop"
+            }
+          ],
+          "image": "/figs/2026-12-26-1.jpg",
+          "imageAlt": "Stuck in the hiring doom loop: a four-step loop in which job seekers apply with AI, employers filter with AI, real people lose out and the rejected apply again. 291 applications per hire, against roughly 100 in early 2021.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Axios, SHRM, Greenhouse and Ashby",
+          "pay": false,
+          "themes": [
+            "Jobs & careers",
+            "AI"
+          ],
+          "emailHead": "Why your application vanished",
+          "emailTeaser": "Bots apply, bots reject, and 291 people chase each hire.",
+          "cite": "Employers receive 291 applications for every hire, up from roughly 100 in early 2021, according to Ashby data running to March 2026.",
+          "imageW": 1280,
+          "imageH": 1933
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Critical minerals",
+          "tag": "Explainer",
+          "title": "Critical minerals: India imports all its lithium, cobalt and nickel",
+          "url": "https://www.firstpost.com/immersives/who-controls-minerals-powering-the-future-explained-14066139/",
+          "url2": "",
+          "points": [
+            "India imports all of its lithium, cobalt and nickel, the three metals at the heart of a battery, Firstpost reports. China supplied 34.3% of its lithium carbonate imports by value in 2025.",
+            "Beijing's grip shows in its permits: a reported halt in rare-earth shipments to Japan in 2010, gallium and germanium licences in 2023, then rare-earth licences in April 2025 that left Indian carmakers waiting for magnets. Wider October 2025 curbs are paused until 10 January 2027.",
+            "Delhi's answer is a ₹34,300 crore mission, over half of it expected from state-run firms. India has large rare-earth reserves but mined 2,900 tonnes in 2024, against China's 270,000."
+          ],
+          "numbers": [
+            [
+              "100%",
+              "of three metals imported"
+            ],
+            [
+              "₹34,300",
+              "crore minerals mission"
+            ]
+          ],
+          "why": "Digging is only half the job. Without refineries and magnet plants, an Indian-made electric car can still hang on a licence issued in Beijing. The date to circle is 10 January, when China's pause is due to end.",
+          "other": "China's lead has limits: Indonesia refines the most nickel, though Chinese firms own much of that capacity. The yardstick matters too. By volume, India's top lithium carbonate supplier in 2024-25 was Ireland, not China.",
+          "also": [],
+          "image": "/figs/2026-12-26-2.jpg",
+          "imageAlt": "China holds the tap, India needs it open: a timeline of China's mineral export curbs from September 2010 to 10 January 2027, when a pause is due to end. India imports 100% of its lithium, cobalt and nickel; its national mission is worth ₹34,300 crore.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Firstpost",
+          "pay": false,
+          "themes": [
+            "India",
+            "Geopolitics"
+          ],
+          "emailHead": "Who holds India's battery tap",
+          "emailTeaser": "India imports 100% of three key metals. A January date matters.",
+          "cite": "India imports 100% of its lithium, cobalt and nickel, and China supplied 34.3% of its lithium carbonate imports by value in 2025, Firstpost reports.",
+          "imageW": 1280,
+          "imageH": 2039
+        },
+        {
+          "category": "Ideas",
+          "tag": "Opinion",
+          "title": "Things go viral because we misread them, argues Manu Joseph",
+          "url": "https://manujoseph.substack.com/p/why-things-get-popular-when-they",
+          "url2": "",
+          "points": [
+            "Manu Joseph offers a theory of influence: ideas travel when people can read their own wishes into them. Whatever is hard to misunderstand stays less popular, he argues, which is why science trails cults and religions.",
+            "His case study is Punch, a motherless macaque in a Japanese zoo who clung to a toy orangutan. Fans saw longing. Joseph sees a practical animal weighing risk.",
+            "He applies the idea to meditation, to politicians and tech leaders, and to Indians who stir jaggery into tea for their health. It is, he says, simply sugar by another name."
+          ],
+          "numbers": [],
+          "why": "It is a handy filter for anything shared in a hurry, from market tips to miracle foods: ask what you want it to mean before asking whether it is true.",
+          "other": "This is a theory argued from examples, not data. Plenty of clear, simple things are hugely popular, and caring about a lonely animal may be empathy rather than error.",
+          "also": [],
+          "image": "/figs/2026-12-26-3.jpg",
+          "imageAlt": "Misread it, love it, pass it on: Manu Joseph's argument, paraphrased, that the easier a thing is to misread, the further it travels, with the examples of Punch the macaque and jaggery in tea.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Manu Joseph (Substack)",
+          "pay": false,
+          "themes": [
+            "India"
+          ],
+          "emailHead": "The macaque the world got wrong",
+          "emailTeaser": "What a zoo celebrity and jaggery tea have in common.",
+          "imageW": 1280,
+          "imageH": 1599
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Banking",
+          "tag": "",
+          "title": "AI-assisted hackers hit banks, leaving a day to patch flaws",
+          "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "AI tools now let people with modest skills attempt a bank break-in. In October, a 26-year-old used Claude Code and a testing tool called Artex to get into up to nine large Korean banks.",
+            "The repair window has collapsed. Firms were once told they had 30 days to fix a flaw before it was exploited; CrowdStrike's Adam Meyers now says less than one.",
+            "Customers feel it: insurer Principal shut its systems for 12 days in December, locking millions out of pension savings. Banks are splitting up networks, changing staff logins and testing themselves with Artex. A rushed patch caused a day-long JPMorgan outage in November."
+          ],
+          "numbers": [
+            [
+              "<1 day",
+              "to fix a flaw, down from 30"
+            ],
+            [
+              "12 days",
+              "Principal's systems shut"
+            ]
+          ],
+          "why": "For most savers the likelier harm is a locked account, not stolen money. A second bank account, a little cash and a saved record of balances cost almost nothing to arrange.",
+          "other": "Many of the loudest warnings come from firms that sell cyber defence. Big banks are still harder to break into than smaller targets, and the same AI can help defenders find holes first.",
+          "also": [],
+          "image": "/figs/2026-12-26-4.jpg",
+          "imageAlt": "Bank hackers no longer need much skill: a layered diagram from attacker, to unfixed flaw, to bank defences, to your account. Under one day to fix a flaw, down from 30; Principal shut its systems for 12 days.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "freeUrl": "https://www.nation.com.pk/26-Dec-2026/banks-face-surge-cyberattacks-powered-artificial-intelligence-report",
+          "freeSrc": "The Nation (Anadolu)",
+          "themes": [
+            "Banking",
+            "AI"
+          ],
+          "emailHead": "Your bank's new one-day deadline",
+          "emailTeaser": "Fixing a flaw once took 30 days. Hackers no longer wait.",
+          "cite": "Companies have less than one day to patch a flaw, down from 30 days, CrowdStrike's Adam Meyers told the Financial Times in December 2026.",
+          "imageW": 1280,
+          "imageH": 1997
+        },
+        {
+          "category": "Markets",
+          "tag": "",
+          "title": "2026 stock winners and losers: Moderna up 745%, Stellantis down 70%",
+          "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Shortage and fear paid well. Memory-chip makers, cyber security firms and US fuel refiners were among the big gainers, helped by the AI build-out, hacking worries and the Iran war.",
+            "Moderna led the FT's list, up 745% after strong cancer-vaccine results. In 2025 it had been the most shorted stock in the S&P 500.",
+            "Stellantis lost 70% as European carmakers struggled in China. Luxury, crypto and online gambling also sank, while Oracle and Nvidia showed that an AI label was no shield."
+          ],
+          "numbers": [
+            [
+              "+745%",
+              "Moderna in 2026"
+            ],
+            [
+              "-70%",
+              "Stellantis in 2026"
+            ]
+          ],
+          "why": "Last year's most doubted stock led this year's table. That is a good argument for spreading bets, and a poor one for building next year's portfolio from this list.",
+          "other": "Hindsight makes tidy stories. Memory shares also fell hard in the autumn, so when you bought mattered as much as what you bought, and one strong year proves little about the next.",
+          "also": [],
+          "image": "/figs/2026-12-26-5.jpg",
+          "imageAlt": "2026 in shares, two sides: Moderna, memory chips and cyber security soared; Stellantis, luxury and Oracle sank. Moderna up 745%, Stellantis down 70%.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "freeUrl": "https://en.oninvest.com/article/the-ft-has-named-the-leaders-and-laggards-of-the-stock-market-in-2026-which-ones-are-worth-buying",
+          "freeSrc": "Oninvest",
+          "themes": [
+            "Markets"
+          ],
+          "emailHead": "The jab that outran the chips",
+          "emailTeaser": "Moderna gained 745%. Carmakers and luxury had a miserable year.",
+          "imageW": 1280,
+          "imageH": 1715
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Hindsight ranks the year.",
+    "b": "Preparation decides the next.",
+    "line": "Every list of winners looks obvious in December; the useful habit is asking which risks, and which claims, you have not yet tested."
+  },
+  "cover": "/figs/2026-12-26-cover.jpg",
+  "coverAlt": "Bots apply, bots deny. China runs the tap. We misread monkeys and Moderna. Banks get 1 day. Hackers hire bots.",
+  "stressIndex": {
+    "score": 40,
+    "band": "Elevated",
+    "asOf": "2026-12-24"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25280.4004,
+        "asOf": "2026-12-24",
+        "prev": 25526,
+        "week": 25660.25,
+        "spark": [
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25,
+          25728.5508,
+          25562.5508,
+          25465.1992,
+          25526,
+          25280.4004
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7430.9302,
+        "asOf": "2026-12-24",
+        "prev": 7378.4399,
+        "week": 7196.6001,
+        "spark": [
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301,
+          7349.1602,
+          7318.0698,
+          7378.4399,
+          7430.9302
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.028,
+        "asOf": "2026-12-24",
+        "prev": 5.028,
+        "week": 4.971,
+        "spark": [
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979,
+          5.01,
+          5.011,
+          5.028,
+          5.028
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 90.8,
+        "asOf": "2026-12-24",
+        "prev": 90.65,
+        "week": 89.66,
+        "spark": [
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66,
+          90.02,
+          90.61,
+          93.9,
+          90.65,
+          90.8
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3646.7,
+        "asOf": "2026-12-24",
+        "prev": 3618.6001,
+        "week": 3734.6001,
+        "spark": [
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001,
+          3677.8999,
+          3635.8999,
+          3607.3,
+          3618.6001,
+          3646.7
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.849,
+        "asOf": "2026-12-24",
+        "prev": 92.7483,
+        "week": 92.0952,
+        "spark": [
+          93.295,
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951,
+          92.31,
+          92.303,
+          92.3764,
+          92.7483,
+          92.849
+        ]
+      }
+    ]
+  }
+}
