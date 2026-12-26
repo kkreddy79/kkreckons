@@ -1,5 +1,79 @@
 [
   {
+    "date": "2026-12-26",
+    "slice": "Bots apply, bots deny. China runs the tap. We misread monkeys and Moderna. Banks get 1 day. Hackers hire bots.",
+    "artifact": "https://claude.ai/artifact/SrFR5WFSPJndXzhGhuSYpw",
+    "readingMinutes": 6,
+    "image": "/figs/2026-12-26-1.jpg",
+    "cover": "/figs/2026-12-26-cover.jpg",
+    "coverAlt": "Bots apply, bots deny. China runs the tap. We misread monkeys and Moderna. Banks get 1 day. Hackers hire bots.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "AI hiring 'doom loop': 291 applications for every hire",
+        "category": "Jobs & careers",
+        "tag": "",
+        "url": "https://www.axios.com/2026/12/24/bots-hiring-application-slop",
+        "src": "Axios, SHRM, Greenhouse and Ashby",
+        "pay": false,
+        "themes": [
+          "Jobs & careers",
+          "AI"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Critical minerals: India imports all its lithium, cobalt and nickel",
+        "category": "Critical minerals",
+        "tag": "Explainer",
+        "url": "https://www.firstpost.com/immersives/who-controls-minerals-powering-the-future-explained-14066139/",
+        "src": "Firstpost",
+        "pay": false,
+        "themes": [
+          "India",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Things go viral because we misread them, argues Manu Joseph",
+        "category": "Ideas",
+        "tag": "Opinion",
+        "url": "https://manujoseph.substack.com/p/why-things-get-popular-when-they",
+        "src": "Manu Joseph (Substack)",
+        "pay": false,
+        "themes": [
+          "India"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "AI-assisted hackers hit banks, leaving a day to patch flaws",
+        "category": "Banking",
+        "tag": "",
+        "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Banking",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "2026 stock winners and losers: Moderna up 745%, Stellantis down 70%",
+        "category": "Markets",
+        "tag": "",
+        "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "slice": "AI fakes 100,000 citations. Snacks go red, MG Indian. Ads lose humans, jabs fit one. Gravel rocks. Be human.",
     "artifact": "https://claude.ai/artifact/U9WTumZcq89VztKSEqT2kV",
