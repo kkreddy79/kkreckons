@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-27",
+  "slice": "AI waits for work. Homes slip 16 quarters. Days run 32 hours. LinkedIn weeps. Locks age. Sleep is free.",
+  "artifact": "https://claude.ai/artifact/YUURkkGXTVHz5XBTdJ2N5y",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "6%",
+      "text": "of Americans use AI at work every day, an OECD survey finds",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy"
+    },
+    {
+      "num": "16",
+      "text": "quarters in a row of falling house prices worldwide, after inflation",
+      "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "AI at work",
+          "tag": "Opinion",
+          "title": "AI can do the work, but only 6% of Americans use it daily on the job",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+          "url2": "",
+          "points": [
+            "AI's abilities are running well ahead of its use, Eduardo Porter argues. Census surveys show a little under a quarter of US firms using it, up from around 20% in May. One census study found 37% of adopters use it minimally and only 4% across the whole business.",
+            "Workers look similar: in an OECD survey, 58% of Americans use AI in some way, 28% use it for work and just 6% do so at work every day.",
+            "The biggest obstacle, in Porter's view, is trust. Americans are more concerned than excited about AI by two to one, and many firms either have no clear use for it or fear it will let them down."
+          ],
+          "numbers": [
+            [
+              "6%",
+              "use AI at work every day"
+            ],
+            [
+              "4%",
+              "of adopters use it fully"
+            ]
+          ],
+          "why": "Skilled daily use of AI is still rare, so building it into real work can set you apart. For investors the same gap is a warning: today's spending on AI assumes customers who have not fully arrived.",
+          "other": "Slow starts are normal: computers and the internet took about 15 years to reach half of firms. The share of firms using AI has also grown since May, and surveys may miss staff who use it without telling the boss.",
+          "also": [],
+          "image": "/figs/2026-12-27-1.jpg",
+          "imageAlt": "Bar chart of Americans' AI use in an OECD survey: 58% use it in any way, 28% for work, 6% at work daily. Under a quarter of US firms use AI; 4% of adopters use it across the whole business. Americans are more concerned than excited about AI by two to one.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Guardian",
+          "pay": false,
+          "themes": [
+            "AI",
+            "Jobs & careers"
+          ],
+          "emailHead": "The robot is ready. The office isn't.",
+          "emailTeaser": "Most have tried AI. Just 6% use it at work daily.",
+          "cite": "Only 6% of Americans use AI at work every day, according to an OECD survey cited by The Guardian on 26 December 2026.",
+          "imageW": 1280,
+          "imageH": 1767
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Property",
+          "tag": "",
+          "title": "Global real house prices fall for 16 quarters; US home sales sink",
+          "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+          "url2": "https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1",
+          "points": [
+            "After inflation, home values worldwide have dropped year on year for 16 quarters running, the longest stretch since Bank for International Settlements (BIS) records began in 2008. Cash prices are still rising, just more slowly than inflation.",
+            "BIS puts second-quarter real prices down 7% in China and 3% in the US from a year earlier, with India flat. Knight Frank's Liam Bailey calls it “a squeeze rather than a crash”.",
+            "Dearer mortgages are hitting US sales too. New homes sold at an annual pace of 562,000 in November, a four-year low and nearly 26% below a year earlier. Some 42% of builders cut prices, yet the median rose to $411,800."
+          ],
+          "numbers": [
+            [
+              "16",
+              "quarters of real falls"
+            ],
+            [
+              "0%",
+              "India, after inflation"
+            ],
+            [
+              "562k",
+              "US new-home sales pace"
+            ]
+          ],
+          "why": "A home can keep its price tag and still lose buying power, so measure yours against inflation, not against what you paid. In the US, builders with unsold homes have a reason to bargain, whatever the headline price says.",
+          "other": "China and the US swing the world figure because it is weighted by economy size; the median country still saw a real gain of 1.3%. US monthly sales are volatile and often revised, so one weak month is not a verdict.",
+          "also": [
+            {
+              "title": "Free to read: US new home sales hit four-year low amid mortgage rate spike (Al Jazeera)",
+              "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike"
+            }
+          ],
+          "image": "/figs/2026-12-27-2.jpg",
+          "imageAlt": "Two sides card: House prices are up, their value isn't. The squeeze: dearer mortgages, China down 7%, US down 3%. Not a crash: median country up 1.3%, India flat. Key figure: 16 quarters of real falls. US new home sales: 562,000 a year, 42% of builders cut prices, median $411,800.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "freeUrl": "https://www.bis.org/publications/bis-residential-property-price-statistics-q2-2026",
+          "freeSrc": "Bank for International Settlements",
+          "themes": [
+            "Personal finance",
+            "Markets"
+          ],
+          "emailHead": "Your home may be quietly shrinking",
+          "emailTeaser": "Sixteen quarters of real losses, and US buyers are backing off.",
+          "cite": "Inflation-adjusted global house prices had fallen year on year for 16 consecutive quarters by the second quarter of 2026, according to BIS data.",
+          "imageW": 1280,
+          "imageH": 2151
+        },
+        {
+          "category": "Digital life",
+          "tag": "Opinion",
+          "title": "We now squeeze 32 hours into a day, and our brains are tired",
+          "url": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8",
+          "url2": "",
+          "points": [
+            "Add sleep, work and chores to about 13.5 hours of tech and media, and the average US adult's day comes to 32 hours, Activate Consulting estimates. The extra hours are overlap.",
+            "That overlap has a cost. Harvard psychiatrist Dr Carl Marci says following two streams of information at once makes us slower and more prone to mistakes: “we still have a 24-hour-a-day brain”.",
+            "Generative AI is expected to drive most of the growth in tech and media time to 2030. It may also reduce multitasking, because a chatbot tends to absorb people completely."
+          ],
+          "numbers": [
+            [
+              "32 hrs",
+              "in a multitasker's day"
+            ],
+            [
+              "13.5 hrs",
+              "of it on tech and media"
+            ]
+          ],
+          "why": "Time that AI saves is easily spent on more AI. Before adding another app, decide what it will replace, and keep one block of the day free of a second screen.",
+          "other": "Counting overlapping activities separately makes a striking number, but a podcast while cooking is not the same strain as texting in a meeting. Minutes spent also say little about value: one quick AI query could save an hour.",
+          "also": [],
+          "image": "/figs/2026-12-27-3.jpg",
+          "imageAlt": "One big line card: The day has 24 hours, we live 32. Quote from Dr Carl Marci: We still have a 24-hour-a-day brain. Splitting attention makes us slower and more error-prone; chatbots may reduce multitasking by absorbing us fully.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Health & science"
+          ],
+          "emailHead": "Your day is eight hours too long",
+          "emailTeaser": "Why AI may cure multitasking and still eat your evening.",
+          "imageW": 1280,
+          "imageH": 1727
+        },
+        {
+          "category": "Work life",
+          "tag": "Opinion",
+          "title": "LinkedIn rewards confession, but your next boss may be reading",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/linkedin-etiquette-why-we-don-t-get-the-rules-of-workplace-manners",
+          "url2": "",
+          "points": [
+            "Offices prize discretion, social media prizes disclosure and careers prize self-promotion. LinkedIn mixes all three, Madison Darbyshire argues, so people turn layoffs and family crises into professional lessons.",
+            "The incentives are real: one study found that story posts drew 38% more engagement than plain advice. AI is learning the style too. Detection firm Pangram judged 41% of LinkedIn posts over 250 words to be written entirely by AI.",
+            "Etiquette teacher Pamela Eyring tells clients to separate “scar tissue” from “wounds”, and to hold back while the hurt is fresh."
+          ],
+          "numbers": [
+            [
+              "41%",
+              "of long posts fully AI-written"
+            ],
+            [
+              "38%",
+              "more engagement for stories"
+            ]
+          ],
+          "why": "Your profile may be read by your manager or your next employer long after the likes fade. Before posting something personal, ask what the reader gains from it. As machine-made posts multiply, a plain human voice may stand out more.",
+          "other": "Openness has value: when people talk about being laid off, it carries less stigma. And the AI share is one detection firm's estimate. Such tools can mistake formulaic human writing for a machine's.",
+          "also": [],
+          "image": "/figs/2026-12-27-4.jpg",
+          "imageAlt": "Show the object card: an invented LinkedIn-style post with three labels. The personal story: 38% more engagement than plain advice in one study. The career lesson: painful news ends with a professional moral. The audience: often your manager or next boss. Key figure: 41% of long posts fully AI-written.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Bloomberg",
+          "pay": true,
+          "themes": [
+            "Jobs & careers",
+            "AI"
+          ],
+          "emailHead": "Your crisis, now with career tips",
+          "emailTeaser": "Heartbreak wins clicks, and AI has learned the script.",
+          "imageW": 1280,
+          "imageH": 2003
+        },
+        {
+          "category": "Cybersecurity",
+          "tag": "Opinion",
+          "title": "Fix encryption before AI cracks it, say an admiral and a CEO",
+          "url": "https://time.com/article/2026/12/24/admiral-ceo-what-to-do-now-cyber-threats/",
+          "url2": "",
+          "points": [
+            "Salesforce chief Marc Benioff and Admiral Samuel Paparo, who leads US Pacific Command, argue that frontier AI is eroding confidence in the maths behind today's encryption.",
+            "Their worry begins now, not later: attackers can copy encrypted files today, store them, and read them once the tools catch up.",
+            "They want leaders to take charge personally, map every use of encryption, adopt post-quantum standards now and rehearse for failure. Benioff says more than 94% of Salesforce's TLS endpoints, which secure its web connections, already meet its own post-quantum requirements."
+          ],
+          "numbers": [
+            [
+              "94%+",
+              "of Salesforce endpoints ready"
+            ],
+            [
+              "5",
+              "steps for leaders"
+            ]
+          ],
+          "why": "Medical, legal and financial records stay sensitive for decades, so their protection has to outlast today's locks. Ask the organisations that hold yours when they will finish the move, and get the answer in writing.",
+          "other": "The US government's assessment is that there is no immediate, widespread threat, and the authors accept that rushed fixes can break old systems. Benioff also owns TIME, which ran the piece, and Paparo's views are not the official position of his department.",
+          "also": [],
+          "image": "/figs/2026-12-27-5.jpg",
+          "imageAlt": "Diagram: encrypted files are copied now, kept, then opened later if the lock gives way. Defence: map encryption, adopt post-quantum standards, rehearse failure. Key figure: more than 94% of Salesforce TLS endpoints meet its post-quantum requirements.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "TIME",
+          "pay": false,
+          "themes": [
+            "AI",
+            "Geopolitics"
+          ],
+          "emailHead": "Stolen today, opened tomorrow",
+          "emailTeaser": "An admiral and a CEO on locks that may not last.",
+          "imageW": 1280,
+          "imageH": 2147
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Owning it is easy.",
+    "b": "Using it well is rare.",
+    "line": "An AI tool, a home, a spare hour, a profile, an encrypted file: having one is not the same as getting its full value."
+  },
+  "cover": "/figs/2026-12-27-cover.jpg",
+  "coverAlt": "AI waits for work. Homes slip 16 quarters. Days run 32 hours. LinkedIn weeps. Locks age. Sleep is free.",
+  "stressIndex": {
+    "score": 40,
+    "band": "Elevated",
+    "asOf": "2026-12-24"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25280.4004,
+        "asOf": "2026-12-24",
+        "prev": 25526,
+        "week": 25660.25,
+        "spark": [
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25,
+          25728.5508,
+          25562.5508,
+          25465.1992,
+          25526,
+          25280.4004
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7430.9302,
+        "asOf": "2026-12-24",
+        "prev": 7378.4399,
+        "week": 7196.6001,
+        "spark": [
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301,
+          7349.1602,
+          7318.0698,
+          7378.4399,
+          7430.9302
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.028,
+        "asOf": "2026-12-24",
+        "prev": 5.028,
+        "week": 4.971,
+        "spark": [
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979,
+          5.01,
+          5.011,
+          5.028,
+          5.028
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 90.8,
+        "asOf": "2026-12-24",
+        "prev": 90.65,
+        "week": 89.66,
+        "spark": [
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66,
+          90.02,
+          90.61,
+          93.9,
+          90.65,
+          90.8
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3646.7,
+        "asOf": "2026-12-24",
+        "prev": 3618.6001,
+        "week": 3734.6001,
+        "spark": [
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001,
+          3677.8999,
+          3635.8999,
+          3607.3,
+          3618.6001,
+          3646.7
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.93,
+        "asOf": "2026-12-26",
+        "prev": 92.849,
+        "week": 92.31,
+        "spark": [
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951,
+          92.31,
+          92.303,
+          92.3764,
+          92.7483,
+          92.849,
+          92.93
+        ]
+      }
+    ]
+  }
+}

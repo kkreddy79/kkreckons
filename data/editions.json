@@ -1,5 +1,81 @@
 [
   {
+    "date": "2026-12-27",
+    "slice": "AI waits for work. Homes slip 16 quarters. Days run 32 hours. LinkedIn weeps. Locks age. Sleep is free.",
+    "artifact": "https://claude.ai/artifact/YUURkkGXTVHz5XBTdJ2N5y",
+    "readingMinutes": 7,
+    "image": "/figs/2026-12-27-1.jpg",
+    "cover": "/figs/2026-12-27-cover.jpg",
+    "coverAlt": "AI waits for work. Homes slip 16 quarters. Days run 32 hours. LinkedIn weeps. Locks age. Sleep is free.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "AI can do the work, but only 6% of Americans use it daily on the job",
+        "category": "AI at work",
+        "tag": "Opinion",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+        "src": "The Guardian",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Global real house prices fall for 16 quarters; US home sales sink",
+        "category": "Property",
+        "tag": "",
+        "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Personal finance",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "We now squeeze 32 hours into a day, and our brains are tired",
+        "category": "Digital life",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Health & science"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "LinkedIn rewards confession, but your next boss may be reading",
+        "category": "Work life",
+        "tag": "Opinion",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/linkedin-etiquette-why-we-don-t-get-the-rules-of-workplace-manners",
+        "src": "Bloomberg",
+        "pay": true,
+        "themes": [
+          "Jobs & careers",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Fix encryption before AI cracks it, say an admiral and a CEO",
+        "category": "Cybersecurity",
+        "tag": "Opinion",
+        "url": "https://time.com/article/2026/12/24/admiral-ceo-what-to-do-now-cyber-threats/",
+        "src": "TIME",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Geopolitics"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "slice": "Bots apply, bots deny. China runs the tap. We misread monkeys and Moderna. Banks get 1 day. Hackers hire bots.",
     "artifact": "https://claude.ai/artifact/SrFR5WFSPJndXzhGhuSYpw",
