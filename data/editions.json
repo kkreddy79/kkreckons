@@ -1,5 +1,92 @@
 [
   {
+    "date": "2026-12-28",
+    "slice": "Hens get AI. Juniors get 7% less. Bosses get slop. Nadella gets doubts. Science gets weird. Students get cake.",
+    "artifact": "https://claude.ai/artifact/Y7pKbwzVgdbYXmmBMgVFPZ",
+    "readingMinutes": 8,
+    "image": "/figs/2026-12-28-1.jpg",
+    "cover": "/figs/2026-12-28-cover.jpg",
+    "coverAlt": "Hens get AI. Juniors get 7% less. Bosses get slop. Nadella gets doubts. Science gets weird. Students get cake.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "How companies used AI in 2026: cow checks, robot hotels, burger bots",
+        "category": "AI at work",
+        "tag": "",
+        "url": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Entry-level hires earn 7% less than peers, even as AI lifts output",
+        "category": "Careers and pay",
+        "tag": "",
+        "url": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Jobs & careers",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Why AI can slow work down: it removes the friction we needed",
+        "category": "AI and productivity",
+        "tag": "Opinion",
+        "url": "https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html",
+        "src": "The New York Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Nadella: a golden age of AI must work for people alive today",
+        "category": "AI and society",
+        "tag": "Opinion",
+        "url": "https://x.com/satyanadella/status/2137211713187713495",
+        "src": "Satya Nadella on X",
+        "pay": false,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "AI may soon find truths that humans can use but never understand",
+        "category": "AI and science",
+        "tag": "Opinion",
+        "url": "https://www.firstpost.com/opinion/when-intelligent-machines-discover-what-humans-cannot-understand-14069181.html",
+        "src": "Firstpost",
+        "pay": false,
+        "themes": [
+          "AI",
+          "Health & science"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "China's burnt-out students find relief in gardening and baking",
+        "category": "Campus life",
+        "tag": "",
+        "url": "https://www.scmp.com/news/china/politics/article/3378785/chinas-students-flock-gardening-baking-classes-escape-academic-burnout",
+        "src": "South China Morning Post",
+        "pay": true,
+        "themes": [
+          "Jobs & careers"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "slice": "AI waits for work. Homes slip 16 quarters. Days run 32 hours. LinkedIn weeps. Locks age. Sleep is free.",
     "artifact": "https://claude.ai/artifact/YUURkkGXTVHz5XBTdJ2N5y",

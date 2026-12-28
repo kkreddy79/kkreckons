@@ -171,6 +171,7 @@ const PUBLISHERS: Record<string, string> = {
   "reuters.com": "Reuters",
   "thehindu.com": "The Hindu",
   "firstpost.com": "Firstpost",
+  "scmp.com": "South China Morning Post",
   "investmentnews.com": "InvestmentNews",
   "nature.com": "Nature",
   "apnews.com": "AP News",

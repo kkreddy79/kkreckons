@@ -1,0 +1,526 @@
+{
+  "date": "2026-12-28",
+  "slice": "Hens get AI. Juniors get 7% less. Bosses get slop. Nadella gets doubts. Science gets weird. Students get cake.",
+  "artifact": "https://claude.ai/artifact/Y7pKbwzVgdbYXmmBMgVFPZ",
+  "readingMinutes": 8,
+  "callouts": [
+    {
+      "num": "+44%",
+      "text": "AI mentions in S&P 500 filings this year, by the FT's count",
+      "url": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13"
+    },
+    {
+      "num": "7%",
+      "text": "less pay for entry-level hires than colleagues in the same role",
+      "url": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "AI at work",
+          "tag": "",
+          "title": "How companies used AI in 2026: cow checks, robot hotels, burger bots",
+          "url": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
+          "url2": "",
+          "points": [
+            "AI came up more than 460 times in S&P 500 quarterly filings this year, up 44% on last year by the FT's count.",
+            "Much of it watches and coaches. Marks and Spencer tracks its cattle's health, egg producer Noble Foods is trialling a \"Happy-o-Meter\" based on hen sounds, and Burger King's assistant checks whether staff sound friendly.",
+            "Replacing people is harder. McDonald's dropped its AI drive-through order taker in 2024 after mistakes, and is now rolling out a second version. A Las Vegas hotel has a robot \"chief vibes officer\"."
+          ],
+          "numbers": [
+            [
+              "460+",
+              "mentions in filings"
+            ],
+            [
+              "+44%",
+              "on the previous year"
+            ]
+          ],
+          "why": "Mentions are marketing until they show up in results. The useful question for investors and staff is what each tool changed: fewer sick animals, shorter queues, or simply more monitoring of the people at the counter.",
+          "other": "Odd-sounding uses may be the sensible ones. Spotting a lame cow early is a narrow job with a checkable answer, which is easier to trust than a chatbot asked to do everything.",
+          "also": [],
+          "image": "/figs/2026-12-28-1.jpg",
+          "imageAlt": "Four picture tiles on how companies used AI in 2026: Marks and Spencer monitors cattle health, Noble Foods trials a hen Happy-o-Meter, Burger King coaches staff on friendliness, and a Las Vegas hotel has a robot concierge. AI mentions in S&P 500 filings rose 44%.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Markets"
+          ],
+          "emailHead": "Even the hens have a dashboard",
+          "emailTeaser": "Cows, burgers, hotels: AI's oddest jobs of 2026.",
+          "cite": "AI was mentioned more than 460 times in S&P 500 companies' quarterly filings in 2026, up 44% on the previous year, according to Financial Times analysis published on 26 December 2026.",
+          "imageW": 1280,
+          "imageH": 1805
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Careers and pay",
+          "tag": "",
+          "title": "Entry-level hires earn 7% less than peers, even as AI lifts output",
+          "url": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
+          "url2": "",
+          "points": [
+            "Entry-level hires are paid about 7% less on average than co-workers in the same role, according to pay-data firm Syndio. Employers often pay extra to attract newcomers; for juniors, that has flipped.",
+            "Only one in five now starts above peers at the same company, half of last year's share. Pay for experienced hires has barely moved.",
+            "The Journal points to cooler demand, more automation and cautious bosses. Engineering, left out of the year-on-year comparison, went the other way: more new hires there earned a premium."
+          ],
+          "numbers": [
+            [
+              "7%",
+              "below same-role peers"
+            ],
+            [
+              "1 in 5",
+              "start above peers"
+            ]
+          ],
+          "why": "Raises are usually a percentage of what you already earn, so a low start can follow you for years. If AI lifts your output, keep a record of it: that is your case at the first review, or at the next employer.",
+          "other": "AI may be taking the blame for an ordinary weak job market. When many qualified people chase few openings, starting pay falls with or without a chatbot, and it can recover when hiring does.",
+          "also": [],
+          "image": "/figs/2026-12-28-2.jpg",
+          "imageAlt": "Two-sides graphic: more output, less pay. What AI gives juniors: faster routine work, more problem-solving, bigger results sooner. What the market gives them: pay about 7% below same-role peers, one in five starting above peers, less leverage.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Jobs & careers",
+            "AI"
+          ],
+          "emailHead": "AI promoted your work, not your pay",
+          "emailTeaser": "New juniors now start below colleagues doing the same job.",
+          "cite": "Entry-level hires are paid about 7% less on average than co-workers in the same role, according to Syndio data reported on 27 December 2026.",
+          "imageW": 1280,
+          "imageH": 1535
+        },
+        {
+          "category": "AI and productivity",
+          "tag": "Opinion",
+          "title": "Why AI can slow work down: it removes the friction we needed",
+          "url": "https://www.nytimes.com/2026/12/27/opinion/the-good-friction-theory-of-why-ai-makes-your-life-more-annoying.html",
+          "url2": "",
+          "points": [
+            "Princeton's Jacob N. Shapiro argues that AI strips out useful friction along with the wasteful kind. Give every Los Angeles driver a private ramp onto the freeway, he says, and nobody gets to work.",
+            "Effort used to act as a filter. Now polished emails, job applications and research papers arrive in such volume that recruiters, managers and reviewers struggle to spot the good ones.",
+            "He cites a July 2025 report in which 95% of responding companies saw no measurable return from adopting AI. His fix is to automate the wasteful steps and replace the useful checks that disappear."
+          ],
+          "numbers": [
+            [
+              "95%",
+              "saw no measurable return"
+            ],
+            [
+              "July 2025",
+              "date of that report"
+            ]
+          ],
+          "why": "The time you save by sending more can become time someone else loses by reading it. Before automating a step, ask what it was quietly filtering, and who will do that job now.",
+          "other": "Some friction only protects insiders. A tool that helps a strong candidate write well in a second language widens the field. New technology also tends to be messy before it pays, so a 2025 survey may say little about where this ends.",
+          "also": [],
+          "image": "/figs/2026-12-28-3.jpg",
+          "imageAlt": "Diagram: one driver with a private on-ramp gets there faster, but when everyone has one the freeway jams. At work, effort once filtered what got sent, AI removes the effort, and the queue moves to recruiters, managers and reviewers. 95% of responding companies in a July 2025 report saw no measurable return.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The New York Times",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Jobs & careers"
+          ],
+          "emailHead": "Everyone got a fast lane. Traffic stopped.",
+          "emailTeaser": "A Princeton professor defends the annoying bits of work.",
+          "cite": "Princeton professor Jacob N. Shapiro argued in The New York Times on 27 December 2026 that AI is slowing many organisations by removing useful friction.",
+          "imageW": 1280,
+          "imageH": 2099
+        },
+        {
+          "category": "AI and society",
+          "tag": "Opinion",
+          "title": "Nadella: a golden age of AI must work for people alive today",
+          "url": "https://x.com/satyanadella/status/2137211713187713495",
+          "url2": "",
+          "points": [
+            "Microsoft's chief admits he sometimes wonders whether AI will leave people better off. His prompt is Ada Palmer's book on the Renaissance, an era that produced the Mona Lisa while plague and war made life grim.",
+            "He rejects the idea that spending fortunes on more capable models will, by itself, build better societies. Progress, he argues, should be judged by real problems solved, not benchmarks.",
+            "His other lessons: put inventions to use faster, treat AI agents as insider risks with limited access and an emergency brake, learn from incidents, and keep countries talking."
+          ],
+          "numbers": [
+            [
+              "5",
+              "lessons he draws"
+            ],
+            [
+              "1506",
+              "the letter to Machiavelli"
+            ]
+          ],
+          "why": "The head of one of AI's biggest sellers is offering a test that buyers can use too. Before renewing an AI tool, ask what got better for staff or customers, not which model it runs on.",
+          "other": "Microsoft gains when AI spreads faster, and faster adoption is his first lesson. An essay is not a scorecard: he names no measure by which Microsoft itself should be judged.",
+          "also": [],
+          "image": "/figs/2026-12-28-4.jpg",
+          "imageAlt": "One-big-line graphic quoting Satya Nadella: Golden ages feel golden to the people who have agency in them. Supporting points: judge AI by outcomes, not benchmarks; keep authority with people through limited access and an emergency brake.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Satya Nadella on X",
+          "pay": false,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Nadella's Renaissance reality check",
+          "emailTeaser": "Great art, terrible decade: his warning for the AI boom.",
+          "cite": "In an essay posted on 27 December 2026, Microsoft CEO Satya Nadella said spending on more capable AI models alone will not produce better societies.",
+          "imageW": 1280,
+          "imageH": 1609
+        },
+        {
+          "category": "AI and science",
+          "tag": "Opinion",
+          "title": "AI may soon find truths that humans can use but never understand",
+          "url": "https://www.firstpost.com/opinion/when-intelligent-machines-discover-what-humans-cannot-understand-14069181.html",
+          "url2": "",
+          "points": [
+            "Technology analyst Sreejith Sreedharan argues that AI may soon find results we can test, repeat and use without knowing why they work.",
+            "He points to a run of machine finds: AlphaTensor's matrix methods in 2022, FunSearch's mathematics in 2023, and Google's Co-Scientist, whose suggested leukaemia drug combinations looked promising in experiments, according to a Nature paper in May 2026.",
+            "He concedes that none of these is beyond human understanding, and that scientists confirmed key parts. His answer for what comes next is stricter independent checking and safety practice."
+          ],
+          "numbers": [
+            [
+              "2022",
+              "AlphaTensor's new methods"
+            ],
+            [
+              "May 2026",
+              "Co-Scientist in Nature"
+            ]
+          ],
+          "why": "If a treatment works but nobody can say why, trust rests on the testing. That makes trial design, repeat studies and regulators more valuable, and gives patients a fair question to ask: who checked this, and how?",
+          "other": "This is a forecast, and its own examples cut against it, since people could check them all. Using things before understanding them is also an old habit in science, and explanations have often caught up later.",
+          "also": [],
+          "image": "/figs/2026-12-28-5.jpg",
+          "imageAlt": "Timeline: 2022, AlphaTensor finds new ways to multiply matrices; 2023, FunSearch finds new mathematical constructs; May 2026, a Nature paper describes Co-Scientist's promising leukaemia drug combinations; next, a forecast of results we can use but not explain.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Firstpost",
+          "pay": false,
+          "themes": [
+            "AI",
+            "Health & science"
+          ],
+          "emailHead": "Right answer, no idea why",
+          "emailTeaser": "What if AI's best discoveries never make sense to us?",
+          "cite": "Firstpost columnist Sreejith Sreedharan argues that AI may soon discover things humans can verify and use but never fully comprehend.",
+          "imageW": 1280,
+          "imageH": 1857
+        },
+        {
+          "category": "Campus life",
+          "tag": "",
+          "title": "China's burnt-out students find relief in gardening and baking",
+          "url": "https://www.scmp.com/news/china/politics/article/3378785/chinas-students-flock-gardening-baking-classes-escape-academic-burnout",
+          "url2": "",
+          "points": [
+            "Nankai University's new elective swaps lecture notes for shears, cooking, coffee brewing, first aid and basic repairs. Similar courses across China count towards a compulsory credit, usually marked pass or fail.",
+            "In a survey released this month, nearly 60% of respondents said they took such classes to unwind. A larger group, 71%, wanted a practical skill.",
+            "Sociologist Zhou Yisu of Duke Kunshan University sees students seeking real tasks and company away from competition. He says universities must spell out what the classes teach if they are to last."
+          ],
+          "numbers": [
+            [
+              "~60%",
+              "took them to unwind"
+            ],
+            [
+              "71%",
+              "wanted a practical skill"
+            ]
+          ],
+          "why": "Students are treating a compulsory credit as a rest stop, which says more about the rest of the timetable than about the baking. Employers and parents elsewhere will recognise the race for grades, projects and scarce jobs.",
+          "other": "Some online critics call it a waste of tuition, and some universities have been faulted for box-ticking versions built on videos and written reflections. A pleasant hour also does nothing to fix the job market behind the stress.",
+          "also": [],
+          "image": "/figs/2026-12-28-6.jpg",
+          "imageAlt": "Scene of a student pruning a hedge on campus. Nearly 60% of surveyed students took hands-on classes to unwind; 71% wanted a practical skill. Classes include gardening, cooking, coffee, first aid and repairs.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "South China Morning Post",
+          "pay": true,
+          "themes": [
+            "Jobs & careers"
+          ],
+          "emailHead": "The easiest class is the hedge",
+          "emailTeaser": "Why pruning and piping dough beat another lecture.",
+          "cite": "Nearly 60% of students surveyed by China University Media Union took hands-on labour courses to relieve academic pressure, the South China Morning Post reported on 27 December 2026.",
+          "imageW": 1280,
+          "imageH": 1609
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Ability is cheap now.",
+    "b": "Agency still costs.",
+    "line": "Machines keep adding to what people can do. A better life depends on who gets the leverage, and the time, to use it."
+  },
+  "cover": "/figs/2026-12-28-cover.jpg",
+  "coverAlt": "Hens get AI. Juniors get 7% less. Bosses get slop. Nadella gets doubts. Science gets weird. Students get cake.",
+  "stressIndex": {
+    "score": 40,
+    "band": "Elevated",
+    "asOf": "2026-12-24"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25280.4004,
+        "asOf": "2026-12-24",
+        "prev": 25526,
+        "week": 25660.25,
+        "spark": [
+          25299.3496,
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25,
+          25728.5508,
+          25562.5508,
+          25465.1992,
+          25526,
+          25280.4004
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7430.9302,
+        "asOf": "2026-12-24",
+        "prev": 7378.4399,
+        "week": 7196.6001,
+        "spark": [
+          7592.3999,
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301,
+          7349.1602,
+          7318.0698,
+          7378.4399,
+          7430.9302
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.028,
+        "asOf": "2026-12-24",
+        "prev": 5.028,
+        "week": 4.971,
+        "spark": [
+          5.103,
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979,
+          5.01,
+          5.011,
+          5.028,
+          5.028
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 90.8,
+        "asOf": "2026-12-24",
+        "prev": 90.65,
+        "week": 89.66,
+        "spark": [
+          95.84,
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66,
+          90.02,
+          90.61,
+          93.9,
+          90.65,
+          90.8
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3646.7,
+        "asOf": "2026-12-24",
+        "prev": 3618.6001,
+        "week": 3734.6001,
+        "spark": [
+          3886.3,
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001,
+          3677.8999,
+          3635.8999,
+          3607.3,
+          3618.6001,
+          3646.7
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.93,
+        "asOf": "2026-12-26",
+        "prev": 92.849,
+        "week": 92.31,
+        "spark": [
+          92.67,
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951,
+          92.31,
+          92.303,
+          92.3764,
+          92.7483,
+          92.849,
+          92.93
+        ]
+      }
+    ]
+  }
+}
