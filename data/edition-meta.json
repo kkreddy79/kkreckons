@@ -1013,5 +1013,13 @@
       "band": "Elevated",
       "asOf": "2026-12-24"
     }
+  },
+  "2026-12-29": {
+    "artifact": "https://claude.ai/artifact/42n7qtyvM1UUnVbNiYd5mg",
+    "stressIndex": {
+      "score": 40,
+      "band": "Elevated",
+      "asOf": "2026-12-28"
+    }
   }
 }

@@ -1,5 +1,118 @@
 [
   {
+    "date": "2026-12-29",
+    "slice": "Gold bites back. Juniors frozen. Shops eavesdrop. Lenders, kidneys sweat. A bot rats. Only America is normal.",
+    "artifact": "https://claude.ai/artifact/42n7qtyvM1UUnVbNiYd5mg",
+    "readingMinutes": 8,
+    "image": "/figs/2026-12-29-1.jpg",
+    "cover": "/figs/2026-12-29-cover.jpg",
+    "coverAlt": "Gold bites back. Juniors frozen. Shops eavesdrop. Lenders, kidneys sweat. A bot rats. Only America is normal.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Gold falls over 30% from its peak, squeezing India’s gold loans",
+        "category": "Gold and loans",
+        "tag": "",
+        "url": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
+        "src": "Financial Times and The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "India"
+        ]
+      },
+      {
+        "section": "Pick of the day",
+        "title": "AI’s first job shock is a hiring freeze for junior coders",
+        "category": "AI and jobs",
+        "tag": "",
+        "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Jobs & careers",
+          "AI"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Indian shops and restaurants are recording customers for AI",
+        "category": "Privacy",
+        "tag": "",
+        "url": "https://www.livemint.com/ai/ai-is-listening-in-on-your-conversations-11798453197100.html",
+        "src": "Mint",
+        "pay": true,
+        "themes": [
+          "India",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Credit default swaps: the gauge that shows fear about AI debt",
+        "category": "AI debt",
+        "tag": "Explainer",
+        "url": "https://m.economictimes.com/prime/is-the-ai-ecosystem-under-threat-one-gauge-can-give-an-early-idea/primearticleshow/137111984.cms",
+        "src": "The Economic Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Extreme heat is quietly damaging kidneys and hearts",
+        "category": "Health",
+        "tag": "",
+        "url": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Health & science"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Amazon’s AI health assistant was talked into listing its own bugs",
+        "category": "Cybersecurity",
+        "tag": "",
+        "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Health & science"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Rana Foroohar: America is becoming a normal country",
+        "category": "US economy",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Geopolitics",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Do free markets build character? A new book says yes",
+        "category": "Books",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/arts-culture/books/the-civilization-of-commerce-review-defending-the-invisible-hand-1be166e9",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Markets"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "slice": "Hens get AI. Juniors get 7% less. Bosses get slop. Nadella gets doubts. Science gets weird. Students get cake.",
     "artifact": "https://claude.ai/artifact/Y7pKbwzVgdbYXmmBMgVFPZ",
