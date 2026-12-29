@@ -1012,6 +1012,14 @@
       "score": 40,
       "band": "Elevated",
       "asOf": "2026-12-24"
+    },
+    "stories": {
+      "Nadella: a golden age of AI must work for people alive today": {
+        "numbers": [
+          ["5", "lessons he draws"],
+          ["27 Dec", "date of his essay"]
+        ]
+      }
     }
   },
   "2026-12-29": {
