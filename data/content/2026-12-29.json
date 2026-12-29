@@ -1,0 +1,594 @@
+{
+  "date": "2026-12-29",
+  "slice": "Gold bites back. Juniors frozen. Shops eavesdrop. Lenders, kidneys sweat. A bot rats. Only America is normal.",
+  "artifact": "https://claude.ai/artifact/42n7qtyvM1UUnVbNiYd5mg",
+  "readingMinutes": 8,
+  "callouts": [
+    {
+      "num": "30%+",
+      "text": "Gold’s fall from its January peak, squeezing Indians who borrowed against jewellery",
+      "url": "https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f"
+    },
+    {
+      "num": "26.2mn",
+      "text": "People with kidney disease linked to heat at work in 2024, says the ILO",
+      "url": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Gold and loans",
+          "tag": "",
+          "title": "Gold falls over 30% from its peak, squeezing India’s gold loans",
+          "url": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
+          "url2": "https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f",
+          "points": [
+            "The Wall Street Journal finds gold behaving like a share this year. War and inflation should have helped it, but rising US rates and a strong dollar hurt more, and investors sold it for cash whenever stocks slid.",
+            "The Financial Times reports the fallout in India, where loans against gold make up a $100bn market. As the metal drops, lenders want more money or part repayment, and more pledged jewellery is going to auction.",
+            "The RBI sees no danger to the wider system, but says auctions must be the last option."
+          ],
+          "numbers": [
+            [
+              "30%+",
+              "fall from January’s peak"
+            ],
+            [
+              "$100bn",
+              "India’s gold-loan market"
+            ]
+          ],
+          "why": "A haven only shelters people who are never forced to sell. Investors with losses elsewhere and families with loans due were both forced, by the same falling price.",
+          "other": "Central banks are still buying, and calmer markets could loosen gold’s tie to shares. Most Indian gold loans also sit with banks the RBI considers sound.",
+          "also": [],
+          "image": "/figs/2026-12-29-1.jpg",
+          "imageAlt": "Two sides: gold lost its safe-haven shine. On Wall Street it was sold with shares, hurt by higher rates and a strong dollar. In Indian homes, pledged jewellery covers less of the loan. Down more than 30% from January’s peak; India’s gold-loan market is $100bn.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times and The Wall Street Journal",
+          "pay": true,
+          "freeUrl": "http://www.miningmx.com/2026-12-28-gold-price-slump-squeezes-india-s-jewellery-backed-borrowers/",
+          "freeSrc": "Miningmx",
+          "themes": [
+            "Markets",
+            "India"
+          ],
+          "emailHead": "The safe haven needed rescuing",
+          "emailTeaser": "Wall Street sold it for cash. Indian families got the call.",
+          "cite": "As of 28 December 2026, gold was down more than 30% from its January peak and on course for its worst year in over a decade.",
+          "imageW": 1280,
+          "imageH": 1781
+        },
+        {
+          "category": "AI and jobs",
+          "tag": "",
+          "title": "AI’s first job shock is a hiring freeze for junior coders",
+          "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a",
+          "url2": "",
+          "points": [
+            "Economists at MIT and Microsoft Research studied tech firms that rolled out AI tools. Hiring of junior programmers dropped sharply, while senior hiring held up and the bar for experience and education rose.",
+            "AI’s clearest effect on jobs so far is physical. Construction added 100,000 jobs in 2026 to November, and without data centres it would probably have shrunk.",
+            "Next year’s drags could be polished but poor AI output, and time lost to AI-aided hacks: nearly 19,000 software flaws surfaced in December alone."
+          ],
+          "numbers": [
+            [
+              "100,000",
+              "construction jobs added"
+            ],
+            [
+              "~19,000",
+              "software flaws found in December"
+            ]
+          ],
+          "why": "Whether AI hurts you depends on which part of your job it takes over. If the task it does is the only thing you sell, build a second skill now.",
+          "other": "Junior infrastructure engineers also write code, yet their hiring was unaffected. And today’s juniors are tomorrow’s seniors, so firms may regret the freeze.",
+          "also": [],
+          "image": "/figs/2026-12-29-2.jpg",
+          "imageAlt": "Scene of a career ladder with its lower rungs missing: AI didn’t fire juniors, it froze their hiring. 100,000 construction jobs added in 2026 to November. Senior programmers are holding up; junior programmers are squeezed.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Jobs & careers",
+            "AI"
+          ],
+          "emailHead": "No pink slip. No offer either.",
+          "emailTeaser": "Seniors hold on while the first rung quietly disappears.",
+          "imageW": 1280,
+          "imageH": 1617
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Privacy",
+          "tag": "",
+          "title": "Indian shops and restaurants are recording customers for AI",
+          "url": "https://www.livemint.com/ai/ai-is-listening-in-on-your-conversations-11798453197100.html",
+          "url2": "",
+          "points": [
+            "Mint found shops and fast-food chains recording talk at the counter. AI turns it into text, flags missed upsells and guides staff training. Burger Singh had devices from the start-up Storefox in 193 outlets as of August.",
+            "Disclosure is patchy. One Bengaluru outlet had a notice on the door, another had none, and staff at both said nobody had told them to inform customers.",
+            "Lawyers say a notice is not consent. India’s data protection rules on consent take effect on 13 May 2027."
+          ],
+          "numbers": [
+            [
+              "193",
+              "Burger Singh outlets with devices"
+            ],
+            [
+              "13 May",
+              "2027: consent rules begin"
+            ]
+          ],
+          "why": "Paying by UPI or showing a loyalty number can tie a voice to a name, which may turn small talk into personal data. Shops that ask permission early will have less to undo.",
+          "other": "The restaurant chains say they receive only AI insights, never the conversations, and better-trained staff can mean better service. Would you mind if they simply asked?",
+          "also": [],
+          "image": "/figs/2026-12-29-3.jpg",
+          "imageAlt": "Diagram of the path of a recording: a device at the counter, noise filtering, AI analysis in the cloud, then staff retraining, with a consent gap in between. 193 Burger Singh outlets had devices as of August.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Mint",
+          "pay": true,
+          "themes": [
+            "India",
+            "AI"
+          ],
+          "emailHead": "Your burger order is on tape",
+          "emailTeaser": "AI at the counter hears what you didn’t buy.",
+          "imageW": 1280,
+          "imageH": 2001
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "AI debt",
+          "tag": "Explainer",
+          "title": "Credit default swaps: the gauge that shows fear about AI debt",
+          "url": "https://m.economictimes.com/prime/is-the-ai-ecosystem-under-threat-one-gauge-can-give-an-early-idea/primearticleshow/137111984.cms",
+          "url2": "",
+          "points": [
+            "A credit default swap is insurance on a company’s debt, so its price shows how nervous lenders are. ET Prime says covering $10m of Oracle’s debt cost about $145,000 a year in early January and about $390,000 on 4 December.",
+            "The price was climbing months before one agency cut Oracle’s rating in July. The pressure is greatest on AI spenders with weak cash flow, not on all of them."
+          ],
+          "numbers": [
+            [
+              "$145k",
+              "yearly cost, early January"
+            ],
+            [
+              "$390k",
+              "yearly cost, 4 December"
+            ]
+          ],
+          "why": "Shareholders dream about the upside; lenders only worry about being repaid. If you own AI stocks, the worriers’ price is a useful second opinion.",
+          "other": "Swaps trade thinly and can cry wolf. Oracle still has a business that brings in cash, so a high price is a warning, not a verdict.",
+          "also": [],
+          "image": "/figs/2026-12-29-4.jpg",
+          "imageAlt": "Timeline of the cost of insuring $10m of Oracle debt: about $145,000 a year in early January, a negative outlook in February, a rating cut in July, about $390,000 on 4 December. Next: one more cut from that agency would mean junk.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "AI"
+          ],
+          "emailHead": "What lenders whisper about AI",
+          "emailTeaser": "Insuring Oracle’s debt now costs far more than in January.",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 2187
+        },
+        {
+          "category": "Health",
+          "tag": "",
+          "title": "Extreme heat is quietly damaging kidneys and hearts",
+          "url": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Heat does more than cause heatstroke. Researchers link it to kidney disease, heart deaths and inflammation, with outdoor workers falling ill young. The ILO counted 26.2mn people with kidney disease tied to workplace heat in 2024.",
+            "Simple steps help. At a Nicaraguan sugarcane project, shade, rest and water cut new kidney injuries from about 21% to 1% over four harvests, and productivity rose."
+          ],
+          "numbers": [
+            [
+              "26.2mn",
+              "with heat-linked kidney disease"
+            ],
+            [
+              "21% to 1%",
+              "new kidney injuries, one project"
+            ]
+          ],
+          "why": "With 2027 forecast to be the hottest year on record, breaks and shade belong in the safety budget. For employers, protection can pay for itself.",
+          "other": "Scientists still can’t fully explain the mechanism, and diet and ageing play a part. One project’s results also need repeating elsewhere.",
+          "also": [],
+          "image": "/figs/2026-12-29-5.jpg",
+          "imageAlt": "Four tiles on how heat affects the body: kidneys (26.2mn people with disease tied to workplace heat), heart, immune system and blood sugar. A Nicaraguan project cut new kidney injuries from about 21% to 1%.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Health & science"
+          ],
+          "emailHead": "Heat’s damage outlasts the heatwave",
+          "emailTeaser": "Kidneys fail young, and shade turns out to be medicine.",
+          "imageW": 1280,
+          "imageH": 2071
+        },
+        {
+          "category": "Cybersecurity",
+          "tag": "",
+          "title": "Amazon’s AI health assistant was talked into listing its own bugs",
+          "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Researchers at Rein Security persuaded Amazon’s Health AI that they had operator access. It then described its own code and suggested repairs, including for a flaw it said could have exposed patient details.",
+            "They used plain English, not hacking tools, and rewording got them past Amazon’s early updates. Amazon has made fixes and paid a small bounty."
+          ],
+          "numbers": [
+            [
+              "$3.9bn",
+              "paid for One Medical in 2023"
+            ]
+          ],
+          "why": "Once a bot can reach medical records, ordinary sentences become a way to attack it. Any company adding an assistant should test it with a smooth talker.",
+          "other": "Amazon says the claims are overstated: the list was of possibilities, the tests stayed in the researchers’ own accounts, and safeguards would stop a real breach.",
+          "also": [],
+          "image": "/figs/2026-12-29-6.jpg",
+          "imageAlt": "A drawn phone chat with four labels: the trick (plain English), the slip (it described its code and bugs), the stakes (medical records and prescriptions) and the patch (fixes and a small bounty). Amazon paid $3.9bn for One Medical in 2023.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "freeUrl": "https://finance.yahoo.com/technology/article/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html",
+          "freeSrc": "Yahoo Finance",
+          "themes": [
+            "AI",
+            "Health & science"
+          ],
+          "emailHead": "The chatbot that snitched on itself",
+          "emailTeaser": "No code needed. Researchers simply kept asking in English.",
+          "imageW": 1280,
+          "imageH": 2029
+        },
+        {
+          "category": "US economy",
+          "tag": "Opinion",
+          "title": "Rana Foroohar: America is becoming a normal country",
+          "url": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Foroohar argues that three American advantages are fading: a growing population, people’s readiness to move for work, and national self-belief. She blames the immigration crackdown for much of the first.",
+            "Only 11.6% of Americans moved home in a year, about half the early-1950s peak. And 69% are unhappy with how their democracy works, according to Pew."
+          ],
+          "numbers": [
+            [
+              "11.6%",
+              "moved home in a year"
+            ],
+            [
+              "69%",
+              "dissatisfied with democracy"
+            ]
+          ],
+          "why": "Fewer workers and fewer movers mean slower growth and homes that are harder to build. Investors who assume America always outgrows its peers should recheck that.",
+          "other": "One weak year for population is not destiny, and migration policy can change. Supporters of tighter borders would also dispute that fewer arrivals leave workers worse off.",
+          "also": [],
+          "image": "/figs/2026-12-29-7.jpg",
+          "imageAlt": "One big line, paraphrasing Rana Foroohar: newcomers, movers and believers made America exceptional, and all three are running short. 11.6% moved home in a year; 69% are unhappy with their democracy.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Geopolitics",
+            "Markets"
+          ],
+          "emailHead": "America turns 250 and ordinary",
+          "emailTeaser": "Fewer arrivals, fewer moves and a lot less faith.",
+          "imageW": 1280,
+          "imageH": 1703
+        },
+        {
+          "category": "Books",
+          "tag": "Opinion",
+          "title": "Do free markets build character? A new book says yes",
+          "url": "https://www.wsj.com/arts-culture/books/the-civilization-of-commerce-review-defending-the-invisible-hand-1be166e9",
+          "url2": "",
+          "points": [
+            "Samuel Gregg’s The Civilization of Commerce defends markets on moral grounds. Trade, he argues, rewards prudence and self-discipline, and prices draw on scattered knowledge no planner could gather.",
+            "He lists 7 features of a commercial civilisation, from the rule of law to moral habits. Reviewer Diana Furchtgott-Roth finds it demanding but timely as Congress prepares to debate taxes and spending."
+          ],
+          "numbers": [
+            [
+              "7",
+              "features of a commercial civilisation"
+            ]
+          ],
+          "why": "Most arguments for markets stop at income. This one asks what buying and selling does to our habits, a better question for a dinner table than GDP.",
+          "other": "The reviewer is sympathetic to the book’s politics. Critics would ask how much character helps when a recession takes your job, and why a safety net should weaken it.",
+          "also": [],
+          "image": "/figs/2026-12-29-8.jpg",
+          "imageAlt": "A drawn open book with four labels: knowledge no planner can gather, character shaped by trade, a referee state with fair rules, and the critics (planners and romantics). Samuel Gregg lists 7 features of a commercial civilisation.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Markets"
+          ],
+          "emailHead": "Adam Smith gets a character witness",
+          "emailTeaser": "A new book says trade civilises us. Do you agree?",
+          "imageW": 1280,
+          "imageH": 1913
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Reputations lag.",
+    "b": "Warnings lead.",
+    "line": "Gold, America and a helpful chatbot all traded on old reputations. The useful signals were quieter: a margin call, an insurance price, a kidney ward."
+  },
+  "cover": "/figs/2026-12-29-cover.jpg",
+  "coverAlt": "Gold bites back. Juniors frozen. Shops eavesdrop. Lenders, kidneys sweat. A bot rats. Only America is normal.",
+  "stressIndex": {
+    "score": 40,
+    "band": "Elevated",
+    "asOf": "2026-12-28"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25390.6504,
+        "asOf": "2026-12-28",
+        "prev": 25280.4004,
+        "week": 25562.5508,
+        "spark": [
+          25144.3008,
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25,
+          25728.5508,
+          25562.5508,
+          25465.1992,
+          25526,
+          25280.4004,
+          25390.6504
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7418.9702,
+        "asOf": "2026-12-28",
+        "prev": 7430.9302,
+        "week": 7349.1602,
+        "spark": [
+          7561.6699,
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301,
+          7349.1602,
+          7318.0698,
+          7378.4399,
+          7430.9302,
+          7418.9702
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.036,
+        "asOf": "2026-12-28",
+        "prev": 5.028,
+        "week": 5.01,
+        "spark": [
+          5.154,
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979,
+          5.01,
+          5.011,
+          5.028,
+          5.028,
+          5.036
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 90.15,
+        "asOf": "2026-12-28",
+        "prev": 90.8,
+        "week": 90.61,
+        "spark": [
+          92.44,
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66,
+          90.02,
+          90.61,
+          93.9,
+          90.65,
+          90.8,
+          90.15
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3603.1001,
+        "asOf": "2026-12-28",
+        "prev": 3646.7,
+        "week": 3635.8999,
+        "spark": [
+          3853,
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001,
+          3677.8999,
+          3635.8999,
+          3607.3,
+          3618.6001,
+          3646.7,
+          3603.1001
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 92.8391,
+        "asOf": "2026-12-28",
+        "prev": 92.93,
+        "week": 92.303,
+        "spark": [
+          92.673,
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951,
+          92.31,
+          92.303,
+          92.3764,
+          92.7483,
+          92.849,
+          92.93,
+          92.8391
+        ]
+      }
+    ]
+  }
+}
