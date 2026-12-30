@@ -196,6 +196,9 @@ const PUBLISHERS: Record<string, string> = {
   "indianexpress.com": "The Indian Express",
   "bis.gov": "Bureau of Industry and Security",
   "kitco.com": "Kitco",
+  "thehackernews.com": "The Hacker News",
+  "inc.com": "Inc.",
+  "en.sedaily.com": "Seoul Economic Daily",
 };
 
 /** "https://www.livemint.com/…" → "Mint" (falls back to the domain) */

@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-30",
+  "slice": "Gemini's code walks. 2027 packs 10 swans. Claude peeked at PCs. A 30% buyer: masked. China's subsidy is China.",
+  "artifact": "https://claude.ai/artifact/H9prPeEennGy7d9SPvHtYT",
+  "readingMinutes": 6,
+  "callouts": [
+    {
+      "num": "2",
+      "text": "Gemini 4 models had code copied in a Christmas break-in at Google",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+      "num": "136",
+      "text": "data fields in the device report Claude's hidden test could build",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "AI security",
+          "tag": "",
+          "title": "Google says hackers stole code from two Gemini 4 AI models",
+          "url": "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e",
+          "url2": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "points": [
+            "Google says an unknown attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon on 24 and 25 December, using a vulnerability involving an employee credential.",
+            "The target was a standalone cloud testing environment, The Hacker News reports. Google has blocked the access and is working with law enforcement, including the FBI.",
+            "Google reports no sign of tampering, insider help or exposed customer data. It hasn't said whether the model weights were taken, The Wall Street Journal notes."
+          ],
+          "numbers": [
+            [
+              "2",
+              "Gemini 4 models copied"
+            ],
+            [
+              "24-25 Dec",
+              "when it happened"
+            ]
+          ],
+          "why": "AI labs guard their models like crown jewels, yet the way in here was one employee credential and a test system. The lesson for any company is cheap: test environments need the same locks as live ones.",
+          "other": "Code is not the whole model. If the weights, training data and unreleased models stayed safe, the damage may be limited. But that picture rests on Google's own, early account.",
+          "also": [
+            {
+              "title": "The Hacker News: Google confirms hackers stole Gemini 4 AI model code in Christmas cyberattack",
+              "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+            },
+            {
+              "title": "The Guardian: Google says hackers stole code linked to Gemini AI models over Christmas",
+              "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+            }
+          ],
+          "image": "/figs/2026-12-30-1.jpg",
+          "imageAlt": "Timeline: Gemini's code walked out at Christmas. From an employee credential flaw on 24 and 25 December, through a cloud testing environment and two copied Gemini 4 models, to Google's disclosure on 29 December. Still unsettled: who did it, and whether model weights were taken.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal, CNBC, The Hacker News and The Guardian",
+          "pay": true,
+          "freeUrl": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "freeSrc": "The Hacker News",
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Gemini's code walked out at Christmas",
+          "emailTeaser": "A staff credential, a test system, two copied AI models.",
+          "cite": "Google said on 29 December 2026 that an attacker stole copies of code from its Gemini 4 Hydrogen and Gemini 4 Carbon models.",
+          "imageW": 1280,
+          "imageH": 2353
+        },
+        {
+          "category": "2027 outlook",
+          "tag": "",
+          "title": "2027 in eight charts and ten grey swans: what could surprise us",
+          "url": "https://www.ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490",
+          "url2": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2",
+          "points": [
+            "The FT's Charts of the Year look ahead: a record-hot 2027, forecast at 1.7°C above pre-industrial levels, an oil surplus the IEA expects and Opec disputes, and an AI build-out bigger than America's railway boom.",
+            "That AI forecast, by Columbia's Stijn Van Nieuwerburgh, averaged 3.6% of US GDP a year to 2032 in September. His October update trims it to 3.2%.",
+            "Strategist Ian Harnett's column lists ten \"grey swans\" investors may underprice, including US 10-year yields nearing 6%, shrinking company earnings, and a US-China brake on AI after rogue agents hit markets."
+          ],
+          "numbers": [
+            [
+              "1.7°C",
+              "2027 heat forecast"
+            ],
+            [
+              "3.2%",
+              "of US GDP a year on AI build-out"
+            ],
+            [
+              "6%",
+              "US 10-year yield, a grey swan"
+            ]
+          ],
+          "why": "Both pieces press on the same spot: much of 2027 rides on AI spending, and that spending rides on outside funding. Anyone with a broad index fund already holds that bet, so it helps to know how big it is.",
+          "other": "Grey swans are prompts, not predictions, and Harnett says as much. Several of his pull in opposite directions, and charts built on forecasts can age badly. They are better for testing a plan than for writing one.",
+          "also": [
+            {
+              "title": "The updated AI build-out paper: Financing the AI Buildout (NBER, October 2026)",
+              "url": "https://www.nber.org/papers/w35865"
+            }
+          ],
+          "image": "/figs/2026-12-30-2.jpg",
+          "imageAlt": "Picture tiles on 2027: AI build-out at 3.2% of US GDP a year in the October update (3.6% in September); record heat forecast at 1.7°C above pre-industrial levels; a grey swan of US 10-year yields near 6%; an oil surplus expected by the IEA and disputed by Opec.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "Personal finance"
+          ],
+          "emailHead": "Ten swans, eight charts, one 2027",
+          "emailTeaser": "Record heat, spare oil, and yields nearing 6%?",
+          "imageW": 1280,
+          "imageH": 1893
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "AI & privacy",
+          "tag": "",
+          "title": "Anthropic pulls hidden device check from Claude after backlash",
+          "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23",
+          "url2": "https://www.inc.com/jason-aten/anthropic-just-got-caught-doing-the-1-thing-no-company-should-ever-do/91460520",
+          "points": [
+            "Anthropic has ended an undisclosed fraud test in its Claude desktop app that collected device data from, it says, fewer than 10% of individual accounts.",
+            "A developer found the module, \"Umber Finch\". BleepingComputer says it could report 136 data fields, including hardware IDs, usernames, network settings, security software, and counts of keyboard and mouse activity.",
+            "Anthropic says it was hunting bulk fake accounts and resellers, did not read chats and is deleting the data, but admits the code was broader than needed. Critics told the FT it resembled spyware; an Inc. column calls it disproportionate."
+          ],
+          "numbers": [
+            [
+              "136",
+              "data fields in the report"
+            ],
+            [
+              "<10%",
+              "of individual accounts, says Anthropic"
+            ]
+          ],
+          "why": "People hand AI apps their files, questions and desktops. If the app also inspects the machine, users should hear it from the company, not from a developer taking the code apart. Desktop users can update: version 20.3155.2 reportedly drops the module.",
+          "other": "Bulk fake accounts and reselling are real abuse, and announcing a fraud trap can blunt it. Anthropic has stopped the test and says it is deleting the data. The dispute is over consent and scope, not the aim.",
+          "also": [
+            {
+              "title": "BleepingComputer: Anthropic removes Claude app system scanner after backlash",
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+            }
+          ],
+          "image": "/figs/2026-12-30-3.jpg",
+          "imageAlt": "Labelled drawing of a laptop: what Claude's hidden test could see, including hardware IDs, usernames, network settings and security software, and counts of key and mouse activity but not what was typed. Main figure: 136 data fields.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times, Inc. and BleepingComputer",
+          "pay": true,
+          "freeUrl": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+          "freeSrc": "BleepingComputer",
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Claude was checking your computer",
+          "emailTeaser": "136 data fields, one hidden module, zero notice.",
+          "imageW": 1280,
+          "imageH": 2049
+        },
+        {
+          "category": "AI finance",
+          "tag": "Opinion",
+          "title": "Who are AI's biggest customers? Filings no longer have to say",
+          "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2",
+          "url2": "",
+          "points": [
+            "Until 2020, US rules generally made companies name customers worth 10% or more of revenue. The SEC dropped that, so filings now say \"Customer A\", writes Jonathan Weil.",
+            "CoreWeave's latest quarter had one unnamed customer at 30% of revenue. AI firms also fund, part-own and buy from one another, which blurs real demand.",
+            "Weil wants the names back. The SEC is instead weighing half-yearly reports in place of quarterly ones."
+          ],
+          "numbers": [
+            [
+              "30%",
+              "of CoreWeave revenue, \"Customer B\""
+            ]
+          ],
+          "why": "When sellers help finance their buyers, revenue alone can't prove demand is real. A name would let an ordinary investor see what well-connected ones can already dig out.",
+          "other": "Naming customers can hand rivals a map and weaken a supplier's bargaining position, and the percentages are still disclosed. Weil himself concedes names alone wouldn't solve the circular-deal problem.",
+          "also": [],
+          "image": "/figs/2026-12-30-4.jpg",
+          "imageAlt": "One big line, Jonathan Weil's argument paraphrased: if losing one buyer could sink you, investors deserve the buyer's name. CoreWeave's unnamed Customer B was 30% of latest quarterly revenue.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "AI",
+            "Markets"
+          ],
+          "emailHead": "AI's mystery shoppers",
+          "emailTeaser": "Customer B is 30% of CoreWeave's revenue. Name withheld.",
+          "stressIndex": true,
+          "imageW": 1280,
+          "imageH": 1783
+        },
+        {
+          "category": "China trade",
+          "tag": "Opinion",
+          "title": "China's trade edge isn't subsidies, it's the whole system",
+          "url": "https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384",
+          "url2": "",
+          "points": [
+            "The OECD says Chinese industrial firms got three to eight times more state support than OECD-based ones between 2005 and 2024, mostly through cheap loans.",
+            "Chinese analysts say its yardstick for China sits closer to an average company loan rate, so ordinary loans can look subsidised. The FT's Robin Harding thinks they have a point.",
+            "But he doesn't clear Beijing: the edge, he argues, comes from abundant credit, low wages, a managed currency and savings trapped at home."
+          ],
+          "numbers": [
+            [
+              "3 to 8x",
+              "state support vs OECD firms (OECD)"
+            ]
+          ],
+          "why": "Tariffs aimed at subsidies may miss. If the edge is built into wages, savings and credit, no trade case removes it, and manufacturers in India and the US face the same cheap goods whoever wins the argument.",
+          "other": "The OECD calls its estimate conservative, and it also counts grants and tax breaks. A disputed benchmark doesn't prove subsidies are small, and an advantage this broad is harder to prove unfair.",
+          "also": [],
+          "image": "/figs/2026-12-30-5.jpg",
+          "imageAlt": "Two sides on China's trade edge. The OECD: three to eight times the state support of OECD-based firms, mostly cheap loans. The critics: the benchmark is closer to an average loan rate, and the real edge is credit, low wages and a managed currency.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "freeUrl": "https://en.sedaily.com/world/2026/12/29/deflation-driven-low-costs-not-subsidies-power-chinas",
+          "freeSrc": "Seoul Economic Daily",
+          "themes": [
+            "Geopolitics",
+            "Markets"
+          ],
+          "emailHead": "China's edge: not what you think",
+          "emailTeaser": "The OECD counts subsidies. Critics question the ruler.",
+          "imageW": 1280,
+          "imageH": 1801
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Secrets leaked.",
+    "b": "Straight answers didn't.",
+    "line": "A test module, a stolen codebase, a letter where a name should be: in AI, what companies leave out now matters as much as what they announce."
+  },
+  "cover": "/figs/2026-12-30-cover.jpg",
+  "coverAlt": "Gemini's code walks. 2027 packs 10 swans. Claude peeked at PCs. A 30% buyer: masked. China's subsidy is China.",
+  "stressIndex": {
+    "score": 42,
+    "band": "Elevated",
+    "asOf": "2026-12-29"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25274.8496,
+        "asOf": "2026-12-29",
+        "prev": 25390.6504,
+        "week": 25465.1992,
+        "spark": [
+          25291.0996,
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25,
+          25728.5508,
+          25562.5508,
+          25465.1992,
+          25526,
+          25280.4004,
+          25390.6504,
+          25274.8496
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7393.3999,
+        "asOf": "2026-12-29",
+        "prev": 7418.9702,
+        "week": 7318.0698,
+        "spark": [
+          7416.5898,
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301,
+          7349.1602,
+          7318.0698,
+          7378.4399,
+          7430.9302,
+          7418.9702,
+          7393.3999
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.064,
+        "asOf": "2026-12-29",
+        "prev": 5.036,
+        "week": 5.011,
+        "spark": [
+          5.121,
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979,
+          5.01,
+          5.011,
+          5.028,
+          5.028,
+          5.036,
+          5.064
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 89.37,
+        "asOf": "2026-12-29",
+        "prev": 90.15,
+        "week": 93.9,
+        "spark": [
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66,
+          90.02,
+          90.61,
+          93.9,
+          90.65,
+          90.8,
+          90.15,
+          89.37
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3564.2,
+        "asOf": "2026-12-29",
+        "prev": 3603.1001,
+        "week": 3607.3,
+        "spark": [
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001,
+          3677.8999,
+          3635.8999,
+          3607.3,
+          3618.6001,
+          3646.7,
+          3603.1001,
+          3564.2
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 93.4999,
+        "asOf": "2026-12-29",
+        "prev": 92.8391,
+        "week": 92.3764,
+        "spark": [
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951,
+          92.31,
+          92.303,
+          92.3764,
+          92.7483,
+          92.849,
+          92.93,
+          92.8391,
+          93.4999
+        ]
+      }
+    ]
+  }
+}
