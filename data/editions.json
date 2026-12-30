@@ -1,5 +1,79 @@
 [
   {
+    "date": "2026-12-30",
+    "slice": "Gemini's code walks. 2027 packs 10 swans. Claude peeked at PCs. A 30% buyer: masked. China's subsidy is China.",
+    "artifact": "https://claude.ai/artifact/H9prPeEennGy7d9SPvHtYT",
+    "readingMinutes": 6,
+    "image": "/figs/2026-12-30-1.jpg",
+    "cover": "/figs/2026-12-30-cover.jpg",
+    "coverAlt": "Gemini's code walks. 2027 packs 10 swans. Claude peeked at PCs. A 30% buyer: masked. China's subsidy is China.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Google says hackers stole code from two Gemini 4 AI models",
+        "category": "AI security",
+        "tag": "",
+        "url": "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e",
+        "src": "The Wall Street Journal, CNBC, The Hacker News and The Guardian",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "Pick of the day",
+        "title": "2027 in eight charts and ten grey swans: what could surprise us",
+        "category": "2027 outlook",
+        "tag": "",
+        "url": "https://www.ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Personal finance"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Anthropic pulls hidden device check from Claude after backlash",
+        "category": "AI & privacy",
+        "tag": "",
+        "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23",
+        "src": "Financial Times, Inc. and BleepingComputer",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Who are AI's biggest customers? Filings no longer have to say",
+        "category": "AI finance",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "China's trade edge isn't subsidies, it's the whole system",
+        "category": "China trade",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Geopolitics",
+          "Markets"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "slice": "Gold bites back. Juniors frozen. Shops eavesdrop. Lenders, kidneys sweat. A bot rats. Only America is normal.",
     "artifact": "https://claude.ai/artifact/42n7qtyvM1UUnVbNiYd5mg",
