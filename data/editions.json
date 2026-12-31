@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-31",
+    "slice": "Poverty: 9.8%. India recalls over-60s, weighs AI blame. Gold flops. AI finds weak locks. Good year, bad PR.",
+    "artifact": "https://claude.ai/artifact/1dy8zMCinwX3KM7wdpg8sy",
+    "readingMinutes": 7,
+    "image": "/figs/2026-12-31-1.jpg",
+    "cover": "/figs/2026-12-31-cover.jpg",
+    "coverAlt": "Poverty: 9.8%. India recalls over-60s, weighs AI blame. Gold flops. AI finds weak locks. Good year, bad PR.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "WSJ: 2026 was better than it sounded as extreme poverty fell to 9.8%",
+        "category": "Year in review",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/opinion/2026-was-better-than-it-sounded-9b6e2d24",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "India weighs a plan to bring its over-60s back to work",
+        "category": "Work and ageing",
+        "tag": "",
+        "url": "https://m.economictimes.com/news/economy/policy/india-plans-policy-roadmap-to-bring-senior-citizens-back-to-workforce-considers-flexible-jobs-tax-changes-and-hiring-incentives/articleshow/137180831.cms",
+        "src": "The Economic Times",
+        "pay": false,
+        "themes": [
+          "India",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "India asks who answers when AI gets it wrong",
+        "category": "AI rules",
+        "tag": "",
+        "url": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/",
+        "src": "Inc42",
+        "pay": false,
+        "themes": [
+          "India",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Markets in 2026: oil shocks, sinking gold and AI doubts",
+        "category": "Markets in 2026",
+        "tag": "",
+        "url": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Markets",
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "US names the encryption to replace first as AI reshapes security",
+        "category": "AI and security",
+        "tag": "",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+        "src": "NSA, Reuters, BleepingComputer and Ars Technica",
+        "pay": false,
+        "themes": [
+          "AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "slice": "Gemini's code walks. 2027 packs 10 swans. Claude peeked at PCs. A 30% buyer: masked. China's subsidy is China.",
     "artifact": "https://claude.ai/artifact/H9prPeEennGy7d9SPvHtYT",

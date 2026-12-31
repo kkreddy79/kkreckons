@@ -64,6 +64,7 @@ const PUBLISHERS: Record<string, string> = {
   "digitalbureaucracyandgeopolitics.substack.com": "Technology, Geopolitics, and Bureaucracy",
   "contraptions.venkateshrao.com": "Contraptions (Venkatesh Rao)",
   "sec.gov": "SEC",
+  "nsa.gov": "NSA",
   "thenightly.com.au": "The Nightly",
   "anthropic.com": "Anthropic",
   "securityweek.com": "SecurityWeek",
