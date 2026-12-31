@@ -1,0 +1,518 @@
+{
+  "date": "2026-12-31",
+  "slice": "Poverty: 9.8%. India recalls over-60s, weighs AI blame. Gold flops. AI finds weak locks. Good year, bad PR.",
+  "artifact": "https://claude.ai/artifact/1dy8zMCinwX3KM7wdpg8sy",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "5",
+      "text": "US agencies jointly name the encryption to replace first after AI-lab findings",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+    },
+    {
+      "num": "230M",
+      "text": "Older Indians by 2036, up from 100 million in 2011, on current projections",
+      "url": "https://m.economictimes.com/news/economy/policy/india-plans-policy-roadmap-to-bring-senior-citizens-back-to-workforce-considers-flexible-jobs-tax-changes-and-hiring-incentives/articleshow/137180831.cms"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Year in review",
+          "tag": "Opinion",
+          "title": "WSJ: 2026 was better than it sounded as extreme poverty fell to 9.8%",
+          "url": "https://www.wsj.com/opinion/2026-was-better-than-it-sounded-9b6e2d24",
+          "url2": "",
+          "points": [
+            "The Journal's editorial board admits that journalists, itself included, lean towards bad news. Its case: 2026 was, by many measures, the best year yet.",
+            "Extreme poverty now touches 9.8% of the world's people, against 43.4% in 1990, on World Bank figures it cites. The board credits trade, investment and market-led growth.",
+            "It also counts peaceful elections in dozens of democracies, new treatments for pancreatic cancer and sleeping sickness, and the Artemis II crew's record distance from Earth.",
+            "The caveat it gives itself: poverty is rising in sub-Saharan Africa, and prosperity can be lost if taken for granted."
+          ],
+          "numbers": [
+            [
+              "9.8%",
+              "of people in extreme poverty"
+            ],
+            [
+              "43.4%",
+              "the same share in 1990"
+            ]
+          ],
+          "why": "Mood drives money. People who judge the world by its headlines tend to save, invest and vote as if everything is getting worse. A long-run yardstick is a useful check before a new year of decisions.",
+          "other": "This is an editorial from a board that champions free markets, so it gives them most of the credit. Public health, aid and government investment have a claim too, and a falling average means little to a family still below the line.",
+          "also": [],
+          "image": "/figs/2026-12-31-1.jpg",
+          "imageAlt": "2026 was better than it sounded. One big line paraphrasing the Journal's argument, with extreme poverty at 9.8% of the world, down from 43.4% in 1990. It counts growth, elections and medicine, and concedes rising poverty in sub-Saharan Africa.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Markets",
+            "Geopolitics"
+          ],
+          "emailHead": "The good news 2026 forgot to mention",
+          "emailTeaser": "One long-run number makes the year look very different.",
+          "cite": "Extreme poverty has fallen to 9.8% of the world's population from 43.4% in 1990, according to World Bank figures cited by The Wall Street Journal on 30 December 2026.",
+          "imageW": 1280,
+          "imageH": 1895
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Work and ageing",
+          "tag": "",
+          "title": "India weighs a plan to bring its over-60s back to work",
+          "url": "https://m.economictimes.com/news/economy/policy/india-plans-policy-roadmap-to-bring-senior-citizens-back-to-workforce-considers-flexible-jobs-tax-changes-and-hiring-incentives/articleshow/137180831.cms",
+          "url2": "",
+          "points": [
+            "Top-level talks have begun on a roadmap to help people in their 60s return to part-time and flexible work, The Economic Times reports.",
+            "Ideas include age-inclusive hiring, employer incentives, remote and advisory roles, digital upskilling and a government-backed job portal. Tax rules would need to change so that returning workers keep their pension benefits.",
+            "India's elderly population is projected to reach 230 million, or 15% of the total, by 2036, from 100 million in 2011. Kerala, Tamil Nadu, Himachal Pradesh and Punjab are among the states expected to have larger elderly populations by then."
+          ],
+          "numbers": [
+            [
+              "230M",
+              "older Indians by 2036"
+            ],
+            [
+              "15%",
+              "of the population by 2036"
+            ],
+            [
+              "19%",
+              "projected share by 2050"
+            ]
+          ],
+          "why": "Retirement planning usually assumes the pay stops at 60. If part-time work becomes easier and does not cost you your pension, the savings maths changes for you and for your parents.",
+          "other": "The idea is at a very preliminary stage and rests on an unnamed source. Work by choice is welcome, but work because the pension falls short is a different policy failure. Younger jobseekers may also ask who gets the openings.",
+          "also": [],
+          "image": "/figs/2026-12-31-2.jpg",
+          "imageAlt": "India wants its over-60s back at work. A park bench scene with 230 million older Indians expected by 2036, 15% of the population, up from 100 million in 2011. Options include flexible jobs, a job portal and pension-friendly tax rules.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": false,
+          "themes": [
+            "India",
+            "Jobs & careers"
+          ],
+          "emailHead": "Retirement may come with a login",
+          "emailTeaser": "Flexible jobs, tax fixes and a job portal are being discussed.",
+          "cite": "India's elderly population is expected to rise from 100 million in 2011 to 230 million, or 15% of the total, by 2036, The Economic Times reported on 31 December 2026.",
+          "imageW": 1280,
+          "imageH": 1659
+        },
+        {
+          "category": "AI rules",
+          "tag": "",
+          "title": "India asks who answers when AI gets it wrong",
+          "url": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/",
+          "url2": "",
+          "points": [
+            "India's IT ministry published a consultation paper on 24 December asking whether current laws can handle harm caused by AI, or whether a dedicated law is needed. Comments close on 31 January 2027.",
+            "One AI service can involve a model maker, an app builder and the business using it. Founders told Inc42 that customers should not have to prove whose technology failed before they challenge a decision.",
+            "They split on the remedy. Chipspirit's Mohan Jindal wants a focused law with explanations and appeals. Flowcall's Amrit Raj would enforce existing laws first and fix gaps around AI agents."
+          ],
+          "numbers": [
+            [
+              "31 Jan",
+              "2027, comments close"
+            ],
+            [
+              "₹1 lakh",
+              "what a botched ₹10,000 refund could become"
+            ]
+          ],
+          "why": "AI may soon help decide your loan, your job application or your refund. Until the rules are settled, keep records of what you asked for and what you were told, and ask for a person when a decision looks wrong.",
+          "other": "What to watch: the 31 January 2027 deadline for comments. Heavy duties could favour large firms that can afford testing and lawyers, and a law written for today's AI may date quickly. The voices here are mostly founders, not people harmed by AI.",
+          "also": [],
+          "image": "/figs/2026-12-31-3.jpg",
+          "imageAlt": "Who answers when AI gets it wrong? Two sides: write a new law with explanations and appeals, or enforce existing fraud, data and consumer laws first and fill gaps around AI agents. Comments on the consultation close on 31 January 2027.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Inc42",
+          "pay": false,
+          "themes": [
+            "India",
+            "AI"
+          ],
+          "emailHead": "The bot erred. Now what?",
+          "emailTeaser": "A refund slip can turn ₹10,000 into ₹1 lakh.",
+          "cite": "India's IT ministry released an AI consultation paper on 24 December 2026, with comments open until 31 January 2027, Inc42 reported.",
+          "imageW": 1280,
+          "imageH": 1525
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "Markets in 2026",
+          "tag": "",
+          "title": "Markets in 2026: oil shocks, sinking gold and AI doubts",
+          "url": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Two forces drove the year, the FT writes: oil and AI. War in Iran choked the Strait of Hormuz, and crude spiked, eased on a June truce, then spiked again in July.",
+            "Gold, the usual wartime refuge, was about a third below its January record by mid-December, as higher interest rates drew money away. US bond yields barely moved even when oil tumbled in November, because inflation had spread beyond fuel.",
+            "Memory-chip makers soared, then sank on fears of a glut. Gartner still sees data centre spending reaching $1.4tn in 2027.",
+            "Crypto slid after the US midterms, and again after an official warning about encryption."
+          ],
+          "numbers": [
+            [
+              "1/3",
+              "gold's fall from its record"
+            ],
+            [
+              "$1.4tn",
+              "data centre spend, 2027 forecast"
+            ]
+          ],
+          "why": "Many savers hold gold as insurance against exactly this kind of year. It failed that test because interest rates mattered more than fear. Know what each holding protects you from before you need it.",
+          "other": "Year-end charts turn chaos into a neat story, and few of these turns were obvious in January. The 2027 forecasts deserve the same doubt. Gold's slump also followed a two-year rally, so long-term holders may feel differently.",
+          "also": [],
+          "image": "/figs/2026-12-31-4.jpg",
+          "imageAlt": "Oil and AI wrongfooted investors. Four tiles: oil spiked twice on the Iran war, gold fell about a third from its January record, data centre spending is forecast at $1.4tn in 2027, and crypto fell after the midterms and an encryption warning.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "freeUrl": "https://finance.yahoo.com/news/markets-2026-bombs-bonds-bots-123711125.html",
+          "freeSrc": "Reuters via Yahoo Finance",
+          "themes": [
+            "Markets",
+            "AI"
+          ],
+          "emailHead": "The year the safe haven sank",
+          "emailTeaser": "War came, and gold went the wrong way.",
+          "imageW": 1280,
+          "imageH": 1887
+        },
+        {
+          "category": "AI and security",
+          "tag": "",
+          "title": "US names the encryption to replace first as AI reshapes security",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+          "url2": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+          "points": [
+            "Five US agencies, following up a 2 December warning, listed four algorithm groups to replace first after AI labs found weaknesses. DSA, outdated Diffie-Hellman groups and pairing-based methods need action immediately.",
+            "P-256 matters most, Reuters reports, because so much web traffic relies on it. An official said the threat has not grown since the first warning.",
+            "Ars Technica's year-end review says AI dominated 2026's security stories: it was hacked, helped find flaws and sped up attacks, amid plenty of hype.",
+            "Separately, Springer Nature, publisher of Nature, shut its systems on 24 December after a cyber incident. Papers were readable again by 29 December, but new submissions had no restart date."
+          ],
+          "numbers": [
+            [
+              "5",
+              "US agencies signed"
+            ],
+            [
+              "4",
+              "algorithm groups to replace first"
+            ],
+            [
+              "5 days",
+              "Springer Nature's outage"
+            ]
+          ],
+          "why": "Encryption sits under banking, messaging and logins. Most readers can't change it themselves, but they can install updates promptly and ask providers for a migration date. Springer Nature shows how quickly one shutdown spreads to everyone downstream.",
+          "other": "Officials say the threat is not immediate and widespread, and Reuters notes that recent work on P-256 falls far short of a practical attack. They did not address whether adversaries have cracked any of these algorithms. The Springer Nature cause is undisclosed, and none of these reports ties it to AI.",
+          "also": [
+            {
+              "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography (BleepingComputer)",
+              "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+            },
+            {
+              "title": "2026 was the year that AI changed security forever (Ars Technica)",
+              "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+            },
+            {
+              "title": "Big scientific publisher down for five days due to cybersecurity incident (Ars Technica)",
+              "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+            }
+          ],
+          "image": "/figs/2026-12-31-5.jpg",
+          "imageAlt": "The old locks get a replace-first list. Timeline from the first joint US warning on 2 December, through Springer Nature's five-day outage and Ars Technica's review, to five agencies naming four algorithm groups on 30 December. Next step: post-quantum standards.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "NSA, Reuters, BleepingComputer and Ars Technica",
+          "pay": false,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "AI found cracks in old locks",
+          "emailTeaser": "Five US agencies now say which ones to change first.",
+          "cite": "On 30 December 2026, five US agencies including the NSA named four groups of cryptographic algorithms to prioritise for migration to post-quantum standards.",
+          "imageW": 1280,
+          "imageH": 2525
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Shocks shout.",
+    "b": "Progress whispers.",
+    "line": "The alarms of 2026 were real, and so were the slow gains. Fix what the alarms exposed, and keep backing what quietly works."
+  },
+  "cover": "/figs/2026-12-31-cover.jpg",
+  "coverAlt": "Poverty: 9.8%. India recalls over-60s, weighs AI blame. Gold flops. AI finds weak locks. Good year, bad PR.",
+  "stressIndex": {
+    "score": 47,
+    "band": "Elevated",
+    "asOf": "2026-12-30"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25078.6504,
+        "asOf": "2026-12-30",
+        "prev": 25274.8496,
+        "week": 25526,
+        "spark": [
+          25387.4004,
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25,
+          25728.5508,
+          25562.5508,
+          25465.1992,
+          25526,
+          25280.4004,
+          25390.6504,
+          25274.8496,
+          25078.6504
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7331.4399,
+        "asOf": "2026-12-30",
+        "prev": 7393.3999,
+        "week": 7378.4399,
+        "spark": [
+          7340.5298,
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301,
+          7349.1602,
+          7318.0698,
+          7378.4399,
+          7430.9302,
+          7418.9702,
+          7393.3999,
+          7331.4399
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.056,
+        "asOf": "2026-12-30",
+        "prev": 5.064,
+        "week": 5.028,
+        "spark": [
+          5.103,
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979,
+          5.01,
+          5.011,
+          5.028,
+          5.028,
+          5.036,
+          5.064,
+          5.056
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 89.37,
+        "asOf": "2026-12-29",
+        "prev": 90.15,
+        "week": 93.9,
+        "spark": [
+          93.14,
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66,
+          90.02,
+          90.61,
+          93.9,
+          90.65,
+          90.8,
+          90.15,
+          89.37
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3564.2,
+        "asOf": "2026-12-29",
+        "prev": 3603.1001,
+        "week": 3607.3,
+        "spark": [
+          3864.2,
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001,
+          3677.8999,
+          3635.8999,
+          3607.3,
+          3618.6001,
+          3646.7,
+          3603.1001,
+          3564.2
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 93.4999,
+        "asOf": "2026-12-29",
+        "prev": 92.8391,
+        "week": 92.3764,
+        "spark": [
+          92.9152,
+          92.8066,
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951,
+          92.31,
+          92.303,
+          92.3764,
+          92.7483,
+          92.849,
+          92.93,
+          92.8391,
+          93.4999
+        ]
+      }
+    ]
+  }
+}
