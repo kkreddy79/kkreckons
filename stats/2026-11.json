@@ -1,0 +1,375 @@
+{
+  "month": "2026-11",
+  "since": "2026-11-13T00:00:00Z",
+  "until": "2026-11-30T23:59:59Z",
+  "complete": false,
+  "missingDays": [
+    "2026-11-01",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12"
+  ],
+  "note": "Saved on 14 December 2026, after Vercel had already dropped 1–12 November (free plan keeps 31 days). The monthly snapshot routine did not run on 1 December.",
+  "source": "Vercel Web Analytics (visitors are counted once per day, so their sums are visits, not unique people)",
+  "totals": {
+    "pageviews": 755,
+    "visits": 371,
+    "daysWithData": 18,
+    "pageviewsPerDay": 41.9,
+    "visitsPerDay": 20.6
+  },
+  "byDay": [
+    {
+      "date": "2026-11-13",
+      "visits": 27,
+      "pageviews": 50
+    },
+    {
+      "date": "2026-11-14",
+      "visits": 25,
+      "pageviews": 37
+    },
+    {
+      "date": "2026-11-15",
+      "visits": 26,
+      "pageviews": 33
+    },
+    {
+      "date": "2026-11-16",
+      "visits": 20,
+      "pageviews": 41
+    },
+    {
+      "date": "2026-11-17",
+      "visits": 20,
+      "pageviews": 42
+    },
+    {
+      "date": "2026-11-18",
+      "visits": 16,
+      "pageviews": 35
+    },
+    {
+      "date": "2026-11-19",
+      "visits": 19,
+      "pageviews": 34
+    },
+    {
+      "date": "2026-11-20",
+      "visits": 31,
+      "pageviews": 85
+    },
+    {
+      "date": "2026-11-21",
+      "visits": 29,
+      "pageviews": 96
+    },
+    {
+      "date": "2026-11-22",
+      "visits": 21,
+      "pageviews": 64
+    },
+    {
+      "date": "2026-11-23",
+      "visits": 19,
+      "pageviews": 26
+    },
+    {
+      "date": "2026-11-24",
+      "visits": 15,
+      "pageviews": 31
+    },
+    {
+      "date": "2026-11-25",
+      "visits": 23,
+      "pageviews": 41
+    },
+    {
+      "date": "2026-11-26",
+      "visits": 14,
+      "pageviews": 20
+    },
+    {
+      "date": "2026-11-27",
+      "visits": 15,
+      "pageviews": 28
+    },
+    {
+      "date": "2026-11-28",
+      "visits": 10,
+      "pageviews": 21
+    },
+    {
+      "date": "2026-11-29",
+      "visits": 25,
+      "pageviews": 41
+    },
+    {
+      "date": "2026-11-30",
+      "visits": 16,
+      "pageviews": 30
+    }
+  ],
+  "pages": [
+    {
+      "path": "/ai-stress-index/drawdowns",
+      "visits": 64,
+      "pageviews": 87
+    },
+    {
+      "path": "/",
+      "visits": 62,
+      "pageviews": 97
+    },
+    {
+      "path": "/ai-stress-index",
+      "visits": 41,
+      "pageviews": 89
+    },
+    {
+      "path": "/daily/november-13-2026",
+      "visits": 23,
+      "pageviews": 26
+    },
+    {
+      "path": "/daily",
+      "visits": 19,
+      "pageviews": 29
+    },
+    {
+      "path": "/daily/november-15-2026",
+      "visits": 19,
+      "pageviews": 21
+    },
+    {
+      "path": "/daily/november-14-2026",
+      "visits": 14,
+      "pageviews": 14
+    },
+    {
+      "path": "/daily/november-16-2026",
+      "visits": 13,
+      "pageviews": 15
+    },
+    {
+      "path": "/daily/november-17-2026",
+      "visits": 13,
+      "pageviews": 16
+    },
+    {
+      "path": "/daily/november-20-2026",
+      "visits": 13,
+      "pageviews": 17
+    },
+    {
+      "path": "/special",
+      "visits": 13,
+      "pageviews": 15
+    },
+    {
+      "path": "/daily/november-25-2026",
+      "visits": 12,
+      "pageviews": 15
+    },
+    {
+      "path": "/daily/november-26-2026",
+      "visits": 12,
+      "pageviews": 13
+    },
+    {
+      "path": "/daily/november-29-2026",
+      "visits": 12,
+      "pageviews": 15
+    },
+    {
+      "path": "/daily/november-22-2026",
+      "visits": 11,
+      "pageviews": 18
+    },
+    {
+      "path": "/about",
+      "visits": 10,
+      "pageviews": 12
+    },
+    {
+      "path": "/daily/november-19-2026",
+      "visits": 10,
+      "pageviews": 12
+    },
+    {
+      "path": "/daily/november-27-2026",
+      "visits": 10,
+      "pageviews": 11
+    },
+    {
+      "path": "/daily/november-23-2026",
+      "visits": 8,
+      "pageviews": 9
+    },
+    {
+      "path": "/daily/november-30-2026",
+      "visits": 8,
+      "pageviews": 10
+    },
+    {
+      "path": "/daily/november-24-2026",
+      "visits": 7,
+      "pageviews": 16
+    },
+    {
+      "path": "/special/economy-in-plain-sight",
+      "visits": 7,
+      "pageviews": 16
+    },
+    {
+      "path": "/special/week-the-systems-failed",
+      "visits": 7,
+      "pageviews": 8
+    },
+    {
+      "path": "/daily/november-18-2026",
+      "visits": 6,
+      "pageviews": 8
+    },
+    {
+      "path": "/daily/november-6-2026/1",
+      "visits": 6,
+      "pageviews": 9
+    },
+    {
+      "path": "Others",
+      "visits": 85,
+      "pageviews": 157
+    }
+  ],
+  "referrers": [
+    {
+      "host": "(none)",
+      "visits": 336,
+      "pageviews": 717
+    },
+    {
+      "host": "google.com",
+      "visits": 34,
+      "pageviews": 37
+    },
+    {
+      "host": "datawrapper.dwcdn.net",
+      "visits": 1,
+      "pageviews": 1
+    }
+  ],
+  "countries": [
+    {
+      "country": "US",
+      "visits": 216,
+      "pageviews": 544
+    },
+    {
+      "country": "IN",
+      "visits": 116,
+      "pageviews": 162
+    },
+    {
+      "country": "CA",
+      "visits": 10,
+      "pageviews": 14
+    },
+    {
+      "country": "CH",
+      "visits": 4,
+      "pageviews": 7
+    },
+    {
+      "country": "CN",
+      "visits": 4,
+      "pageviews": 6
+    },
+    {
+      "country": "SG",
+      "visits": 3,
+      "pageviews": 3
+    },
+    {
+      "country": "AT",
+      "visits": 2,
+      "pageviews": 2
+    },
+    {
+      "country": "AU",
+      "visits": 2,
+      "pageviews": 2
+    },
+    {
+      "country": "DK",
+      "visits": 2,
+      "pageviews": 2
+    },
+    {
+      "country": "NL",
+      "visits": 2,
+      "pageviews": 2
+    },
+    {
+      "country": "QA",
+      "visits": 2,
+      "pageviews": 2
+    },
+    {
+      "country": "AE",
+      "visits": 1,
+      "pageviews": 1
+    },
+    {
+      "country": "EE",
+      "visits": 1,
+      "pageviews": 1
+    },
+    {
+      "country": "FR",
+      "visits": 1,
+      "pageviews": 1
+    },
+    {
+      "country": "GB",
+      "visits": 1,
+      "pageviews": 1
+    },
+    {
+      "country": "Others",
+      "visits": 4,
+      "pageviews": 5
+    }
+  ],
+  "devices": [
+    {
+      "device": "mobile",
+      "visits": 259,
+      "pageviews": 599
+    },
+    {
+      "device": "desktop",
+      "visits": 106,
+      "pageviews": 150
+    },
+    {
+      "device": "tablet",
+      "visits": 4,
+      "pageviews": 4
+    },
+    {
+      "device": "(unknown)",
+      "visits": 2,
+      "pageviews": 2
+    }
+  ],
+  "savedAt": "2026-12-14T18:44:23.540Z"
+}
