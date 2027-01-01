@@ -19,6 +19,7 @@ import MarketStrip from "@/components/MarketStrip";
 import PrintImages from "@/components/PrintImages";
 import SectionBar from "@/components/SectionBar";
 import Listen from "@/components/Listen";
+import NewYear from "@/components/NewYear";
 
 const SECTION_NOTE: Record<string, string> = {
   "Pick of the day": "One story worth slowing down for",
@@ -466,6 +467,7 @@ export default function EditionView({
 
   return (
     <div className="ev" id={`ev-${e.date}`}>
+      {e.date === "2027-01-01" && <NewYear />}
       <section className={`ev-head${e.cover ? " ev-head-cover" : ""}`}>
         <p className={`ev-kicker${showDate ? "" : " ev-kicker-size"}`}>
           {showDate && longDate(e.date)}
