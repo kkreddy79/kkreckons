@@ -1,0 +1,472 @@
+{
+  "month": "2026-12",
+  "since": "2026-12-01T00:00:00Z",
+  "until": "2026-12-31T23:59:59Z",
+  "complete": true,
+  "missingDays": [],
+  "note": "Saved on 1 January 2027 (UTC), with all 31 days still held by Vercel. Totals include a likely bot burst, mostly on 8, 9, 14 and 15 December, from China, Singapore, Hong Kong and Mexico. Without those four countries the month is 990 pageviews and 750 visits; that is an estimate, as it can drop real readers there and miss bots elsewhere.",
+  "source": "Vercel Web Analytics (visitors are counted once per day, so their sums are visits, not unique people)",
+  "totals": {
+    "pageviews": 1766,
+    "visits": 1483,
+    "daysWithData": 31,
+    "pageviewsPerDay": 57.0,
+    "visitsPerDay": 47.8
+  },
+  "byDay": [
+    {
+      "date": "2026-12-01",
+      "visits": 16,
+      "pageviews": 17
+    },
+    {
+      "date": "2026-12-02",
+      "visits": 29,
+      "pageviews": 41
+    },
+    {
+      "date": "2026-12-03",
+      "visits": 17,
+      "pageviews": 24
+    },
+    {
+      "date": "2026-12-04",
+      "visits": 31,
+      "pageviews": 42
+    },
+    {
+      "date": "2026-12-05",
+      "visits": 49,
+      "pageviews": 59
+    },
+    {
+      "date": "2026-12-06",
+      "visits": 25,
+      "pageviews": 32
+    },
+    {
+      "date": "2026-12-07",
+      "visits": 11,
+      "pageviews": 15
+    },
+    {
+      "date": "2026-12-08",
+      "visits": 217,
+      "pageviews": 240
+    },
+    {
+      "date": "2026-12-09",
+      "visits": 323,
+      "pageviews": 347
+    },
+    {
+      "date": "2026-12-10",
+      "visits": 28,
+      "pageviews": 48
+    },
+    {
+      "date": "2026-12-11",
+      "visits": 20,
+      "pageviews": 35
+    },
+    {
+      "date": "2026-12-12",
+      "visits": 16,
+      "pageviews": 19
+    },
+    {
+      "date": "2026-12-13",
+      "visits": 26,
+      "pageviews": 30
+    },
+    {
+      "date": "2026-12-14",
+      "visits": 78,
+      "pageviews": 88
+    },
+    {
+      "date": "2026-12-15",
+      "visits": 115,
+      "pageviews": 125
+    },
+    {
+      "date": "2026-12-16",
+      "visits": 26,
+      "pageviews": 33
+    },
+    {
+      "date": "2026-12-17",
+      "visits": 36,
+      "pageviews": 39
+    },
+    {
+      "date": "2026-12-18",
+      "visits": 39,
+      "pageviews": 40
+    },
+    {
+      "date": "2026-12-19",
+      "visits": 32,
+      "pageviews": 35
+    },
+    {
+      "date": "2026-12-20",
+      "visits": 33,
+      "pageviews": 45
+    },
+    {
+      "date": "2026-12-21",
+      "visits": 42,
+      "pageviews": 48
+    },
+    {
+      "date": "2026-12-22",
+      "visits": 20,
+      "pageviews": 24
+    },
+    {
+      "date": "2026-12-23",
+      "visits": 35,
+      "pageviews": 45
+    },
+    {
+      "date": "2026-12-24",
+      "visits": 27,
+      "pageviews": 42
+    },
+    {
+      "date": "2026-12-25",
+      "visits": 23,
+      "pageviews": 30
+    },
+    {
+      "date": "2026-12-26",
+      "visits": 24,
+      "pageviews": 26
+    },
+    {
+      "date": "2026-12-27",
+      "visits": 18,
+      "pageviews": 26
+    },
+    {
+      "date": "2026-12-28",
+      "visits": 41,
+      "pageviews": 63
+    },
+    {
+      "date": "2026-12-29",
+      "visits": 33,
+      "pageviews": 36
+    },
+    {
+      "date": "2026-12-30",
+      "visits": 28,
+      "pageviews": 40
+    },
+    {
+      "date": "2026-12-31",
+      "visits": 25,
+      "pageviews": 32
+    }
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "visits": 108,
+      "pageviews": 132
+    },
+    {
+      "path": "/ai-stress-index/drawdowns",
+      "visits": 88,
+      "pageviews": 88
+    },
+    {
+      "path": "/ai-stress-index",
+      "visits": 46,
+      "pageviews": 51
+    },
+    {
+      "path": "/special/saas-ai-era",
+      "visits": 34,
+      "pageviews": 40
+    },
+    {
+      "path": "/daily/december-2-2026/6",
+      "visits": 27,
+      "pageviews": 29
+    },
+    {
+      "path": "/daily/december-5-2026",
+      "visits": 22,
+      "pageviews": 24
+    },
+    {
+      "path": "/daily",
+      "visits": 21,
+      "pageviews": 30
+    },
+    {
+      "path": "/daily/december-12-2026/4",
+      "visits": 21,
+      "pageviews": 27
+    },
+    {
+      "path": "/daily/december-5-2026/5",
+      "visits": 21,
+      "pageviews": 22
+    },
+    {
+      "path": "/daily/december-28-2026",
+      "visits": 15,
+      "pageviews": 18
+    },
+    {
+      "path": "/daily/december-1-2026",
+      "visits": 14,
+      "pageviews": 14
+    },
+    {
+      "path": "/daily/december-30-2026",
+      "visits": 14,
+      "pageviews": 18
+    },
+    {
+      "path": "/daily/december-6-2026",
+      "visits": 14,
+      "pageviews": 20
+    },
+    {
+      "path": "/daily/december-20-2026",
+      "visits": 13,
+      "pageviews": 14
+    },
+    {
+      "path": "/daily/december-21-2026",
+      "visits": 13,
+      "pageviews": 14
+    },
+    {
+      "path": "/daily/december-24-2026",
+      "visits": 13,
+      "pageviews": 14
+    },
+    {
+      "path": "/daily/december-27-2026",
+      "visits": 13,
+      "pageviews": 14
+    },
+    {
+      "path": "/daily/december-29-2026",
+      "visits": 13,
+      "pageviews": 14
+    },
+    {
+      "path": "/special",
+      "visits": 13,
+      "pageviews": 17
+    },
+    {
+      "path": "/daily/december-10-2026",
+      "visits": 12,
+      "pageviews": 15
+    },
+    {
+      "path": "/daily/december-2-2026",
+      "visits": 12,
+      "pageviews": 15
+    },
+    {
+      "path": "/daily/october-17-2026",
+      "visits": 10,
+      "pageviews": 10
+    },
+    {
+      "path": "/daily/october-21-2026/7",
+      "visits": 10,
+      "pageviews": 10
+    },
+    {
+      "path": "/daily/october-28-2026/1",
+      "visits": 10,
+      "pageviews": 10
+    },
+    {
+      "path": "/special/claude-at-work",
+      "visits": 10,
+      "pageviews": 10
+    },
+    {
+      "path": "Others",
+      "visits": 1000,
+      "pageviews": 1096
+    }
+  ],
+  "referrers": [
+    {
+      "host": "(none)",
+      "visits": 1321,
+      "pageviews": 1567
+    },
+    {
+      "host": "google.com",
+      "visits": 137,
+      "pageviews": 146
+    },
+    {
+      "host": "m.baidu.com",
+      "visits": 13,
+      "pageviews": 28
+    },
+    {
+      "host": "chatgpt.com",
+      "visits": 7,
+      "pageviews": 8
+    },
+    {
+      "host": "bing.com",
+      "visits": 3,
+      "pageviews": 3
+    },
+    {
+      "host": "duckduckgo.com",
+      "visits": 3,
+      "pageviews": 3
+    },
+    {
+      "host": "facebook.com",
+      "visits": 3,
+      "pageviews": 3
+    },
+    {
+      "host": "instagram.com",
+      "visits": 2,
+      "pageviews": 2
+    },
+    {
+      "host": "l.instagram.com",
+      "visits": 2,
+      "pageviews": 3
+    },
+    {
+      "host": "gemini.google.com",
+      "visits": 1,
+      "pageviews": 1
+    },
+    {
+      "host": "go.levitate.ai",
+      "visits": 1,
+      "pageviews": 1
+    },
+    {
+      "host": "perplexity.ai",
+      "visits": 1,
+      "pageviews": 1
+    }
+  ],
+  "countries": [
+    {
+      "country": "US",
+      "visits": 438,
+      "pageviews": 599
+    },
+    {
+      "country": "CN",
+      "visits": 357,
+      "pageviews": 393
+    },
+    {
+      "country": "SG",
+      "visits": 161,
+      "pageviews": 165
+    },
+    {
+      "country": "IN",
+      "visits": 152,
+      "pageviews": 212
+    },
+    {
+      "country": "HK",
+      "visits": 145,
+      "pageviews": 145
+    },
+    {
+      "country": "MX",
+      "visits": 70,
+      "pageviews": 73
+    },
+    {
+      "country": "GB",
+      "visits": 27,
+      "pageviews": 30
+    },
+    {
+      "country": "CA",
+      "visits": 18,
+      "pageviews": 26
+    },
+    {
+      "country": "NL",
+      "visits": 13,
+      "pageviews": 13
+    },
+    {
+      "country": "FR",
+      "visits": 12,
+      "pageviews": 12
+    },
+    {
+      "country": "DE",
+      "visits": 9,
+      "pageviews": 9
+    },
+    {
+      "country": "CH",
+      "visits": 7,
+      "pageviews": 9
+    },
+    {
+      "country": "ES",
+      "visits": 6,
+      "pageviews": 7
+    },
+    {
+      "country": "JP",
+      "visits": 6,
+      "pageviews": 6
+    },
+    {
+      "country": "SE",
+      "visits": 6,
+      "pageviews": 6
+    },
+    {
+      "country": "Others",
+      "visits": 56,
+      "pageviews": 61
+    }
+  ],
+  "devices": [
+    {
+      "device": "desktop",
+      "visits": 998,
+      "pageviews": 1072
+    },
+    {
+      "device": "mobile",
+      "visits": 463,
+      "pageviews": 657
+    },
+    {
+      "device": "(unknown)",
+      "visits": 18,
+      "pageviews": 33
+    },
+    {
+      "device": "tablet",
+      "visits": 4,
+      "pageviews": 4
+    }
+  ],
+  "savedAt": "2027-01-01T01:58:42.000Z"
+}
