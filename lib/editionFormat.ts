@@ -98,6 +98,7 @@ const PUBLISHERS: Record<string, string> = {
   "decrypt.co": "Decrypt",
   "economist.com": "The Economist",
   "bbc.com": "BBC",
+  "positive.news": "Positive News",
   "businessinsider.com": "Business Insider",
   "africa.businessinsider.com": "Business Insider Africa",
   "blog.google": "Google",

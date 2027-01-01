@@ -1,5 +1,91 @@
 [
   {
+    "date": "2027-01-01",
+    "slice": "60m lives saved. Creators boom. Two crystal balls, one yen. Juniors need ladders. AI, easy. Boring wins, duh!",
+    "artifact": "https://claude.ai/artifact/N3qDsGFiVF4FEtPt23rmFc",
+    "readingMinutes": 7,
+    "image": "/figs/2027-01-01-1.jpg",
+    "cover": "/figs/2027-01-01-cover.jpg",
+    "coverAlt": "60m lives saved. Creators boom. Two crystal balls, one yen. Juniors need ladders. AI, easy. Boring wins, duh!",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "Good news of 2026: renewables passed gas and city air got cleaner",
+        "category": "Good news",
+        "tag": "",
+        "url": "https://www.positive.news/society/what-went-right-in-2026-the-good-news-that-mattered/",
+        "src": "Positive News",
+        "pay": false,
+        "themes": [
+          "Health & science"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "Social media: a living for some, an illusion of power for many",
+        "category": "Social media",
+        "tag": "",
+        "url": "https://m.economictimes.com/opinion/et-editorial/social-media-and-the-uncommon-feeling-of-being-important-in-a-world-that-barely-notices-you/articleshow/137177559.cms",
+        "src": "The Economic Times",
+        "pay": false,
+        "themes": [
+          "India",
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "What 2027 may bring: FT's forecasters and a WSJ columnist compared",
+        "category": "2027 outlook",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
+        "src": "Financial Times and The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Geopolitics",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "S&P 500 headcount fell by about 900,000 in 2026",
+        "category": "Jobs",
+        "tag": "",
+        "url": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "Jobs & careers"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Peggy Noonan: shut the AI labs until government looks inside",
+        "category": "AI safety",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Stuart Kirk's investing lessons of 2026: be patient, be boring",
+        "category": "Investing",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "Personal finance",
+          "Markets"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "slice": "Poverty: 9.8%. India recalls over-60s, weighs AI blame. Gold flops. AI finds weak locks. Good year, bad PR.",
     "artifact": "https://claude.ai/artifact/1dy8zMCinwX3KM7wdpg8sy",

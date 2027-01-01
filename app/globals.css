@@ -1022,3 +1022,22 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
   /* "Quick summary" under a story, here and on topic pages. */
   .ev-qs-btn { min-height: 40px; }
 }
+
+/* ---------- New Year greeting (1 January 2027 edition only, components/NewYear.tsx) ---------- */
+.ny { position: relative; isolation: isolate; overflow: hidden; margin: 14px 0 26px; padding: 30px 24px 28px; border-radius: 22px; text-align: center; color: #fff;
+  background: radial-gradient(120% 130% at 50% 125%, #b8452a 0%, #7a2a5c 34%, #35205f 64%, #17102e 100%); box-shadow: 0 16px 40px rgba(53, 32, 95, 0.28); }
+.ny p { position: relative; margin: 0 auto; text-shadow: 0 1px 10px rgba(23, 16, 46, 0.75); }
+.ny .ny-title { font: 800 clamp(32px, 6vw, 60px)/1.08 var(--serif); letter-spacing: -0.02em; text-wrap: balance; }
+.ny-title b { color: #ffd166; white-space: nowrap; }
+.ny .ny-text { margin-top: 12px; max-width: 560px; font-size: clamp(16px, 1.7vw, 19px); line-height: 1.5; text-wrap: balance; }
+.ny .ny-fact { margin-top: 8px; max-width: 560px; font-size: 15px; line-height: 1.5; color: #ffe3c2; text-wrap: balance; }
+.ny-go { position: relative; margin-top: 18px; min-height: 44px; padding: 10px 22px; border: 0; border-radius: 999px; background: #ffd166; color: #2a1746; font: 800 15px var(--sans); cursor: pointer; transition: transform 0.15s; }
+.ny-go:hover { transform: scale(1.05); }
+.ny-go:active { transform: scale(0.96); }
+.ny-sky { position: absolute; inset: 0; z-index: -1; }
+.ny-sky svg { position: absolute; translate: -50% -50%; opacity: 0.75; animation: ny-burst 3.2s ease-out 3 both; }
+.ny-dot { position: absolute; width: 7px; height: 7px; border-radius: 50%; pointer-events: none; }
+@keyframes ny-burst { 0% { transform: scale(0.1); opacity: 0; } 35% { transform: scale(1); opacity: 1; } 100% { transform: scale(1.06); opacity: 0.75; } }
+.ab-top + .ev-wrap .ny + .ev-head { margin-top: 0; }
+@media (max-width: 700px) { .ny { padding: 26px 18px 24px; } .ny-sky { opacity: 0.45; } .ny-sky svg:nth-child(3), .ny-sky svg:nth-child(5) { display: none; } }
+@media print { .ny { display: none; } }

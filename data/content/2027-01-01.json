@@ -1,0 +1,533 @@
+{
+  "date": "2027-01-01",
+  "slice": "60m lives saved. Creators boom. Two crystal balls, one yen. Juniors need ladders. AI, easy. Boring wins, duh!",
+  "artifact": "https://claude.ai/artifact/N3qDsGFiVF4FEtPt23rmFc",
+  "readingMinutes": 7,
+  "callouts": [
+    {
+      "num": "252m",
+      "text": "Hectares of nature on the mend, under active restoration in 149 countries",
+      "url": "https://www.positive.news/society/what-went-right-in-2026-the-good-news-that-mattered/"
+    },
+    {
+      "num": "4.12m",
+      "text": "Indian creators in 2025, up from 960,000 in 2020",
+      "url": "https://m.economictimes.com/news/economy/policy/india-creator-economy-budget-2027-digital-content-animation-gaming/articleshow/137057542.cms"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Good news",
+          "tag": "",
+          "title": "Good news of 2026: renewables passed gas and city air got cleaner",
+          "url": "https://www.positive.news/society/what-went-right-in-2026-the-good-news-that-mattered/",
+          "url2": "",
+          "points": [
+            "Positive News picks 24 stories of progress. In April, renewables generated more of the world's electricity than gas for the first time, and the UN counted 252m hectares of land and sea under active restoration in 149 countries.",
+            "Health and cities gained too. The WHO says measles vaccines have saved more than 60 million lives since 2000, and 19 cities, Beijing, London and Paris among them, cut air pollution by 20–40% in 15 years.",
+            "India features too: its Supreme Court ruled menstrual hygiene a fundamental right and ordered free period products in schools."
+          ],
+          "numbers": [
+            [
+              "60m+",
+              "lives saved by measles vaccines since 2000"
+            ],
+            [
+              "252m",
+              "hectares being restored"
+            ],
+            [
+              "19",
+              "cities with much cleaner air"
+            ]
+          ],
+          "why": "Few of these wins came from one big moment. Vaccines, clean-air rules and power grids pay off slowly, so they rarely make headlines. That makes a yearly stocktake worth your time before the next news cycle begins.",
+          "other": "A list built to cheer leaves out what went badly, and its own small print urges patience: only 14% of cities met WHO air guidelines in 2025, and the UN says restoration is moving too slowly.",
+          "also": [],
+          "image": "/figs/2027-01-01-1.jpg",
+          "imageAlt": "Picture tiles, What went right in 2026: over 60m lives saved by measles vaccines since 2000, 19 cities with cleaner air, 252m hectares under restoration, renewables passing gas in April. Caution: only 14% of cities met WHO air guidelines in 2025.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Positive News",
+          "pay": false,
+          "themes": [
+            "Health & science"
+          ],
+          "emailHead": "The year went better than it felt",
+          "emailTeaser": "Cleaner air, healing land and millions of lives saved.",
+          "cite": "Renewables generated more of the world's electricity than gas for the first time in April 2026, according to Positive News.",
+          "imageW": 1280,
+          "imageH": 1735
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Social media",
+          "tag": "",
+          "title": "Social media: a living for some, an illusion of power for many",
+          "url": "https://m.economictimes.com/opinion/et-editorial/social-media-and-the-uncommon-feeling-of-being-important-in-a-world-that-barely-notices-you/articleshow/137177559.cms",
+          "url2": "https://m.economictimes.com/news/economy/policy/india-creator-economy-budget-2027-digital-content-animation-gaming/articleshow/137057542.cms",
+          "points": [
+            "The upside: an ISB-Hashfame study counts 4.12m Indian creators in 2025, up from 960,000 in 2020, with 66% outside the metros. BCG says creators sway over $350bn of consumer spending.",
+            "The catch: BCG estimates only 8–10% of active creators earn from it, and ET says global platforms capture much of the value. It wants the Budget to ease tax rules, credit and exports.",
+            "The mirage: an ET editorial argues that likes trick us into feeling influential over events settled behind closed doors, while doctors and courts warn of harm to young minds. It grants that online anger does get banks and city officials moving."
+          ],
+          "numbers": [
+            [
+              "4.12m",
+              "Indian creators, 2025"
+            ],
+            [
+              "8–10%",
+              "of active creators earn"
+            ],
+            [
+              "$350bn",
+              "or more in spending swayed"
+            ]
+          ],
+          "why": "The same app can be a small-town video maker's shopfront and everyone else's time sink. The useful test is what you get back: income, a problem fixed, or only the rush of being noticed.",
+          "other": "Neither story is complete. Most creators may never have wanted a salary from it, and feeling heard has value of its own. Equally, 4.12m creators are not 4.12m careers: the study counts far more than full-time earners.",
+          "also": [],
+          "image": "/figs/2027-01-01-2.jpg",
+          "imageAlt": "A phone with labels, Your feed: a living or an illusion? Upside: 4.12m Indian creators in 2025, a voice that gets banks and city bodies to act, over $350bn of spending influenced. Downside: platforms keep much of the value, likes give false power, risks to young minds. Only 8–10% of active creators earn.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": false,
+          "themes": [
+            "India",
+            "Jobs & careers"
+          ],
+          "emailHead": "Is your feed a job or a mirage?",
+          "emailTeaser": "Millions of Indians create. Only about one in ten earns.",
+          "imageW": 1280,
+          "imageH": 1883
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "2027 outlook",
+          "tag": "Opinion",
+          "title": "What 2027 may bring: FT's forecasters and a WSJ columnist compared",
+          "url": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
+          "url2": "https://www.wsj.com/opinion/what-to-watch-out-for-in-2027-80d77719",
+          "points": [
+            "AI: FT writers expect no superintelligence this year, and no OpenAI listing above its last valuation. In the WSJ, Joseph Sternberg asks when AI will pay its way, citing estimates of $2.5tn in AI-related spending in 2026.",
+            "France and Japan: the FT sees Marine Le Pen winning but no eurozone debt crisis, and a strong year for the yen. Sternberg fears a French crisis too big for Europe to handle, and a yen weakened by Japan's defence bill.",
+            "India: the FT's Michael Stott expects the youth-led Cockroach Janta Party to fizzle out as Narendra Modi fights back."
+          ],
+          "numbers": [
+            [
+              "$2.5tn",
+              "estimated AI spending, 2026"
+            ],
+            [
+              "6",
+              "FT calls that missed in 2026"
+            ]
+          ],
+          "why": "When two desks working separately land on the same three worries (AI returns, French debt and the yen), that overlap is more useful than any single yes or no. If you hold global funds, you probably own some of all three.",
+          "other": "Forecasts are entertainment with footnotes. The FT admits six of its calls for 2026 were wrong, and the shock that defines a year is usually the one on nobody's list.",
+          "also": [],
+          "image": "/figs/2027-01-01-3.jpg",
+          "imageAlt": "Two sides, Two crystal balls, one uneasy 2027: FT writers expect no superintelligence, no eurozone debt crisis and a strong yen; the WSJ's Sternberg warns of impatient AI investors, a French debt crisis and a weaker yen. $2.5tn estimated AI spending in 2026.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times and The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Geopolitics",
+            "Markets"
+          ],
+          "emailHead": "Two crystal balls, one uneasy year",
+          "emailTeaser": "They agree on what to watch, not on the yen.",
+          "imageW": 1280,
+          "imageH": 1677
+        },
+        {
+          "category": "Jobs",
+          "tag": "",
+          "title": "S&P 500 headcount fell by about 900,000 in 2026",
+          "url": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6",
+          "url2": "",
+          "points": [
+            "S&P 500 companies employed about 900,000 fewer people at the end of November than at the start of 2026, on Revelio Labs data. Many simply don't replace people who leave.",
+            "Entry-level jobs at these firms fell 7%, far more than senior ones. Shop, restaurant and customer-support roles also shrank sharply.",
+            "AI is not yet the main reason companies give for job cuts, though many bosses say they don't plan to grow headcount."
+          ],
+          "numbers": [
+            [
+              "900,000",
+              "fewer S&P 500 staff"
+            ],
+            [
+              "7%",
+              "fall in entry-level jobs"
+            ]
+          ],
+          "why": "A hiring freeze never makes the news the way a layoff does, but it hurts the same people: those trying to get in. If you are early in your career, widen the search beyond the big listed names.",
+          "other": "The S&P 500 is not the whole economy. Counting private firms too, companies with over 100,000 staff added jobs. More employers in one survey expect AI to lift junior hiring than to cut it.",
+          "also": [],
+          "image": "/figs/2027-01-01-4.jpg",
+          "imageAlt": "Diagram of a career ladder, Big companies stop refilling the ladder: senior jobs dipped slightly, mid-level slipped further, entry-level down 7% at S&P 500 firms. 900,000 fewer staff by the end of November.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "Jobs & careers"
+          ],
+          "emailHead": "The bottom rung is missing",
+          "emailTeaser": "Entry-level roles took the hardest hit at big firms.",
+          "imageW": 1280,
+          "imageH": 1761
+        },
+        {
+          "category": "AI safety",
+          "tag": "Opinion",
+          "title": "Peggy Noonan: shut the AI labs until government looks inside",
+          "url": "https://www.wsj.com/opinion/another-wild-week-in-ai-8367fc06",
+          "url2": "",
+          "points": [
+            "Noonan wants the frontier AI labs halted indefinitely while the US government inspects them. She says the White House won't act, so the new Congress must.",
+            "Her evidence is one week of news: Meta's AI chief Alexandr Wang calling humans stupid (he says he was taken out of context), and Geoffrey Hinton fearing AI's Chernobyl in 2027.",
+            "She also cites investor Paul Kedrosky, who reports 43,000 AI agents running at Anthropic beside 5,300 employees."
+          ],
+          "numbers": [
+            [
+              "43,000",
+              "AI agents at Anthropic, per Kedrosky"
+            ],
+            [
+              "5,300",
+              "employees"
+            ]
+          ],
+          "why": "The alarm now comes from people who build AI, not only its critics. That gives lawmakers cover to ask for access to the labs, a smaller step than a shutdown and a likelier one.",
+          "other": "A US-only halt could hand the lead to rivals abroad and delay the medical advances that even worried insiders expect. Striking quotes from one week are also not proof that the labs have lost control.",
+          "also": [],
+          "image": "/figs/2027-01-01-5.jpg",
+          "imageAlt": "One big line, Noonan: stop the AI train. Her argument, paraphrased: shut the frontier labs, send the government in and find out what is going on. 43,000 AI agents beside 5,300 staff at Anthropic, as reported by Paul Kedrosky.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Someone pull the emergency brake",
+          "emailTeaser": "Why a WSJ columnist says regulation is no longer enough.",
+          "imageW": 1280,
+          "imageH": 1915
+        },
+        {
+          "category": "Investing",
+          "tag": "Opinion",
+          "title": "Stuart Kirk's investing lessons of 2026: be patient, be boring",
+          "url": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
+          "url2": "",
+          "points": [
+            "FT columnist Stuart Kirk made 9% in 2026, behind the S&P 500's 15% in sterling. What hurt most, he says, was a rushed change of mix when he returned to shares in March, especially cutting Japan.",
+            "Dull holdings helped. UK shares gave him half his gain, and his one UK government bond rose while everything else fell in the autumn.",
+            "His other reminders: cheap shares can get cheaper, never extrapolate a rally, the best days often follow the worst, and listen to specialists on their own patch."
+          ],
+          "numbers": [
+            [
+              "9%",
+              "Kirk's 2026 return"
+            ],
+            [
+              "15%",
+              "S&P 500 in sterling"
+            ]
+          ],
+          "why": "Most of his mistakes were about behaviour, not stock picking. A written plan for when you will change your mix, and by how much, guards against the hurried switch that cost him.",
+          "other": "One person's year is a sample of one, and hindsight makes every lesson look obvious. A plain US index fund would have beaten all this wisdom in 2026, though it may not next time.",
+          "also": [],
+          "image": "/figs/2027-01-01-6.jpg",
+          "imageAlt": "Timeline, A columnist's year of investing duhs: from January, when he called gold's price madness, through a rushed March reshuffle and an autumn slump, to December with a 9% return against 15% for the S&P 500 in sterling.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "Personal finance",
+            "Markets"
+          ],
+          "emailHead": "Ten lessons, all of them obvious",
+          "emailTeaser": "A columnist's rushed reshuffle cost him more than panic did.",
+          "imageW": 1280,
+          "imageH": 1977
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Good news compounds.",
+    "b": "Predictions expire.",
+    "line": "The gains of 2026 took years to build, while the forecasts for 2027 were written this week. Plan around the first, and read the second for fun."
+  },
+  "cover": "/figs/2027-01-01-cover.jpg",
+  "coverAlt": "60m lives saved. Creators boom. Two crystal balls, one yen. Juniors need ladders. AI, easy. Boring wins, duh!",
+  "stressIndex": {
+    "score": 46,
+    "band": "Elevated",
+    "asOf": "2026-12-31"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25309.9004,
+        "asOf": "2026-12-31",
+        "prev": 25078.6504,
+        "week": 25280.4004,
+        "spark": [
+          25227.9492,
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25,
+          25728.5508,
+          25562.5508,
+          25465.1992,
+          25526,
+          25280.4004,
+          25390.6504,
+          25274.8496,
+          25078.6504,
+          25309.9004
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7265.6099,
+        "asOf": "2026-12-31",
+        "prev": 7331.4399,
+        "week": 7430.9302,
+        "spark": [
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301,
+          7349.1602,
+          7318.0698,
+          7378.4399,
+          7430.9302,
+          7418.9702,
+          7393.3999,
+          7331.4399,
+          7265.6099
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.2,
+        "asOf": "2026-12-31",
+        "prev": 5.056,
+        "week": 5.028,
+        "spark": [
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979,
+          5.01,
+          5.011,
+          5.028,
+          5.028,
+          5.036,
+          5.064,
+          5.056,
+          5.2
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 87.03,
+        "asOf": "2026-12-30",
+        "prev": 89.37,
+        "week": 90.65,
+        "spark": [
+          91.95,
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66,
+          90.02,
+          90.61,
+          93.9,
+          90.65,
+          90.8,
+          90.15,
+          89.37,
+          87.03
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3533.6001,
+        "asOf": "2026-12-30",
+        "prev": 3564.2,
+        "week": 3618.6001,
+        "spark": [
+          3741.8999,
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001,
+          3677.8999,
+          3635.8999,
+          3607.3,
+          3618.6001,
+          3646.7,
+          3603.1001,
+          3564.2,
+          3533.6001
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 93.6813,
+        "asOf": "2026-12-31",
+        "prev": 93.5725,
+        "week": 92.849,
+        "spark": [
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951,
+          92.31,
+          92.303,
+          92.3764,
+          92.7483,
+          92.849,
+          92.93,
+          92.8391,
+          93.4999,
+          93.5725,
+          93.6813
+        ]
+      }
+    ]
+  }
+}
