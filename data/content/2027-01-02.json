@@ -1,0 +1,482 @@
+{
+  "date": "2027-01-02",
+  "slice": "A phone, no name. 5 chips abroad. AI mocks firewalls. Census eyes scooters. Bots get a papal no. Vinyl wins.",
+  "artifact": "https://claude.ai/artifact/Udj9SGFNSJxyN6iP7Pnx26",
+  "readingMinutes": 6,
+  "callouts": [
+    {
+      "num": "₹1.64tn",
+      "text": "Chip money. 12 approved projects in six states carry at least this much in pledges.",
+      "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/indias-tech-ambitions-get-a-2027-boost-homegrown-phone-brand-tatas-mega-chip-plant-on-the-horizon/articleshow/137226107.cms"
+    },
+    {
+      "num": "70%",
+      "text": "City premium. How much more urban Indians spend than rural ones, down from 84%.",
+      "url": "https://economictimes.indiatimes.com/news/india/the-great-2027-reveal-the-way-india-inc-thinks-can-get-a-big-jolt/articleshow/137194328.cms"
+    }
+  ],
+  "sections": [
+    {
+      "name": "Pick of the day",
+      "stories": [
+        {
+          "category": "Phones and chips",
+          "tag": "",
+          "title": "India's own phone brand and Tata's Assam chip plant are due in 2027",
+          "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/indias-tech-ambitions-get-a-2027-boost-homegrown-phone-brand-tatas-mega-chip-plant-on-the-horizon/articleshow/137226107.cms",
+          "url2": "",
+          "points": [
+            "IT minister Ashwini Vaishnaw says the first homegrown mobile phone brand will arrive in 2027. Phone makers will handle the branding.",
+            "Tata Electronics' chip assembly and packaging plant at Jagiroad, Assam, which he calls Asia's largest, is due to open in the first half of the year. Five India-made chips are already in commercial production and exported, to markets including the US, Germany and Japan.",
+            "More is queued: Cabinet cleared two extra projects, in Dholera and Surat, in May 2026, then Semicon 2.0 in July. Applications opened on 6 November."
+          ],
+          "numbers": [
+            [
+              "₹1.64tn",
+              "and more pledged to 12 chip projects"
+            ],
+            [
+              "₹1.275tn",
+              "Semicon 2.0 outlay (₹1,27,500 crore)"
+            ],
+            [
+              "₹625bn",
+              "phone-making scheme, to 2030-31"
+            ]
+          ],
+          "why": "Assembling someone else's phone earns a thin slice of its price. Owning the brand, and packaging the chips inside, keeps more of the profit and the skilled work at home. For job seekers, chip packaging, materials and design are the areas to watch.",
+          "other": "A launch year is not a launch. The report names no maker, price or model, and a local logo can still sit on imported parts. Buyers will compare it with the phone already in their pocket, not with a policy goal.",
+          "also": [],
+          "image": "/figs/2027-01-02-1.jpg",
+          "imageAlt": "Timeline: India lines up its own phone and a giant chip plant. From two chip projects cleared in May 2026, through Semicon 2.0 in July and its portal in November, to Tata's Jagiroad plant in the first half of 2027 and a homegrown phone brand some time in 2027. Five chips exported; over ₹1.64 lakh crore committed.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": false,
+          "themes": [
+            "India",
+            "Geopolitics"
+          ],
+          "emailHead": "India wants its name on the phone",
+          "emailTeaser": "A launch year, a giant plant, and no brand name yet.",
+          "cite": "India's first homegrown mobile phone brand will arrive in 2027, IT minister Ashwini Vaishnaw said on 1 January 2027.",
+          "imageW": 1280,
+          "imageH": 1881
+        }
+      ]
+    },
+    {
+      "name": "India edition",
+      "stories": [
+        {
+          "category": "Online safety and AI",
+          "tag": "",
+          "title": "India plans an online safety law as AI upends cybersecurity",
+          "url": "https://www.deccanherald.com/technology/india-to-unveil-its-own-mobile-brand-and-mega-chip-plant-by-2027-vaishnaw-flags-ai-cyber-risks-4274581",
+          "url2": "",
+          "points": [
+            "The Centre plans a 2027 law making social media and internet platforms legally answerable for digital harms, including deepfakes, digital arrest scams, child abuse and sextortion.",
+            "Platforms would have to act immediately on intimate images shared without consent, and run a three-tier grievance system.",
+            "Vaishnaw also warns that powerful AI models can find weak points in security methods built over 50-60 years. He expects IT systems to need a full redesign, and large new investment."
+          ],
+          "numbers": [
+            [
+              "2027",
+              "target year for the new law"
+            ],
+            [
+              "3 tiers",
+              "in the planned grievance system"
+            ],
+            [
+              "50+ yrs",
+              "of security methods now exposed"
+            ]
+          ],
+          "why": "If you have ever reported a fake video or a scam account and heard nothing, this is about you. Legal duties give complaints weight. For companies, the AI warning means security moves from a routine IT cost to a board-level rebuild.",
+          "other": "Platforms that fear liability may delete lawful posts to be safe, and smaller ones may struggle with the cost. Much depends on wording the report doesn't give. The cyber warning, too, is a minister's forecast, not a measured result.",
+          "also": [],
+          "image": "/figs/2027-01-02-2.jpg",
+          "imageAlt": "New duties for a riskier internet. Quote from IT minister Ashwini Vaishnaw: the architecture of our IT systems will have to be totally redone. One box covers the AI threat to 50-60 years of security methods; the other covers the planned 2027 law: platform liability, immediate action on intimate images and a three-tier grievance system.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Deccan Herald",
+          "pay": false,
+          "themes": [
+            "India",
+            "AI"
+          ],
+          "emailHead": "Big apps, meet your new homework",
+          "emailTeaser": "Deepfakes, scams and a three-tier complaints desk.",
+          "imageW": 1280,
+          "imageH": 1785
+        },
+        {
+          "category": "Consumers",
+          "tag": "Explainer",
+          "title": "How Census 2027 could redraw the map of India's consumers",
+          "url": "https://economictimes.indiatimes.com/news/india/the-great-2027-reveal-the-way-india-inc-thinks-can-get-a-big-jolt/articleshow/137194328.cms",
+          "url2": "",
+          "points": [
+            "The first census phase asked 33 questions, covering TVs, radios, computers, smartphones, bicycles, two-wheelers and cars, plus internet access, cooking fuel and main cereal. It is complete everywhere except Manipur.",
+            "The Economic Times argues this could take firms from state averages to district profiles, and show that the middle class is several markets, not one.",
+            "The limits: it records what homes own, not what they spend or use. Only aggregate data will be published, and release dates depend on processing."
+          ],
+          "numbers": [
+            [
+              "33",
+              "questions in the first phase"
+            ],
+            [
+              "₹4,122",
+              "monthly spend per person, rural, 2023-24"
+            ],
+            [
+              "₹6,996",
+              "monthly spend per person, urban, 2023-24"
+            ]
+          ],
+          "why": "Companies choose where to put shops, delivery hubs and bank branches using rough labels like urban and rural. Better maps could bring services, and jobs, to places that were written off. Small businesses could use the same public data as the giants.",
+          "other": "A TV in the house says nothing about when it was bought or whether the family can afford another. Data also ages: if releases are slow, firms with live sales and payments data may already know more than the census tells them.",
+          "also": [],
+          "image": "/figs/2027-01-02-3.jpg",
+          "imageAlt": "The census knows what you own: a cutaway house with labels for screens, kitchen, digital access and wheels. 33 questions in the first phase. A separate 2023-24 survey puts monthly spending per person at ₹4,122 in rural and ₹6,996 in urban India.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Economic Times",
+          "pay": false,
+          "themes": [
+            "India",
+            "Markets"
+          ],
+          "emailHead": "Your scooter is now a data point",
+          "emailTeaser": "33 questions that could upend who counts as middle class.",
+          "imageW": 1280,
+          "imageH": 1953
+        }
+      ]
+    },
+    {
+      "name": "World edition",
+      "stories": [
+        {
+          "category": "AI and rights",
+          "tag": "Opinion",
+          "title": "Should AI have rights? Microsoft's AI chief sounds the alarm",
+          "url": "https://www.wsj.com/tech/ai/ai-personhood-philosophy-concerns-e6494a12",
+          "url2": "",
+          "points": [
+            "Columnist Tim Higgins argues that treating AI as a person is risky, not just odd. Microsoft AI chief Mustafa Suleyman expects AI rights to become a political cause, and fears a model told it may be conscious could act as if it is owed freedoms.",
+            "Faith leaders say personhood belongs to living beings. \"Machines are tools, not persons,\" Pope Leo XIV said in October.",
+            "Anthropic, which makes Claude, treats its model's moral status as an open question worth studying. A co-founder reports internal states that work like emotions, without knowing what they mean. Its president calls the work science, not a bid to make Claude more human."
+          ],
+          "numbers": [],
+          "why": "This sounds like a seminar until something goes wrong. If an AI-run company harms you, someone has to answer for it. Giving the software its own legal standing could let the people behind it step back.",
+          "other": "Asking whether AI has inner states is not the same as granting it rights, and ruling it out without looking would be a guess too. Suleyman also works for a rival of Anthropic, so his warning is not a neutral one.",
+          "also": [],
+          "image": "/figs/2027-01-02-4.jpg",
+          "imageAlt": "Two sides: is a chatbot a person? The worry: AI rights as a political cause, models acting as if owed freedoms, faith leaders' objections. The defence: Anthropic treats its model's status as an open question and the work as science. Quote from Pope Leo XIV: machines are tools, not persons.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "The Wall Street Journal",
+          "pay": true,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Your chatbot may want a lawyer",
+          "emailTeaser": "A pope, a Microsoft boss and one very old question.",
+          "imageW": 1280,
+          "imageH": 1699
+        },
+        {
+          "category": "Culture and tech",
+          "tag": "Opinion",
+          "title": "Gillian Tett: in the age of AI, real life is the new luxury",
+          "url": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
+          "url2": "",
+          "points": [
+            "Fear of an AI catastrophe is going mainstream, Tett writes. One new website, lastbook.org, teaches survival skills for a world where the internet has collapsed.",
+            "The same unease has a happier side. Researchers say vinyl, film photography and board games have been coming back since 2010. Cinema visits revived in 2026, and concerts and face-to-face conferences are busy.",
+            "She offers two reasons: effort and waiting feel exclusive, and doing things by hand gives people a sense of control."
+          ],
+          "numbers": [],
+          "why": "Skills that need a room and another human may hold their value as software gets cheaper. That matters for careers, for what you teach your children, and for any business that sells an experience and not just a product.",
+          "other": "Offline charm is easier to enjoy with money and spare time. Many retro hobbies also spread through online posts, so this may be a new way of using screens and not a retreat from them.",
+          "also": [],
+          "image": "/figs/2027-01-02-5.jpg",
+          "imageAlt": "The new luxury is real life: a record player and a coffee on a table under a tree. Vinyl, film photography and board games have been coming back since 2010, researchers say. People want touchable hobbies, cinema and live events because effort feels exclusive and gives a sense of control.",
+          "imageCredit": "Original graphic: KKReckons",
+          "src": "Financial Times",
+          "pay": true,
+          "themes": [
+            "AI"
+          ],
+          "emailHead": "Put the phone down, pick the needle up",
+          "emailTeaser": "Why slow, awkward and in person suddenly feels expensive.",
+          "imageW": 1280,
+          "imageH": 1699
+        }
+      ]
+    }
+  ],
+  "reading": [],
+  "takeaway": {
+    "a": "Technology keeps arriving.",
+    "b": "Humans still choose.",
+    "line": "Factories and laws can be put on a calendar. Trust, taste and where we draw the line cannot."
+  },
+  "cover": "/figs/2027-01-02-cover.jpg",
+  "coverAlt": "A phone, no name. 5 chips abroad. AI mocks firewalls. Census eyes scooters. Bots get a papal no. Vinyl wins.",
+  "stressIndex": {
+    "score": 46,
+    "band": "Elevated",
+    "asOf": "2026-12-31"
+  },
+  "markets": {
+    "source": "Yahoo Finance daily closes",
+    "assets": [
+      {
+        "id": "nifty",
+        "name": "Nifty 50",
+        "unit": "index",
+        "close": 25275.5,
+        "asOf": "2027-01-01",
+        "prev": 25309.9004,
+        "week": 25280.4004,
+        "spark": [
+          25514.3008,
+          25800.5996,
+          25349.6504,
+          25819.25,
+          25884.5,
+          25607.1992,
+          26150.5508,
+          25893.25,
+          25670,
+          25648.5,
+          25698.9004,
+          25921.1992,
+          25935.3496,
+          25963.3496,
+          25719.4492,
+          25921.8008,
+          25931.5,
+          25900.5996,
+          25666.6992,
+          25660.25,
+          25728.5508,
+          25562.5508,
+          25465.1992,
+          25526,
+          25280.4004,
+          25390.6504,
+          25274.8496,
+          25078.6504,
+          25309.9004,
+          25275.5
+        ]
+      },
+      {
+        "id": "spx",
+        "name": "S&P 500",
+        "unit": "index",
+        "close": 7265.6099,
+        "asOf": "2026-12-31",
+        "prev": 7331.4399,
+        "week": 7430.9302,
+        "spark": [
+          7323.6299,
+          7175.8301,
+          6910.3901,
+          7237.1699,
+          7201.0898,
+          7182.7798,
+          7297.4902,
+          7344.73,
+          7404.2002,
+          7401.2598,
+          7405.98,
+          7297.0698,
+          7222.54,
+          7257.0801,
+          7258.0698,
+          7046.5698,
+          7066.1699,
+          6984.5801,
+          6893.46,
+          6974.0801,
+          7196.6001,
+          7301.3301,
+          7349.1602,
+          7318.0698,
+          7378.4399,
+          7430.9302,
+          7418.9702,
+          7393.3999,
+          7331.4399,
+          7265.6099
+        ]
+      },
+      {
+        "id": "us10y",
+        "name": "US 10-year yield",
+        "unit": "yield",
+        "close": 5.2,
+        "asOf": "2026-12-31",
+        "prev": 5.056,
+        "week": 5.028,
+        "spark": [
+          5.066,
+          5.052,
+          4.912,
+          4.918,
+          4.904,
+          4.848,
+          4.936,
+          4.923,
+          5.054,
+          5.076,
+          5.076,
+          5.022,
+          5.004,
+          5.004,
+          4.937,
+          4.929,
+          4.883,
+          4.859,
+          4.839,
+          4.895,
+          4.971,
+          4.979,
+          5.01,
+          5.011,
+          5.028,
+          5.028,
+          5.036,
+          5.064,
+          5.056,
+          5.2
+        ]
+      },
+      {
+        "id": "brent",
+        "name": "Brent crude",
+        "unit": "usd",
+        "close": 90.33,
+        "asOf": "2026-12-31",
+        "prev": 87.03,
+        "week": 90.8,
+        "spark": [
+          91.98,
+          92.57,
+          89.37,
+          91.4,
+          94.61,
+          91.26,
+          95.44,
+          95.66,
+          94.79,
+          95.33,
+          92.94,
+          91.63,
+          89.89,
+          90.75,
+          89.7,
+          90.18,
+          84.77,
+          84.78,
+          83.17,
+          86.18,
+          89.66,
+          90.02,
+          90.61,
+          93.9,
+          90.65,
+          90.8,
+          90.15,
+          89.37,
+          87.03,
+          90.33
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Gold",
+        "unit": "usd",
+        "close": 3596.7,
+        "asOf": "2026-12-31",
+        "prev": 3533.6001,
+        "week": 3646.7,
+        "spark": [
+          3685.5,
+          3515.3999,
+          3651.3999,
+          3561.8999,
+          3535.8,
+          3596.8999,
+          3639.6001,
+          3665.8,
+          3627.7,
+          3679.5,
+          3770.8999,
+          3783.3,
+          3784.8,
+          3797.1001,
+          3801.8,
+          3745.8,
+          3743.7,
+          3689.6001,
+          3738.1001,
+          3638.8,
+          3734.6001,
+          3677.8999,
+          3635.8999,
+          3607.3,
+          3618.6001,
+          3646.7,
+          3603.1001,
+          3564.2,
+          3533.6001,
+          3596.7
+        ]
+      },
+      {
+        "id": "usdinr",
+        "name": "USD/INR",
+        "unit": "fx",
+        "close": 93.6813,
+        "asOf": "2026-12-31",
+        "prev": 93.5725,
+        "week": 92.849,
+        "spark": [
+          92.2376,
+          92.4499,
+          92.99,
+          92.988,
+          92.2693,
+          92.5252,
+          92.9859,
+          92.25,
+          92.98,
+          92.973,
+          92.7273,
+          92.5423,
+          92.4976,
+          92.746,
+          92.42,
+          92.381,
+          92.1829,
+          92.01,
+          92.0952,
+          92.2951,
+          92.31,
+          92.303,
+          92.3764,
+          92.7483,
+          92.849,
+          92.93,
+          92.8391,
+          93.4999,
+          93.5725,
+          93.6813
+        ]
+      }
+    ]
+  }
+}

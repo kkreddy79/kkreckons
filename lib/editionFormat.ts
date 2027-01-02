@@ -26,6 +26,7 @@ export type Edition = {
 };
 
 const PUBLISHERS: Record<string, string> = {
+  "deccanherald.com": "Deccan Herald",
   "thecore.in": "The Core",
   "pmc.ncbi.nlm.nih.gov": "PubMed Central",
   "metr.org": "METR",
