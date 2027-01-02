@@ -1,5 +1,79 @@
 [
   {
+    "date": "2027-01-02",
+    "slice": "A phone, no name. 5 chips abroad. AI mocks firewalls. Census eyes scooters. Bots get a papal no. Vinyl wins.",
+    "artifact": "https://claude.ai/artifact/Udj9SGFNSJxyN6iP7Pnx26",
+    "readingMinutes": 6,
+    "image": "/figs/2027-01-02-1.jpg",
+    "cover": "/figs/2027-01-02-cover.jpg",
+    "coverAlt": "A phone, no name. 5 chips abroad. AI mocks firewalls. Census eyes scooters. Bots get a papal no. Vinyl wins.",
+    "stories": [
+      {
+        "section": "Pick of the day",
+        "title": "India's own phone brand and Tata's Assam chip plant are due in 2027",
+        "category": "Phones and chips",
+        "tag": "",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/indias-tech-ambitions-get-a-2027-boost-homegrown-phone-brand-tatas-mega-chip-plant-on-the-horizon/articleshow/137226107.cms",
+        "src": "The Economic Times",
+        "pay": false,
+        "themes": [
+          "India",
+          "Geopolitics"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "India plans an online safety law as AI upends cybersecurity",
+        "category": "Online safety and AI",
+        "tag": "",
+        "url": "https://www.deccanherald.com/technology/india-to-unveil-its-own-mobile-brand-and-mega-chip-plant-by-2027-vaishnaw-flags-ai-cyber-risks-4274581",
+        "src": "Deccan Herald",
+        "pay": false,
+        "themes": [
+          "India",
+          "AI"
+        ]
+      },
+      {
+        "section": "India edition",
+        "title": "How Census 2027 could redraw the map of India's consumers",
+        "category": "Consumers",
+        "tag": "Explainer",
+        "url": "https://economictimes.indiatimes.com/news/india/the-great-2027-reveal-the-way-india-inc-thinks-can-get-a-big-jolt/articleshow/137194328.cms",
+        "src": "The Economic Times",
+        "pay": false,
+        "themes": [
+          "India",
+          "Markets"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Should AI have rights? Microsoft's AI chief sounds the alarm",
+        "category": "AI and rights",
+        "tag": "Opinion",
+        "url": "https://www.wsj.com/tech/ai/ai-personhood-philosophy-concerns-e6494a12",
+        "src": "The Wall Street Journal",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      },
+      {
+        "section": "World edition",
+        "title": "Gillian Tett: in the age of AI, real life is the new luxury",
+        "category": "Culture and tech",
+        "tag": "Opinion",
+        "url": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
+        "src": "Financial Times",
+        "pay": true,
+        "themes": [
+          "AI"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "slice": "60m lives saved. Creators boom. Two crystal balls, one yen. Juniors need ladders. AI, easy. Boring wins, duh!",
     "artifact": "https://claude.ai/artifact/N3qDsGFiVF4FEtPt23rmFc",
